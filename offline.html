@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>雪國手帳 · 離線閱覽</title>
+<style>body{max-width:720px;margin:auto;background:#eff4f6;padding:20px;font:16px/1.65 system-ui;color:#193c49;overflow-wrap:anywhere}details{background:white;border-radius:14px;margin:12px 0;padding:16px}summary{font-weight:700;cursor:pointer}article{padding:15px 0;border-top:1px solid #dde7e9}p{white-space:pre-line;margin:6px 0}img{display:block;max-width:100%}a{display:inline-block;padding:9px 12px 9px 0;color:#146258}</style>
+<a href="./index.html">重新連線</a><strong>離線唯讀</strong><main id="view">正在讀取…</main>
+<script>
+const view=document.querySelector('main'),db=indexedDB.open('snow-trip-v5-'+location.pathname.replace(/(?:index|offline)\.html$/,''),1);
+function add(host,tag,txt){const n=document.createElement(tag);n.textContent=txt||'';host.append(n);return n}
+function section(title){const node=add(view,'details');add(node,'summary',title);return node}
+function empty(){view.textContent='尚未啟用離線瀏覽，或此瀏覽器沒有備份。請連線登入，點「離線行程」啟用。'}
+db.onupgradeneeded=()=>db.result.createObjectStore('snap');db.onerror=empty;
+db.onsuccess=()=>{const store=db.result.transaction('snap').objectStore('snap'),on=store.get('enabled');on.onsuccess=()=>{if(!on.result)return empty();const req=store.openCursor(IDBKeyRange.bound(0,Number.MAX_SAFE_INTEGER),'prev');req.onsuccess=()=>{const row=req.result?.value;if(!row)return empty();paint(row)}}};
+function paint(row){
+ const {days,sidebar,cover}=row.data;view.replaceChildren();add(view,'h2',cover.title);add(view,'small','v'+row.rev+' · 本機備份 '+new Date(row.at).toLocaleString('zh-TW'));
+ days.forEach((day,i)=>{
+ const d=section('1/'+(5+i)+'　'+day.length+' 項');if(!sidebar.manual?.[i])day.sort((a,b)=>(a.time||'99').localeCompare(b.time||'99'));
+ for(const e of day){const a=add(d,'article');add(a,'strong',(e.time||'待定')+(e.end?'–'+e.end:'')+' '+(e.zone==='TW'||!e.zone&&/台灣時間/.test(e.note)?'台灣':'日本')+'　'+e.name);add(a,'p',[e.state,e.dest,e.note].filter(Boolean).join('\n'));
+ for(const f of [...(e.photo?[{src:e.photo,name:e.name}]:[]),...(e.files||[])]){
+ if(f.src.startsWith('data:image/'))add(a,'img').src=f.src;
+ else{const l=add(a,'a',f.name);l.href=f.src;l.download=f.name}
+ }}
+ });
+ for(const [i,p] of sidebar.panels.entries()){const d=section(p.title);for(const item of [...p.items,...(i===1?[...sidebar.quick,sidebar.notice]:[])]){if(item.removed)continue;const a=add(d,'article');add(a,'strong',item.title);add(a,'p',item.body);for(const l of item.links||[])if(/^https:\/\//.test(l.url))add(a,'a',l.label).href=l.url}}
+ if(sidebar.book){const d=section('共同帳本');for(const r of sidebar.book.rows)add(d,'article','1/'+(5+r.day)+' '+r.what+'　'+r.unit+' '+r.amount+'　'+sidebar.book.people[r.paid]+' 付')}
+}
+</script></html>
