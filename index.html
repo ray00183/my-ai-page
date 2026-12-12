@@ -198,14 +198,33 @@ summary{cursor:pointer}
 #book #balance{white-space:pre-line}
 #book #overview .pair button{min-height:46px}
 #book .top{position:sticky;top:-1px;background:#fff;z-index:3;padding-bottom:4px}
-</style></head><body><div id="cloudGate" style="max-width:460px;margin:8vh auto;padding:20px"><section><div class="land">JAPAN　/　WINTER 2027<svg viewBox="0 0 500 180" aria-hidden="true"><circle cx="353" cy="65" r="39" fill="#ffbe91"/><path fill="#588899" d="M0 180L130 66 192 111 253 52 336 131 441 45 500 98V180Z"/><path fill="#d9eff0" d="M88 103L130 66 169 94 138 86 125 99 120 89ZM210 94L253 52 305 102 262 81 254 93 242 79ZM393 84L441 45 486 85 453 70 440 83 430 70Z"/><path fill="#346272" d="M0 180Q100 115 190 140T380 120L500 92V180Z"/><path fill="#163c4c" d="M0 180Q100 129 235 164T500 121V180Z"/><path fill="#163c4c" transform="translate(419 106) scale(1.2)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(442 86) scale(1.6)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(474 101) scale(1)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(180 119) scale(1)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(198 135) scale(0.7)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/></svg></div><h2>東京・雪國之旅</h2><p>登入旅遊帳號，查看兩人的行程。</p><form id="cloudLogin"><label>Email<input id="cloudEmail" type="email" autocomplete="username" required></label><label>密碼<input id="cloudPassword" type="password" autocomplete="current-password" required></label><label class="showpw"><input type="checkbox" id="showPw"> 顯示密碼</label><button class="primary" type="submit">登入</button></form><p id="cloudMessage" role="status">正在連線…</p><button id="cloudRetry" type="button" hidden>重新連線</button><button id="cloudSeed" type="button" hidden>將此裝置的行程建立為雲端資料</button><button id="cloudGateLogout" type="button" hidden>登出</button></section></div><main hidden inert><header><button type="button" class="cover-edit" id="editCover">✎ 編輯封面</button><div class="cover-content"><div class="eyebrow" id="coverEyebrow">JAPAN · WINTER JOURNAL / 2027</div><h1 id="coverTitle">東京・雪國之旅</h1><p id="coverSubtitle">01.05 — 01.10　｜　6 天 5 夜　｜　2 人</p><p class="countdown" id="coverCountdown" hidden></p></div><svg viewBox="0 0 500 180" aria-hidden="true"><circle cx="353" cy="65" r="39" fill="#ffbe91"/><path fill="#588899" d="M0 180L130 66 192 111 253 52 336 131 441 45 500 98V180Z"/><path fill="#d9eff0" d="M88 103L130 66 169 94 138 86 125 99 120 89ZM210 94L253 52 305 102 262 81 254 93 242 79ZM393 84L441 45 486 85 453 70 440 83 430 70Z"/><path fill="#346272" d="M0 180Q100 115 190 140T380 120L500 92V180Z"/><path fill="#163c4c" d="M0 180Q100 129 235 164T500 121V180Z"/><path fill="#163c4c" transform="translate(419 106) scale(1.2)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(442 86) scale(1.6)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(474 101) scale(1)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(180 119) scale(1)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(198 135) scale(0.7)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/></svg></header><div id="travel"><div id="nextStop" aria-live="polite"></div><div class="tripBtns"><button id="remind">提醒設定</button><button id="money">共同記帳</button><button id="offline">離線行程</button></div></div><div id="tools5"><button id="routeDay">每日路線</button><button id="forecast">天氣預報</button><button id="tickets">旅遊憑證</button><button id="versions">紀錄復原</button></div><div class="days-head"><nav id="days" aria-label="選擇日期"></nav><div id="sideTopShortcuts" class="side-top-shortcuts" hidden></div></div><div id="mobileSidePanels" class="mobile-side-panels" hidden></div><div class="toolbar"><button id="all">全程總覽</button><button id="searchTrip">搜尋全程</button><button id="density" aria-pressed="false">精簡顯示</button><button id="moreToolsToggle" type="button" aria-expanded="false" aria-controls="moreTools">更多 ＋</button><div id="moreTools" class="more-tools"><button type="button" onclick="organize()">管理分類與細項</button><button id="manageSide" type="button">管理側欄</button><button id="print">列印／PDF</button><button id="export">備份行程</button><button id="import">匯入備份</button><input id="file" type="file" accept=".json,application/json" hidden style="display:none"><button id="cloudRefresh" type="button">重新同步</button><button id="cloudLogout" type="button">登出</button></div><span id="status" role="status">尚未連線</span></div><div class="layout"><div id="schedule"></div><aside><section><div class="eyebrow muted">TRANSPORT</div><h2>交通資訊</h2><div class="info"><h3>1/8 去程新幹線</h3><strong>Tanigawa 403</strong><p>東京 08:09 → 越後湯澤 09:33<br>車程 1 小時 24 分</p><p>兩位成人指定席 ¥13,380<br>自由席 ¥12,320</p><a class="booking" href="https://www.eki-net.com/en/jreast-train-reservation/Top/Index" target="_blank" rel="noopener">JR 東日本訂票網站 ↗</a></div><div class="info"><h3>Skyliner｜機場交通</h3><p>1/5 成田 → 日暮里／京成上野<br>1/10 日暮里／京成上野 → 成田</p><a class="booking" href="https://www.keisei.co.jp/keisei/tetudou/skyliner/e-ticket/en/" target="_blank" rel="noopener noreferrer">京成 Skyliner 官方電子票 ↗<small>單程、來回及地鐵套票｜英文</small></a><p>班次、購票及兌換方式以官網最新公告為準。</p></div><div class="info"><h3>1/10 回程</h3><p>13:00 左右搭新幹線 → 東京轉乘前往成田機場。班次待確認，目標 17:00 前抵達機場；IT203 20:25 起飛，23:25 抵達桃園（台灣時間）。</p></div></section><section><div class="eyebrow muted">STAY GUIDE</div><h2>狼谷民宿 Kamiya Inn</h2><div class="quick"><div>免費接站<strong>10:00</strong>另有 17:00</div><div>退房時間<strong>10:00</strong>1/10（日）</div></div><div class="guide"><details open><summary>抵達與接駁</summary><div class="info"><p>越後湯澤站免費接站：10:00、17:00<br>其他時間：¥3,000／次</p><p>抵達後可先至便利商店補給，再回民宿辦理入住、試裝備。上午抵達可安排當天滑雪，送雪場 ¥3,000／次，下午免費接回。</p></div></details><details open><summary>滑雪日</summary><div class="info"><p>08:00 起送雪場，16:30 起接回民宿。回程可停便利商店補給。</p><p>免費接送雪場：岩原、中里、神立、神樂。其他雪場需確認轉乘安排。</p></div></details><details><summary>退房與送站</summary><div class="info"><p>10:00 退房，可寄存行李。免費送達車站或雪場（二選一）。若繼續滑雪，16:30 免費回民宿取行李，送車站 ¥3,000／次。</p><p>其他時段雪場 → 民宿 → 車站：¥6,000／次。</p></div></details><details><summary>餐飲與出發前確認</summary><p>民宿火鍋需提前預約：麻辣鍋、壽喜燒、雞湯鍋、狼谷限定鍋。外出用餐送車站 ¥3,000／次，協助叫車約 ¥3,500–3,800。</p><p>出發前確認聯絡方式、入住人數與房型、抵達日期時間、雪具及教練預約。</p></details></div><div class="notice">1/8 預計搭 10:00 免費接駁；1/10 建議預約中午送站，確切時間與費用請向民宿確認。</div></section></aside></div><footer>行程手帳 V5.0 · 時間皆為當地時間 · 航班及車次未確認者為暫定</footer><dialog id="finder"><div class="top"><h2>搜尋六天行程</h2><button onclick="this.closest('dialog').close()">關閉</button></div><input id="lookup" type="search" placeholder="名稱、備註、日期或時間" aria-label="搜尋六天行程"><div id="matches"></div></dialog><dialog id="options"><h2 id="whichEvent"></h2><div id="choices"></div><button onclick="this.closest('dialog').close()">取消</button></dialog><dialog id="alarm"><div class="top"><h2>下一站提醒</h2><button data-close>關閉</button></div><p>依每筆行程的當地時間提醒，略過時間待定的項目。請保持網頁開啟並在前景使用，鎖屏或背景時無法保證提醒。</p><label>提前多久<select id="lead"><option value="0">關閉</option><option value="5">5 分鐘</option><option value="10">10 分鐘</option><option value="15">15 分鐘</option><option value="30">30 分鐘</option><option value="60">1 小時</option></select></label><button class="primary" id="setAlarm">套用至此裝置</button></dialog>
-<dialog id="book"><div class="top"><h2>兩人共同記帳</h2><button data-close>關閉</button></div><div id="overview"><div id="budgetBox"></div><div id="balance"></div><div class="pair"><button id="newPay" class="primary">＋ 記一筆</button><button id="prefs">預算與設定</button></div><div id="stats"></div><div class="pair"><select id="billDay" aria-label="日期篩選"><option value="-1">全部日期</option></select><input type="search" id="billSearch" placeholder="搜尋支出或分類"></div><div id="bills"></div></div>
-<form hidden id="config"><div class="pair"><label>旅伴 A<input id="pa" required maxlength="12"></label><label>旅伴 B<input id="pb" required maxlength="12"></label></div><label>兩人總預算（台幣）<input id="limit" type="number" min="0" max="999999999" placeholder="留空不設限"></label><label>1 日圓換算台幣（手動匯率）<input id="fx" type="number" step="any" min="0.000001" max="100" placeholder="填入實際換匯匯率"></label><p>此匯率會套用至整趟支出，實際分帳仍依原幣計算。</p><div class="pair"><button type="button" id="backCfg">返回</button><button class="primary">儲存設定</button></div></form>
-<form id="bill" hidden><h3 id="billTitle"></h3><label>支出項目<input required maxlength="60" id="what" placeholder="例如：新幹線車票"></label>
-<div class="pair"><label>金額<input id="amount" required type="number" min="1" max="99999999" step="1" inputmode="numeric"></label><label>幣別<select id="unit"><option>JPY</option><option>TWD</option></select></label>
-<label>日期<select id="when"></select></label><label>付款人<select id="paid"><option value="0">旅伴 A</option><option value="1">旅伴 B</option></select></label></div>
-<label>費用歸屬<select id="split"><option value="2">兩人平分（單數餘額由付款人負擔）</option><option value="0">旅伴 A 個人</option><option value="1">旅伴 B 個人</option></select></label>
-<div class="pair"><label>分類<select id="category"><option>餐飲</option><option>交通</option><option>住宿</option><option>滑雪</option><option>購物</option><option>其他</option></select></label><label>付款方式<select id="method"><option>現金</option><option>信用卡</option><option>交通卡</option><option>其他</option></select></label></div><p id="approx"></p><div class="pair"><button type="button" id="resetBill">取消</button><button class="primary" id="saveBill">儲存支出</button></div></form></dialog>
+</style><style>
+#book .personRow{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;margin:10px 0}
+#book .personRow input{margin:0}
+#book .personRow button{color:#98432e}
+#shareList{display:flex;gap:8px;flex-wrap:wrap}
+#book #shareList label{display:flex;align-items:center;gap:6px;margin:8px 0;border:1px solid #c1d2d8;padding:9px 11px;border-radius:12px}
+#book #shareList label:has(:checked){background:#e0f4ef;border-color:#278476}
+#book #shareList input{width:17px;min-height:0;height:17px;padding:0;margin:0;accent-color:#176362}
+#book #amount{font-size:21px;font-weight:700;height:51px}
+#book #unit{height:51px}
+#book #approx{background:#edf5f5;border-radius:12px;padding:12px;white-space:pre-line;font-size:14px}
+#book .line5 button{padding:7px;font-size:13px}
+#book .sumPart strong{display:block;font-size:17px}
+.cashGrid{display:grid;grid-template-columns:1fr 1fr 1fr 1.15fr;text-align:right;font-size:13px;gap:3px 6px;font-variant-numeric:tabular-nums}
+.cashGrid>*:nth-child(4n+1){text-align:left}
+.cashGrid small{border-bottom:1px solid #c2dbd9}
+#book .top{position:static}
+#book #bill .pair label{margin:6px 0}
+#book #bill .pair:last-child{position:sticky;bottom:0;background:white;padding:5px 0}
+</style></head><body><div id="cloudGate" style="max-width:460px;margin:8vh auto;padding:20px"><section><div class="land">JAPAN　/　WINTER 2027<svg viewBox="0 0 500 180" aria-hidden="true"><circle cx="353" cy="65" r="39" fill="#ffbe91"/><path fill="#588899" d="M0 180L130 66 192 111 253 52 336 131 441 45 500 98V180Z"/><path fill="#d9eff0" d="M88 103L130 66 169 94 138 86 125 99 120 89ZM210 94L253 52 305 102 262 81 254 93 242 79ZM393 84L441 45 486 85 453 70 440 83 430 70Z"/><path fill="#346272" d="M0 180Q100 115 190 140T380 120L500 92V180Z"/><path fill="#163c4c" d="M0 180Q100 129 235 164T500 121V180Z"/><path fill="#163c4c" transform="translate(419 106) scale(1.2)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(442 86) scale(1.6)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(474 101) scale(1)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(180 119) scale(1)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(198 135) scale(0.7)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/></svg></div><h2>東京・雪國之旅</h2><p>登入旅遊帳號，查看兩人的行程。</p><form id="cloudLogin"><label>Email<input id="cloudEmail" type="email" autocomplete="username" required></label><label>密碼<input id="cloudPassword" type="password" autocomplete="current-password" required></label><label class="showpw"><input type="checkbox" id="showPw"> 顯示密碼</label><button class="primary" type="submit">登入</button></form><p id="cloudMessage" role="status">正在連線…</p><button id="cloudRetry" type="button" hidden>重新連線</button><button id="cloudSeed" type="button" hidden>將此裝置的行程建立為雲端資料</button><button id="cloudGateLogout" type="button" hidden>登出</button></section></div><main hidden inert><header><button type="button" class="cover-edit" id="editCover">✎ 編輯封面</button><div class="cover-content"><div class="eyebrow" id="coverEyebrow">JAPAN · WINTER JOURNAL / 2027</div><h1 id="coverTitle">東京・雪國之旅</h1><p id="coverSubtitle">01.05 — 01.10　｜　6 天 5 夜　｜　2 人</p><p class="countdown" id="coverCountdown" hidden></p></div><svg viewBox="0 0 500 180" aria-hidden="true"><circle cx="353" cy="65" r="39" fill="#ffbe91"/><path fill="#588899" d="M0 180L130 66 192 111 253 52 336 131 441 45 500 98V180Z"/><path fill="#d9eff0" d="M88 103L130 66 169 94 138 86 125 99 120 89ZM210 94L253 52 305 102 262 81 254 93 242 79ZM393 84L441 45 486 85 453 70 440 83 430 70Z"/><path fill="#346272" d="M0 180Q100 115 190 140T380 120L500 92V180Z"/><path fill="#163c4c" d="M0 180Q100 129 235 164T500 121V180Z"/><path fill="#163c4c" transform="translate(419 106) scale(1.2)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(442 86) scale(1.6)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(474 101) scale(1)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(180 119) scale(1)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(198 135) scale(0.7)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/></svg></header><div id="travel"><div id="nextStop" aria-live="polite"></div><div class="tripBtns"><button id="remind">提醒設定</button><button id="money">共同記帳</button><button id="offline">離線行程</button></div></div><div id="tools5"><button id="routeDay">每日路線</button><button id="forecast">天氣預報</button><button id="tickets">旅遊憑證</button><button id="versions">紀錄復原</button></div><div class="days-head"><nav id="days" aria-label="選擇日期"></nav><div id="sideTopShortcuts" class="side-top-shortcuts" hidden></div></div><div id="mobileSidePanels" class="mobile-side-panels" hidden></div><div class="toolbar"><button id="all">全程總覽</button><button id="searchTrip">搜尋全程</button><button id="density" aria-pressed="false">精簡顯示</button><button id="moreToolsToggle" type="button" aria-expanded="false" aria-controls="moreTools">更多 ＋</button><div id="moreTools" class="more-tools"><button type="button" onclick="organize()">管理分類與細項</button><button id="manageSide" type="button">管理側欄</button><button id="print">列印／PDF</button><button id="export">備份行程</button><button id="import">匯入備份</button><input id="file" type="file" accept=".json,application/json" hidden style="display:none"><button id="cloudRefresh" type="button">重新同步</button><button id="cloudLogout" type="button">登出</button></div><span id="status" role="status">尚未連線</span></div><div class="layout"><div id="schedule"></div><aside><section><div class="eyebrow muted">TRANSPORT</div><h2>交通資訊</h2><div class="info"><h3>1/8 去程新幹線</h3><strong>Tanigawa 403</strong><p>東京 08:09 → 越後湯澤 09:33<br>車程 1 小時 24 分</p><p>兩位成人指定席 ¥13,380<br>自由席 ¥12,320</p><a class="booking" href="https://www.eki-net.com/en/jreast-train-reservation/Top/Index" target="_blank" rel="noopener">JR 東日本訂票網站 ↗</a></div><div class="info"><h3>Skyliner｜機場交通</h3><p>1/5 成田 → 日暮里／京成上野<br>1/10 日暮里／京成上野 → 成田</p><a class="booking" href="https://www.keisei.co.jp/keisei/tetudou/skyliner/e-ticket/en/" target="_blank" rel="noopener noreferrer">京成 Skyliner 官方電子票 ↗<small>單程、來回及地鐵套票｜英文</small></a><p>班次、購票及兌換方式以官網最新公告為準。</p></div><div class="info"><h3>1/10 回程</h3><p>13:00 左右搭新幹線 → 東京轉乘前往成田機場。班次待確認，目標 17:00 前抵達機場；IT203 20:25 起飛，23:25 抵達桃園（台灣時間）。</p></div></section><section><div class="eyebrow muted">STAY GUIDE</div><h2>狼谷民宿 Kamiya Inn</h2><div class="quick"><div>免費接站<strong>10:00</strong>另有 17:00</div><div>退房時間<strong>10:00</strong>1/10（日）</div></div><div class="guide"><details open><summary>抵達與接駁</summary><div class="info"><p>越後湯澤站免費接站：10:00、17:00<br>其他時間：¥3,000／次</p><p>抵達後可先至便利商店補給，再回民宿辦理入住、試裝備。上午抵達可安排當天滑雪，送雪場 ¥3,000／次，下午免費接回。</p></div></details><details open><summary>滑雪日</summary><div class="info"><p>08:00 起送雪場，16:30 起接回民宿。回程可停便利商店補給。</p><p>免費接送雪場：岩原、中里、神立、神樂。其他雪場需確認轉乘安排。</p></div></details><details><summary>退房與送站</summary><div class="info"><p>10:00 退房，可寄存行李。免費送達車站或雪場（二選一）。若繼續滑雪，16:30 免費回民宿取行李，送車站 ¥3,000／次。</p><p>其他時段雪場 → 民宿 → 車站：¥6,000／次。</p></div></details><details><summary>餐飲與出發前確認</summary><p>民宿火鍋需提前預約：麻辣鍋、壽喜燒、雞湯鍋、狼谷限定鍋。外出用餐送車站 ¥3,000／次，協助叫車約 ¥3,500–3,800。</p><p>出發前確認聯絡方式、入住人數與房型、抵達日期時間、雪具及教練預約。</p></details></div><div class="notice">1/8 預計搭 10:00 免費接駁；1/10 建議預約中午送站，確切時間與費用請向民宿確認。</div></section></aside></div><footer>行程手帳 V5.1 · 時間皆為當地時間 · 航班及車次未確認者為暫定</footer><dialog id="finder"><div class="top"><h2>搜尋六天行程</h2><button onclick="this.closest('dialog').close()">關閉</button></div><input id="lookup" type="search" placeholder="名稱、備註、日期或時間" aria-label="搜尋六天行程"><div id="matches"></div></dialog><dialog id="options"><h2 id="whichEvent"></h2><div id="choices"></div><button onclick="this.closest('dialog').close()">取消</button></dialog><dialog id="alarm"><div class="top"><h2>下一站提醒</h2><button data-close>關閉</button></div><p>依每筆行程的當地時間提醒，略過時間待定的項目。請保持網頁開啟並在前景使用，鎖屏或背景時無法保證提醒。</p><label>提前多久<select id="lead"><option value="0">關閉</option><option value="5">5 分鐘</option><option value="10">10 分鐘</option><option value="15">15 分鐘</option><option value="30">30 分鐘</option><option value="60">1 小時</option></select></label><button class="primary" id="setAlarm">套用至此裝置</button></dialog>
+<dialog id="book"><div class="top"><h2>共同記帳</h2><button data-close>關閉</button></div><div id="overview"><div id="budgetBox"></div><div id="balance"></div><div class="pair"><button id="newPay" class="primary">＋ 記一筆</button><button id="prefs">成員與預算</button></div><div id="stats"></div><div class="pair"><select id="billDay" aria-label="日期篩選"><option value="-1">全部日期</option></select><input type="search" id="billSearch" placeholder="搜尋支出或分類"></div><div id="bills"></div></div>
+<form hidden id="config"><strong>付款人名單</strong><div id="peopleList"></div><small>改名會同步更新舊帳。移除有紀錄的旅伴會保留原分攤，可隨時重新加入。</small><label>全程預算（台幣）<input id="limit" type="number" min="0" max="999999999" placeholder="留空不設限"></label><label>1 日圓換算台幣（手動匯率）<input id="fx" type="number" step="any" min="0.000001" max="100" placeholder="填入實際換匯匯率"></label><p>此匯率會套用至整趟支出，實際分帳仍依原幣計算。</p><div class="pair"><button type="button" id="backCfg">返回</button><button class="primary">儲存設定</button></div></form>
+<form id="bill" hidden><h3 id="billTitle"></h3><div class="pair"><label>金額<input id="amount" required type="text" inputmode="numeric" maxlength="22" placeholder="0" autocomplete="off"></label><label>幣別<select id="unit"><option>JPY</option><option>TWD</option></select></label></div>
+<label>支出項目（選填）<input maxlength="60" id="what" placeholder="例如：新幹線車票"></label>
+<div class="pair"><label>付款人<select id="paid"></select></label><label>日期<select id="when"></select></label></div>
+<details id="inlineRoster"><summary>＋ 新增、修改或移除付款人</summary><div id="inPeople"></div><small>名單變更會隨支出一起儲存。改名也會更新舊帳。</small></details>
+<div class="line5"><b>誰分攤</b><button type="button" id="allShare">全員平分</button><button type="button" id="selfShare">付款人自付</button></div><div id="shareList"></div><p id="approx" aria-live="polite"></p><div class="pair"><label>分類<select id="category"><option>餐飲</option><option>交通</option><option>住宿</option><option>滑雪</option><option>購物</option><option>其他</option></select></label><label>付款方式<select id="method"><option>現金</option><option>信用卡</option><option>交通卡</option><option>其他</option></select></label></div><div class="pair"><button type="button" id="resetBill">取消</button><button class="primary" id="saveBill">儲存支出</button></div></form></dialog>
 <dialog id="hub"><div class="top"><h2 id="hubTitle"></h2><button data-close>關閉</button></div><div id="hubBody"></div></dialog>
 <dialog id="download"<dialog id="download"><div class="top"><h2>離線行程</h2><button data-close>關閉</button></div><p>開啟後，本機可離線查看最近同步的行程、附件和帳本。此裝置的其他使用者也能查看，限私人裝置使用。登出會清除快取資料。</p><button id="enableCache">啟用離線瀏覽</button><p id="cacheInfo"></p><a href="./offline.html">開啟離線閱覽頁</a><hr><h3>另存單一檔案</h3><p>儲存六天行程、照片、交通與住宿資訊，無網路時從「檔案」開啟。此唯讀副本不含帳本，不會自動更新。改完行程請重新下載。</p><p>檔案未加密，登出後仍可閱讀。請只存放在私人裝置。地圖導航需要 Google 地圖支援。</p><button class="primary" id="getTrip">下載離線版 HTML</button></dialog><dialog id="organize"><div class="top"><h2 id="orgTitle"></h2><button data-close>關閉</button></div><div id="orgBody"></div></dialog><div id="dock"><button data-go="days">行程</button><button data-go="routeDay">路線</button><button id="dockAdd">＋ 新增</button><button data-go="money">記帳</button><button data-go="tickets">憑證</button></div></main><div id="toast" role="status" aria-live="polite" hidden></div><dialog id="editor"><form id="form"><h2 id="editorTitle">新增行程</h2><div class="clock"><label for="time">時間</label><div class="clockRow"><input id="time" type="text" inputmode="numeric" placeholder="09:30" maxlength="5" autocomplete="off"><select id="hh" aria-label="小時"><option value="">時</option></select><select id="mm" aria-label="分鐘"><option value="">分</option></select></div><small>輸入 930 或 09:30，也可選時、分。留空為待定。</small></div><label>結束時間（選填，同日）<input type="time" id="finish"></label><label>行程名稱<input id="name" maxlength="100" required placeholder="例如：搭乘 Skyliner"></label><label>導航目的地（建議填地址或店名）<input id="dest" maxlength="200" placeholder="留空時用行程名稱搜尋"></label><label>當地時區<select id="zone"><option value="JP">日本</option><option value="TW">台灣</option></select></label><label>備註<textarea id="note" maxlength="2000"></textarea></label><label>狀態<select id="state"><option>暫定</option><option>已確認</option><option>待安排</option></select></label><div class="photo-tools"><label for="photo">行程圖片（選填）</label><input id="photo" type="file" accept="image/jpeg,image/png,image/webp"><p class="photo-hint">支援 JPG、PNG、WebP，單張原檔最多 10 MB，自動縮小壓縮。每筆行程一張。</p><img id="photoPreview" class="photo-preview" alt="圖片預覽" hidden><button type="button" id="removePhoto" hidden>移除圖片</button><p id="photoMessage" class="photo-hint" role="status"></p></div><details id="attach"><summary>更多圖片、PDF 與憑證</summary><p>每筆最多 6 個附檔，單份 PDF 上限 1.5 MB。全行程含圖片約可存 2.5 MB 二進位資料。</p><input type="file" multiple id="assets" accept="image/png,image/jpeg,image/webp,application/pdf"><div id="draftList"></div></details><p id="formError" class="form-error" role="alert" hidden></p><div class="top"><button type="button" id="cancel">取消</button><button class="primary" type="submit">儲存行程</button></div></form></dialog><dialog id="photoViewer"><button type="button" id="closePhoto">關閉圖片</button><img id="fullPhoto" alt="行程圖片"></dialog><dialog id="sideManageDialog"><h2>管理側欄</h2><p class="muted">新增細項時可指定任意日期，新增後即可上下排序。全程排序會顯示所有細項。</p><div class="side-manage-actions"><button type="button" id="sideManageTransport" class="primary">＋ 新增交通資訊</button><button type="button" id="sideManageStay" class="primary">＋ 新增民宿資訊</button><button type="button" id="sideManageAll">查看全部側欄並排序</button><button type="button" id="sideManageClose">關閉</button></div></dialog><dialog id="sideEditor"><form id="sideForm"><h2 id="sideEditorTitle">編輯資訊</h2><label>標題<input id="sideTitle" maxlength="120" required></label><label id="sideBodyLabel">細項文字<textarea id="sideBody" maxlength="4000" placeholder="可換行輸入多項資訊"></textarea></label><div id="sideDatesField" hidden><span>顯示日期</span><div class="side-date-select" id="sideDates"></div><p class="side-days-hint">可選 1/5 至 1/10 任意日期；儲存後立即套用，全程總覽一律顯示。</p></div><div id="sideLinksLabel" hidden><strong>相關連結</strong><div id="sideLinks"></div><button type="button" id="addLink">＋ 新增連結</button> <small>最多 5 個</small></div><p id="sideError" class="form-error" role="alert"></p><div class="top"><button type="button" id="sideCancel">取消</button><button type="submit" class="primary">儲存修改</button></div></form></dialog><dialog id="coverEditor"><form id="coverForm"><h2>編輯旅遊封面</h2><label>英文小標<input id="editEyebrow" maxlength="100" required></label><label>旅遊名稱<input id="editTitle" maxlength="80" required></label><label>日期／天數／人數<input id="editSubtitle" maxlength="120" required></label><p class="form-error" id="coverError" role="alert"></p><div class="cover-buttons"><button type="button" id="coverCancel">取消</button><button type="submit" class="primary">儲存</button></div></form></dialog><script>
 'use strict';
@@ -399,43 +418,104 @@ function updateNext(){
  if(names.length)toast('行程提醒｜'+names.join('、'))
  }
 }
+const money=n=>n.toLocaleString('en-US'),fmtCash=(u,n)=>(u==='JPY'?'¥':'NT$ ')+money(n);
+const memberIds=b=>b.people.map((_,i)=>i).filter(i=>!b.retired?.includes(i));
+const participants=r=>r.members??(r.split===2?[0,1]:[r.split]);
 function validBook(b){
- return b===undefined||!!(b&&Array.isArray(b.people)&&b.people.length===2&&b.people.every(n=>typeof n==='string'&&n.trim()&&n.length<=12)&&Array.isArray(b.rows)&&b.rows.length<=1000&&b.rows.every(r=>r&&typeof r.what==='string'&&r.what.trim()&&r.what.length<=60&&Number.isInteger(r.amount)&&r.amount>0&&r.amount<=99999999&&['JPY','TWD'].includes(r.unit)&&[0,1].includes(r.paid)&&[0,1,2].includes(r.split)&&Number.isInteger(r.day)&&r.day>=0&&r.day<6))
+ if(b===undefined)return true;
+ if(!b||!Array.isArray(b.people)||!b.people.length||!b.people.every(n=>typeof n==='string'&&n.trim()&&n.length<=24))return false;
+ const id=i=>Number.isInteger(i)&&i>=0&&i<b.people.length;
+ return (b.retired===undefined||Array.isArray(b.retired)&&b.retired.every(id))&&memberIds(b).length>0&&Array.isArray(b.rows)&&b.rows.length<=1000&&b.rows.every(r=>r&&typeof r.what==='string'&&r.what.trim()&&r.what.length<=60&&Number.isInteger(r.amount)&&r.amount>0&&r.amount<=99999999&&['JPY','TWD'].includes(r.unit)&&id(r.paid)&&Array.isArray(participants(r))&&participants(r).length&&participants(r).every(id)&&new Set(participants(r)).size===participants(r).length&&Number.isInteger(r.day)&&r.day>=0&&r.day<6)
 }
 function bookData(){return structuredClone(sideData.book||{people:['旅伴 A','旅伴 B'],rows:[]})}
-function totals(b){
- return ['JPY','TWD'].map(unit=>{
- let total=0,net=0;
- for(const r of b.rows.filter(x=>x.unit===unit)){
- total+=r.amount;
- const owed=r.split===2?Math.floor(r.amount/2):r.paid===r.split?0:r.amount;
- net+=r.paid===0?owed:-owed
+function shares(r){
+ const ids=[...participants(r)].sort((a,b)=>(b===r.paid)-(a===r.paid)||a-b),q=Math.floor(r.amount/ids.length);
+ return ids.map((id,k)=>[id,q+Number(k<r.amount%ids.length)])
+}
+function settle(b,unit){
+ const paid=b.people.map(()=>0),owed=paid.slice(),moves=[];let sum=0;
+ for(const r of b.rows)if(r.unit===unit){sum+=r.amount;paid[r.paid]+=r.amount;for(const [i,n] of shares(r))owed[i]+=n}
+ const net=paid.map((v,i)=>v-owed[i]),left=net.slice();
+ for(let i=0;i<left.length;i++)if(left[i]<0)for(let j=0;j<left.length&&left[i]<0;j++)if(left[j]>0){
+ const n=Math.min(-left[i],left[j]);left[i]+=n;left[j]-=n;moves.push([i,j,n])}
+ return {sum,paid,owed,net,moves}
+}
+function summaryOf(b,box){
+ box.replaceChildren();
+ for(const u of ['JPY','TWD']){
+ const {sum,paid,owed,net,moves}=settle(b,u);if(!sum)continue;
+ const cash=n=>fmtCash(u,n),part=el('div',undefined,'sumPart');
+ part.append(el('small',u+'　全程合計 '+cash(sum)));
+ if(!moves.length)part.append(el('strong','已平衡，無須轉帳'));
+ for(const [i,j,n] of moves)part.append(el('strong',b.people[i]+' 應付 '+b.people[j]+' '+cash(n)));
+ const grid=el('div',undefined,'cashGrid');for(const title of ['旅伴','已付','應分攤','差額'])grid.append(el('small',title));
+ b.people.forEach((name,i)=>{if(!paid[i]&&!owed[i])return;for(const t of [name,money(paid[i]),money(owed[i]),net[i]===0?'平衡':(net[i]>0?'收 ':'付 ')+money(Math.abs(net[i]))])grid.append(el('span',t))});
+ part.append(grid);box.append(part)
  }
- return unit+'　合計 '+total.toLocaleString()+'　'+(net?b.people[net>0?1:0]+' 應付 '+b.people[net>0?0:1]+' '+Math.abs(net).toLocaleString():'已平衡')
- }).join('\n')
+ if(!b.rows.length)box.append(el('span','新增第一筆支出後，這裡會顯示誰要付給誰。'))
 }
-function fillBill(k=-1){
- const b=bookData();billIndex=k;
- const r=b.rows[k]||{what:'',amount:'',unit:'JPY',day:Math.max(0,selected),paid:0,split:2};
- for(const id of ['what','amount','unit','paid','split'])$(id).value=r[id];
- $('when').value=r.day;$('saveBill').textContent=k<0?'儲存支出':'更新支出'
+let working,lastPay={},selectedIds=[];
+function roster(target){
+ const box=$(target);box.replaceChildren();
+ working.people.forEach((name,i)=>{
+ const off=working.retired?.includes(i),line=el('div',undefined,'personRow'),input=el('input');input.value=name;input.maxLength=24;input.setAttribute('aria-label','旅伴 '+(i+1)+' 姓名');
+ input.oninput=()=>{working.people[i]=input.value;if(target==='inPeople')pickers(+$('paid').value)};
+ line.append(input,btn(off?'重新加入':'移除',()=>{
+ const activeIds=memberIds(working);if(!off&&activeIds.length===1)return alert('請至少保留一位付款人。');
+ const used=working.rows.some(r=>r.paid===i||participants(r).includes(i));
+ if(!off&&used&&!confirm('將此人移出新支出名單？舊帳與應收付金額會保留。'))return;
+ const payer=+$('paid').value;
+ if(off){working.retired=working.retired.filter(x=>x!==i);if(billIndex<0)selectedIds.push(i)}
+ else if(!used&&billIndex<0){working.people.splice(i,1);const shift=a=>a>i?a-1:a;
+ working.rows.forEach(r=>{r.members=participants(r).map(shift);r.paid=shift(r.paid)});working.retired=(working.retired||[]).map(shift);selectedIds=selectedIds.filter(x=>x!==i).map(shift);
+ if(target==='inPeople')$('paid').value=shift(payer)}
+ else{working.retired=[...(working.retired||[]),i];if(billIndex<0)selectedIds=selectedIds.filter(x=>x!==i)}
+ roster(target);if(target==='inPeople')pickers(+$('paid').value)
+ }));box.append(line)
+ });
+ box.append(btn('＋ 新增付款人',()=>{
+ working.people.push('');const i=working.people.length-1;
+ if(billIndex<0)selectedIds.push(i);
+ roster(target);if(target==='inPeople')pickers(i);
+ box.querySelectorAll('input')[i].focus()
+ }))
 }
-function names(){
- ['pa','pb'].forEach((id,i)=>{const name=$(id).value.trim()||('旅伴 '+(i?'B':'A'));$('paid').options[i].textContent=name;$('split').options[i+1].textContent=name+' 個人'})
+function pickers(payer){
+ const orig=working.rows[billIndex],ids=memberIds(working),opts=orig?[...new Set([...ids,orig.paid,...participants(orig)])]:ids;
+ $('paid').replaceChildren();$('shareList').replaceChildren();
+ for(const i of opts){
+ const name=working.people[i].trim()||'旅伴 '+(i+1);
+ $('paid').add(new Option(name,i));const label=el('label'),c=el('input');c.type='checkbox';c.value=i;c.checked=selectedIds.includes(i);
+ c.onchange=()=>{selectedIds=[...$('shareList').querySelectorAll(':checked')].map(x=>+x.value);estimate()};label.append(c,el('span',name));$('shareList').append(label)
+ }
+ $('paid').value=opts.includes(payer)?payer:ids[0];estimate()
 }
-function tabBook(id){
- for(const k of ['overview','bill','config'])$(k).hidden=k!==id;
- $('book').scrollTop=0
+function enterBill(k=-1){
+ working=bookData();billIndex=k;const r=working.rows[k],ids=memberIds(working);
+ $('what').value=r?.what||'';$('amount').value=r?.amount||'';$('when').value=r?.day??(selected>=0?selected:lastPay.day??0);
+ $('unit').value=r?.unit||lastPay.unit||'JPY';$('category').value=r?.category||'其他';$('method').value=r?.method||lastPay.method||'其他';
+ selectedIds=r?[...participants(r)]:ids;$('inlineRoster').open=false;roster('inPeople');pickers(r?.paid??lastPay.paid);
+ $('billTitle').textContent=r?'修改支出':'新增支出';$('saveBill').textContent=r?'更新支出':'儲存支出';tabBook('bill');$('amount').focus();$('amount').select()
 }
+function amountValue(){
+ const s=$('amount').value.normalize('NFKC').trim().replace(/^(?:NT\$|¥|JPY|TWD|\$)\s*/i,'');
+ return /^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(s)?Number(s.replaceAll(',','')):NaN
+}
+function estimate(){
+ if(!working)return;
+ const amount=amountValue(),unit=$('unit').value,paid=+$('paid').value,box=$('approx');
+ if(!selectedIds.length){box.textContent='至少選一位分攤者';return}
+ if(!Number.isSafeInteger(amount)||amount<1||amount>99999999){box.textContent=$('amount').value?'請輸入 1 至 99,999,999 的整數':'輸入金額後，這裡會顯示每人分攤。';return}
+ const r={amount,unit,paid,members:selectedIds},a=shares(r);
+ box.textContent='這筆分攤　'+a.map(([i,v])=>working.people[i]+' '+fmtCash(unit,v)).join('、')+(unit==='JPY'&&working.fx?'\n換算合計約 '+nt(amount*working.fx):'');
+ const b=structuredClone(working);if(billIndex<0)b.rows.push(r);else b.rows[billIndex]=r;
+ const moves=settle(b,unit).moves;box.textContent+='\n存後全程　'+(moves.map(([i,j,v])=>b.people[i]+' → '+b.people[j]+' '+fmtCash(unit,v)).join('、')||'已平衡')
+}
+function tabBook(id){for(const k of ['overview','bill','config'])$(k).hidden=k!==id;$('book').scrollTop=0}
 function cost(r,b){return r.unit==='JPY'?r.amount*(b.fx||0):r.amount}
 const nt=n=>'NT$ '+Math.round(n).toLocaleString('en-US');
-function enterBill(k=-1){
- fillBill(k);const r=bookData().rows[k];$('category').value=r?.category||'其他';$('method').value=r?.method||'其他';
- $('billTitle').textContent=r?'修改支出':'新增支出';tabBook('bill');estimate();$('what').focus()
-}
-function estimate(){const b=bookData();$('approx').textContent=$('unit').value==='JPY'?(b.fx?'約 '+nt(+$('amount').value*b.fx):'設定匯率後可顯示台幣估算'):'以台幣記帳'}
 async function submitBook(b){
- if(!validBook(b)||b.people[0]===b.people[1])return alert('請確認兩位名稱不同、金額與項目有效，帳本最多 1000 筆。');
+ b.people=b.people.map(n=>n.trim());if(!validBook(b)||new Set(b.people).size!==b.people.length)return alert('請確認每個姓名有填寫且未重複、金額與項目有效，帳本最多 1000 筆。');
  if(!active||busy||!navigator.onLine)return alert('請連線後再儲存');
  $('book').close();sideData.book=b;const ok=await cloudCommit();
  if(ok&&active){$('billDay').value='-1';$('billSearch').value='';showBook();toast('帳本已儲存')}
@@ -444,22 +524,23 @@ function drawBills(){
  const b=bookData(),list=$('bills'),day=+$('billDay').value,q=$('billSearch').value.trim().toLowerCase();
  list.replaceChildren();
  const rows=b.rows.map((r,k)=>({r,k})).filter(({r})=>(day<0||r.day===day)&&[r.what,r.category,r.method,b.people[r.paid]].join(' ').toLowerCase().includes(q)).reverse().sort((a,b)=>b.r.day-a.r.day);
+ if(day>=0||q)list.append(el('strong','篩選小計　'+['JPY','TWD'].map(u=>fmtCash(u,rows.reduce((a,{r})=>a+(r.unit===u?r.amount:0),0))).join('、')));
  if(!rows.length)list.append(el('p',b.rows.length?'沒有符合的消費':'還沒有支出，點「記一筆」開始。'));
  for(const {r,k} of rows){
  const row=el('article'),top=el('div',undefined,'line5');
  top.append(el('strong',r.what),el('b',r.unit+' '+r.amount.toLocaleString()));
- row.append(top,el('small',[dates[r.day],r.category,r.method,b.people[r.paid]+' 付',r.split===2?'平分':b.people[r.split]+' 個人'].filter(Boolean).join(' · ')),btn('編輯',()=>enterBill(k)),btn('刪除',()=>{if(confirm('刪除「'+r.what+'」？')){b.rows.splice(k,1);submitBook(b)}}));list.append(row)
+ row.append(top,el('small',[dates[r.day],r.category,r.method,b.people[r.paid]+' 付',participants(r).length+' 人分攤'].filter(Boolean).join(' · ')),el('small',shares(r).map(([i,v])=>b.people[i]+' '+fmtCash(r.unit,v)).join('、')),btn('編輯',()=>enterBill(k)),btn('刪除',()=>{if(confirm('刪除「'+r.what+'」？')){b.rows.splice(k,1);submitBook(b)}}));list.append(row)
  }
 }
 function showBook(){
- const b=bookData();$('pa').value=b.people[0];$('pb').value=b.people[1];names();
+ const b=bookData();billIndex=-1;
  $('limit').value=b.limit||'';$('fx').value=b.fx||'';tabBook('overview');
  const box=$('budgetBox'),sum=b.rows.reduce((n,r)=>n+cost(r,b),0),missing=!b.fx&&b.rows.some(r=>r.unit==='JPY');
- box.replaceChildren(el('small','全程支出　/　'+b.rows.length+' 筆'),el('h2',missing?'日幣、台幣分開計算':nt(sum)));
- if(missing)box.append(el('small','請先設定換匯匯率，才能計算剩餘預算'));
+ box.replaceChildren(el('small','全程支出　/　'+b.rows.length+' 筆'),el('h2',missing?['JPY','TWD'].map(u=>{const n=settle(b,u).sum;return n?fmtCash(u,n):''}).filter(Boolean).join(' ＋ '):nt(sum)));
+ if(missing)box.append(el('small','設定匯率後可看台幣預算，分帳已按原幣計算'));
  else if(b.limit){const bar=el('progress');bar.max=b.limit;bar.value=sum;box.append(bar,el('div',(sum>b.limit?'超支 ':'剩餘 ')+nt(Math.abs(b.limit-sum))+'　／　預算 '+nt(b.limit)))}
  else box.append(el('small','可設定兩人總預算'));
- $('balance').textContent=totals(b);$('stats').replaceChildren();
+ summaryOf(b,$('balance'));$('stats').replaceChildren();
  if(!missing&&sum){const d=el('details');d.append(el('summary','分類與每日支出（台幣估算）'));
  for(const key of ['category','day']){const map=new Map();for(const r of b.rows){const name=key==='day'?dates[r.day]:r.category||'其他';map.set(name,(map.get(name)||0)+cost(r,b))}
  for(const [name,n] of map)d.append(el('div',name+'　'+nt(n)));d.append(el('hr'))}
@@ -492,12 +573,13 @@ window.addEventListener('DOMContentLoaded',()=>{
  $('remind').onclick=()=>{$('lead').value=advance;$('alarm').showModal()};
  $('setAlarm').onclick=()=>{advance=Number($('lead').value);try{localStorage.setItem('winter-lead',advance)}catch{}$('alarm').close();updateNext()};
  dates.forEach((d,i)=>$('when').add(new Option(d,i)));
- $('money').onclick=showBook;$('resetBill').onclick=()=>showBook();$('pa').oninput=$('pb').oninput=names;
+ $('money').onclick=showBook;$('resetBill').onclick=()=>showBook();
  $('bill').onsubmit=ev=>{
- ev.preventDefault();const b=bookData();b.people=[$('pa').value.trim(),$('pb').value.trim()];
- const r={category:$('category').value,method:$('method').value,what:$('what').value.trim(),amount:Number($('amount').value),unit:$('unit').value,paid:Number($('paid').value),split:Number($('split').value),day:Number($('when').value)};
+ ev.preventDefault();const b=structuredClone(working);
+ const r={category:$('category').value,method:$('method').value,what:$('what').value.trim()||$('category').value,amount:amountValue(),unit:$('unit').value,paid:Number($('paid').value),members:[...selectedIds],split:selectedIds.length===1?selectedIds[0]:2,day:Number($('when').value)};
+ if(!selectedIds.length)return alert('至少選擇一位分攤者');if(!Number.isSafeInteger(r.amount)||r.amount<1||r.amount>99999999)return alert('金額請輸入 1 到 99,999,999 的整數');
  if(billIndex<0)b.rows.push(r);else b.rows[billIndex]=r;
- submitBook(b)
+ lastPay={paid:r.paid,unit:r.unit,method:r.method,day:r.day};submitBook(b)
  };
  setInterval(()=>{if(active)updateNext()},15000);document.addEventListener('visibilitychange',()=>{if(active)updateNext()})
 })
@@ -715,9 +797,13 @@ function organize(i=-1){
 }
 
 $('assets').onchange=attachFiles;
-$('newPay').onclick=()=>enterBill();$('prefs').onclick=()=>tabBook('config');$('backCfg').onclick=showBook;
-$('config').onsubmit=ev=>{ev.preventDefault();const b=bookData();b.people=[$('pa').value.trim(),$('pb').value.trim()];b.limit=+$('limit').value;b.fx=+$('fx').value;submitBook(b)};
-$('amount').oninput=$('unit').onchange=estimate;
+$('newPay').onclick=()=>enterBill();$('prefs').onclick=()=>{working=bookData();billIndex=-1;roster('peopleList');tabBook('config')};$('backCfg').onclick=showBook;
+$('config').onsubmit=ev=>{ev.preventDefault();const b=structuredClone(working);b.limit=+$('limit').value;b.fx=+$('fx').value;submitBook(b)};
+$('allShare').onclick=()=>{selectedIds=memberIds(working);pickers(+$('paid').value)};
+$('selfShare').onclick=()=>{selectedIds=[+$('paid').value];pickers(+$('paid').value)};
+$('paid').onchange=estimate;
+$('amount').oninput=()=>{const text=$('amount').value.normalize('NFKC').trim();if(/^(¥|JPY)/i.test(text))$('unit').value='JPY';if(/^(NT\$|TWD)/i.test(text))$('unit').value='TWD';estimate()};
+$('unit').onchange=()=>{const amount=amountValue();if(Number.isSafeInteger(amount))$('amount').value=amount;estimate()};
 dates.forEach((d,i)=>$('billDay').add(new Option(d,i)));$('billDay').onchange=$('billSearch').oninput=drawBills;
 $('versions').onclick=versions;$('routeDay').onclick=()=>routes(Math.max(0,selected));$('tickets').onclick=()=>tickets();$('forecast').onclick=weather;
 $('dockAdd').onclick=()=>openEditor(selected<0?Math.max(todayIdx,0):selected,-1);
