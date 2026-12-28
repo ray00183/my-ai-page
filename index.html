@@ -63,547 +63,71 @@ aside.managing section{border-color:#8eaea5}aside .side-item-wrap{margin:8px 0}a
 .toolbar #status{grid-column:1/-1;margin:0;justify-self:start;padding:3px 9px;font-size:11px;max-width:100%}
 }
 @media print{#moreToolsToggle,.more-tools{display:none!important}}
-@media screen{
-:root{--paper:#eff4f6;--ink:#183646;--accent:#176362;--muted:#506976;--line:#d8e4e8}
-body{background:linear-gradient(#dae9ef,transparent 420px),var(--paper);min-height:100vh}
-main{max-width:1120px}header,.land{background:linear-gradient(112deg,#112f43,#246072);position:relative;overflow:hidden}
-header svg,.land svg{display:block;position:absolute;right:0;bottom:0;width:min(57%,620px);opacity:1}
-.cover-content{position:relative;z-index:1;pointer-events:none}
-#editCover{z-index:3}
-section,header{box-shadow:0 6px 23px #15394e09}
-#cloudGate section{padding:0 24px 22px;overflow:hidden;border-radius:22px}
-.land{height:138px;margin:0 -24px 22px;color:#e0f2f5;padding:18px;font:11px system-ui;letter-spacing:2px}
-.land svg{width:90%}#cloudLogin button{width:100%}
-#cloudLogin input:not([type=checkbox]),#lookup{font-size:16px;padding:12px;border-radius:12px}
-#days{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;min-width:0;position:static}
-#days button{min-width:0;padding:7px 0;border-radius:13px}
-#days .active,.summary .active{background:#184c5b;color:white}
-#days strong,.time{font-variant-numeric:tabular-nums}
-#schedule .event{position:relative;grid-template-columns:68px minmax(0,1fr) 42px;gap:10px;padding:17px 0}
-#schedule .actions{grid-column:3;grid-row:1}
-#schedule .actions button{color:var(--accent);font-size:16px;padding:0;width:42px;height:42px;background:transparent}
-#schedule .event:before{content:"";position:absolute;left:60px;top:0;bottom:0;border-left:1px solid var(--line)}
-#schedule .event:after{content:"";position:absolute;left:57px;top:25px;width:7px;height:7px;border-radius:50%;background:#348580;box-shadow:0 0 0 3px white}
-#schedule .time{font-size:15px;font-weight:700}
-#schedule .event p{font-size:14px;line-height:1.75}
-#schedule.compact .event p,#schedule.compact .event img,#schedule.compact .event button:has(img){display:none}
-#schedule.compact .event{padding:10px 0}
-#schedule.compact .event:after{top:18px}
-#schedule section{scroll-margin-top:100px}
-#schedule .found{background:#fff3d9}
-#finder,#options{width:min(440px,94vw);max-height:80dvh;overflow:auto}
-#options button,#matches button{display:block;width:100%;margin:8px 0;overflow-wrap:anywhere}
-#matches button{text-align:left}#matches small{display:block;color:var(--accent)}
-#lookup{width:100%}
-#searchTrip,#density{min-height:42px}
-@media(max-width:760px){
-main{padding:10px}header{padding:40px 16px 16px}header svg{width:68%;opacity:.74}
-#coverTitle{font-size:26px;text-shadow:0 1px 6px #143441}
-#coverSubtitle{font-size:12px;text-shadow:0 1px 4px #143441}
-.days-head{margin:4px 0}
-#days{padding:6px 0;gap:3px}#days strong{font-size:15px}#days span{font-size:11px}#days .meta{display:none}
-.toolbar{margin:8px 0;gap:5px}.toolbar>button{flex:1 1 20%;padding:6px 1px;font-size:12px;min-height:42px}
-#schedule .summary{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
-#schedule .chip{font-size:12px;padding:6px 0;min-height:40px}
-#schedule section{padding:13px}#schedule .event{grid-template-columns:58px minmax(0,1fr) 38px;gap:6px}
-#schedule .event:before{left:51px}#schedule .event:after{left:48px}
-#schedule .actions button{width:38px}#schedule .event strong{font-size:15px}
-}
-}
-@media print{#finder,#options{display:none}}
-#days button{text-align:center;align-items:center;justify-content:center}@media screen and (max-width:760px){.toolbar>button{min-width:0!important;flex:1 1 21%!important;font-size:12px!important;padding:4px 0!important}} #travel{margin:12px 0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-#nextStop{flex:1 1 300px;min-width:0;overflow-wrap:anywhere}
-#nextStop small{display:block;color:var(--accent);font-weight:700}
-.tripBtns,.pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
-.tripBtns{flex:1 1 290px}.tripBtns button,.pair button{font-size:13px;padding:6px 2px;min-height:44px}
-#money{background:#184c5b;color:white}
-.route{display:block;width:fit-content;text-decoration:none;font-size:13px;font-weight:600;color:#176362;line-height:2.5;overflow-wrap:anywhere}
-#schedule.compact .route{display:none}
-#book,#alarm,#download{width:min(94vw,490px);max-height:88dvh;overflow:auto}
-#book input,#book select,#alarm select{width:100%;min-width:0;font-size:16px;padding:10px}
-.pair{grid-template-columns:1fr 1fr}.pair label{min-width:0}
-#balance{background:#e9f4f2;color:#16474a;padding:12px;border-radius:12px;white-space:pre-line;overflow-wrap:anywhere}
-#bills article{border-top:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere}
-#bills button{margin:4px}#book p{font-size:13px}
-#nextStop.soon{border-left:4px solid #cf743d;padding-left:10px}
-@media print{#travel,.route{display:none}}
-.route{display:flex;flex-wrap:wrap;gap:4px 12px;max-width:100%}.route a{display:inline-flex;align-items:center;min-height:42px;color:#176362;text-decoration:underline;text-underline-offset:4px}@media print{.route{display:none}}#editor,#sideEditor,#organize{width:min(580px,94vw);max-height:90dvh;padding:clamp(18px,3vw,32px);overflow:auto;border-radius:20px}
-#form,#sideEditor form{display:grid;gap:21px;grid-template-columns:minmax(0,1fr)}
-#form>*,#sideEditor form>*{margin:0;min-width:0}
-#form label,#sideEditor label{font-size:15px;line-height:1.55}
-dialog :is(input:not([type=checkbox]),select,textarea){box-sizing:border-box;width:100%;min-width:0;min-height:48px;padding:12px 14px;font:16px/1.45 system-ui;color:#183646;background:white;border:1px solid #b8ccce;border-radius:11px;margin:8px 0 0}
-dialog select:not([multiple]){appearance:none;-webkit-appearance:none;padding-right:30px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='M1 1L7 7L13 1' stroke='%23275f59' stroke-width='1.5' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center}
-.clockRow{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:10px}
-.clock small,.orgRow small{display:block;margin-top:7px;color:#506976;line-height:1.6}
-#form .photo-tools{padding:16px}
-#form .top{position:static;padding:12px 0;background:white;border-top:1px solid var(--line)}
-#form button,#organize button{min-height:44px}
-.orgRow{display:flex;align-items:center;gap:8px;padding:16px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
-.orgRow>div{flex:1 1 135px;overflow-wrap:anywhere}
-.orgRow button{padding:8px 12px}
-.orgRow .danger{color:#a23535}
-#organize .primary{width:100%;margin-top:14px}
-@media(max-width:480px){.clockRow{gap:6px}#form .clockRow select{padding-left:6px;padding-right:18px;background-size:10px;background-position:right 5px center}.clockRow input{padding:10px 8px}#form{gap:18px}}
-#sideLinks .linkPair{padding:14px;background:#f2f7f7;border-radius:14px;margin:10px 0;min-width:0}
-#sideLinks label{display:block;margin:0 0 12px}#sideLinks button{color:#974539}#sideLinksLabel button{min-height:42px}
-#sideLinksLabel small{color:#506976;margin-left:8px}.booking{overflow-wrap:anywhere;white-space:normal}
-</style><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon.png"><style>#tools5,#dock{display:flex;gap:8px;margin:12px 0}
-#tools5 button,#dock button{flex:1;min-height:44px}
-#dock{display:none}
-#hub,#book{width:min(94vw,580px);max-height:90dvh;padding:clamp(16px,4vw,28px);overflow-wrap:anywhere}
-#hub button,#book button{min-height:42px;margin:4px 0}
-#hubBody>button{margin:8px 6px 8px 0}
-#hubBody label,#book label{display:block;margin:14px 0}
-#hubBody select{margin-bottom:12px}
-#book [hidden]{display:none!important}
-#budgetBox{background:linear-gradient(110deg,#14354a,#1c6769);padding:20px;border-radius:16px;color:white;margin:16px 0 0}
-#budgetBox h2{font-size:26px;color:white;margin:6px 0}
-#budgetBox progress{display:block;width:100%;height:12px;accent-color:#edbf86;margin:8px 0}
-#balance{margin:10px 0;font-size:14px;line-height:2}
-#stats details,#attach{margin:12px 0;padding:14px;background:#edf4f5;border-radius:12px}
-summary{cursor:pointer}
-#bills small,.meta5{display:block;color:#476771;margin:6px 0}
-#bills article button{font-size:13px;padding:5px 12px;margin-right:8px}
-#bills article button:last-child{color:#9d4035}
-.line5,.sort5{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid #dae5e7;padding:10px 0;overflow-wrap:anywhere}
-#bills .line5{border:0;padding:0}.line5 b,.line5 button{flex:none}
-.sort5 span{flex:1}.sort5 button{padding:8px 12px}
-.moving{opacity:.5}.target5{background:#ddf0ed}
-#schedule .top,#schedule .btns{flex-wrap:wrap;gap:6px}
-#asset,#assets{max-width:100%}
+#dock,#infoHead{display:none}
+#schedule .event{position:relative;border:0;padding:20px 0;column-gap:24px}
+.event .time{position:relative;text-align:right;line-height:26px}
+.time:after{content:"";position:absolute;right:-17px;top:8px;width:8px;height:8px;border-radius:50%;background:#337367;box-shadow:0 0 0 4px #edf4ef}
+@media(min-width:761px){.wide-day .event:not(:last-child):before{left:94px}}.event:not(:last-child):before{content:"";position:absolute;left:77px;top:32px;bottom:-32px;width:1px;background:#d6e5dd}
+#schedule .event p{line-height:1.75;font-size:14px;color:#526866}
+#schedule .actions button{background:transparent;border:0;padding:5px;color:#55726c}
+#schedule .actions button:last-child{color:#99554a}
+#schedule .event:hover{background:transparent}
 @media screen and (max-width:760px){
- main{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
- #dock{display:flex;position:fixed;bottom:0;left:0;right:0;padding:9px 8px calc(9px + env(safe-area-inset-bottom));margin:0;gap:2px;background:white;border-top:1px solid #cddfe5;z-index:20}
- #dock button,#tools5 button{font-size:13px;padding:5px 1px}
- #dock button{border:0;color:#175157}#dockAdd{background:#184c5b;color:white!important}
- #tools5{gap:4px}#toast{bottom:100px}
- #book .pair>*{min-width:0}
- #book .pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
- #hub,#book{border-radius:20px}
+main{padding:10px 13px calc(95px + env(safe-area-inset-bottom))}
+header{padding:17px;border-radius:17px}header h1{font-size:23px;line-height:1.35;margin:6px 0;letter-spacing:.02em}
+header .eyebrow{font-size:9px;letter-spacing:.1em;padding-right:65px}header p{font-size:12px}
+header .cover-edit{font-size:11px;padding:4px 7px;right:9px;top:9px}
+.countdown{font-size:11px;padding:1px 8px;margin-top:6px}
+.days-head{margin:0;position:sticky;top:0;z-index:6}
+#days{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;padding:9px 0;box-shadow:none}
+#days button{min-width:0;padding:6px 0;text-align:center;border-radius:11px}
+#days strong{font-size:15px}#days span{font-size:11px}#days .meta,#sideTopShortcuts,#mobileSidePanels,#moreToolsToggle{display:none!important}
+.toolbar{display:flex;justify-content:space-between;margin:0 0 10px}
+.toolbar #all{flex:none;width:auto;padding:5px 10px;min-height:34px}
+.toolbar #status{flex:0 1 auto;font-size:11px;max-width:68%}
+#moreTools{display:none}
+.summary{gap:4px;margin-bottom:10px}.summary .chip{flex:auto;padding:5px 3px;font-size:11px}
+#schedule>section{padding:15px}.layout #schedule .event{grid-template-columns:45px minmax(0,1fr);row-gap:2px;padding:14px 0}
+.event:not(:last-child):before{left:57px;top:26px;bottom:-26px}
+.time{font-size:14px}.event strong{font-size:16px}.event .tag{font-size:10px;padding:1px 5px}
+#schedule .actions{gap:8px}#schedule .actions button{min-height:32px}
+#schedule .top h2{font-size:19px}.day-place{margin:6px 0}
+#dock{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;bottom:0;left:0;right:0;z-index:10;background:#fff;border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -5px 24px #183e430a}
+#dock button{display:grid;justify-items:center;gap:2px;color:#546b66;font-size:12px;border:0;padding:6px;background:none}
+#dock button.active{background:#e6f1eb;color:#17584d;font-weight:700}
+#dock svg{width:21px;height:21px}
+#toast{bottom:calc(85px + env(safe-area-inset-bottom))}
+main[data-view="0"] aside,main:not([data-view="0"]) #schedule,main:not([data-view="0"]) .days-head,main:not([data-view="0"]) #all{display:none!important}
+main:not([data-view="0"]) #infoHead{display:block;margin:17px 0 8px;font-size:21px}
+main[data-view="3"] #moreTools{display:grid;width:100%;border:0;padding:0}
+main[data-view="3"] #moreTools button{min-height:46px}
+main[data-view="3"] #cloudLogout{color:#994d42}
+aside .quick{grid-template-columns:repeat(2,minmax(0,1fr))}aside .quick div{overflow-wrap:anywhere}
+aside summary{overflow-wrap:anywhere}footer{font-size:11px}
 }
-@media print{#tools5,#dock{display:none}}
-@media screen and (max-width:760px){
- #tools5 #routeDay,#tools5 #tickets,#travel #money{display:none}
- #travel .tripBtns{grid-template-columns:1fr 1fr}
- #travel{gap:6px;padding:10px 14px}
- #tools5{margin:6px 0}
- main .toolbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
- main .toolbar>button{width:100%;min-width:0!important;white-space:normal!important}
- #moreTools,#status{grid-column:1/-1}
- #schedule .top{align-items:center}
- #schedule .top .btns{width:100%;justify-content:flex-start}
- #schedule .top .btns button{flex:1;min-height:42px}
- #schedule .top .btns .primary{flex:1}
-}
-#book #balance{white-space:pre-line}
-#book #overview .pair button{min-height:46px}
-#book .top{position:sticky;top:-1px;background:#fff;z-index:3;padding-bottom:4px}
-</style><style>
-#book .personRow{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;margin:10px 0}
-#book .personRow input{margin:0}
-#book .personRow button{color:#98432e}
-#shareList{display:flex;gap:8px;flex-wrap:wrap}
-#book #shareList label{display:flex;align-items:center;gap:6px;margin:8px 0;border:1px solid #c1d2d8;padding:9px 11px;border-radius:12px}
-#book #shareList label:has(:checked){background:#e0f4ef;border-color:#278476}
-#book #shareList input{width:17px;min-height:0;height:17px;padding:0;margin:0;accent-color:#176362}
-#book #amount{font-size:21px;font-weight:700;height:51px}
-#book #unit{height:51px}
-#book #approx{background:#edf5f5;border-radius:12px;padding:12px;white-space:pre-line;font-size:14px}
-#book .line5 button{padding:7px;font-size:13px}
-#book .sumPart strong{display:block;font-size:17px}
-.cashGrid{display:grid;grid-template-columns:1fr 1fr 1fr 1.15fr;text-align:right;font-size:13px;gap:3px 6px;font-variant-numeric:tabular-nums}
-.cashGrid>*:nth-child(4n+1){text-align:left}
-.cashGrid small{border-bottom:1px solid #c2dbd9}
-#book .top{position:static}
-#book #bill .pair label{margin:6px 0}
-#book #bill .pair:last-child{position:sticky;bottom:0;background:white;padding:5px 0}
-</style></head><body><div id="cloudGate" style="max-width:460px;margin:8vh auto;padding:20px"><section><div class="land">JAPAN　/　WINTER 2027<svg viewBox="0 0 500 180" aria-hidden="true"><circle cx="353" cy="65" r="39" fill="#ffbe91"/><path fill="#588899" d="M0 180L130 66 192 111 253 52 336 131 441 45 500 98V180Z"/><path fill="#d9eff0" d="M88 103L130 66 169 94 138 86 125 99 120 89ZM210 94L253 52 305 102 262 81 254 93 242 79ZM393 84L441 45 486 85 453 70 440 83 430 70Z"/><path fill="#346272" d="M0 180Q100 115 190 140T380 120L500 92V180Z"/><path fill="#163c4c" d="M0 180Q100 129 235 164T500 121V180Z"/><path fill="#163c4c" transform="translate(419 106) scale(1.2)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(442 86) scale(1.6)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(474 101) scale(1)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(180 119) scale(1)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(198 135) scale(0.7)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/></svg></div><h2>東京・雪國之旅</h2><p>登入旅遊帳號，查看兩人的行程。</p><form id="cloudLogin"><label>Email<input id="cloudEmail" type="email" autocomplete="username" required></label><label>密碼<input id="cloudPassword" type="password" autocomplete="current-password" required></label><label class="showpw"><input type="checkbox" id="showPw"> 顯示密碼</label><button class="primary" type="submit">登入</button></form><p id="cloudMessage" role="status">正在連線…</p><button id="cloudRetry" type="button" hidden>重新連線</button><button id="cloudSeed" type="button" hidden>將此裝置的行程建立為雲端資料</button><button id="cloudGateLogout" type="button" hidden>登出</button></section></div><main hidden inert><header><button type="button" class="cover-edit" id="editCover">✎ 編輯封面</button><div class="cover-content"><div class="eyebrow" id="coverEyebrow">JAPAN · WINTER JOURNAL / 2027</div><h1 id="coverTitle">東京・雪國之旅</h1><p id="coverSubtitle">01.05 — 01.10　｜　6 天 5 夜　｜　2 人</p><p class="countdown" id="coverCountdown" hidden></p></div><svg viewBox="0 0 500 180" aria-hidden="true"><circle cx="353" cy="65" r="39" fill="#ffbe91"/><path fill="#588899" d="M0 180L130 66 192 111 253 52 336 131 441 45 500 98V180Z"/><path fill="#d9eff0" d="M88 103L130 66 169 94 138 86 125 99 120 89ZM210 94L253 52 305 102 262 81 254 93 242 79ZM393 84L441 45 486 85 453 70 440 83 430 70Z"/><path fill="#346272" d="M0 180Q100 115 190 140T380 120L500 92V180Z"/><path fill="#163c4c" d="M0 180Q100 129 235 164T500 121V180Z"/><path fill="#163c4c" transform="translate(419 106) scale(1.2)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(442 86) scale(1.6)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(474 101) scale(1)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(180 119) scale(1)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/><path fill="#163c4c" transform="translate(198 135) scale(0.7)" d="M0 0l-10 25h5l-10 18h30L5 25h5Z"/></svg></header><div id="travel"><div id="nextStop" aria-live="polite"></div><div class="tripBtns"><button id="remind">提醒設定</button><button id="money">共同記帳</button><button id="offline">離線行程</button></div></div><div id="tools5"><button id="routeDay">每日路線</button><button id="forecast">天氣預報</button><button id="tickets">旅遊憑證</button><button id="versions">紀錄復原</button></div><div class="days-head"><nav id="days" aria-label="選擇日期"></nav><div id="sideTopShortcuts" class="side-top-shortcuts" hidden></div></div><div id="mobileSidePanels" class="mobile-side-panels" hidden></div><div class="toolbar"><button id="all">全程總覽</button><button id="searchTrip">搜尋全程</button><button id="density" aria-pressed="false">精簡顯示</button><button id="moreToolsToggle" type="button" aria-expanded="false" aria-controls="moreTools">更多 ＋</button><div id="moreTools" class="more-tools"><button type="button" onclick="organize()">管理分類與細項</button><button id="manageSide" type="button">管理側欄</button><button id="print">列印／PDF</button><button id="export">備份行程</button><button id="import">匯入備份</button><input id="file" type="file" accept=".json,application/json" hidden style="display:none"><button id="cloudRefresh" type="button">重新同步</button><button id="cloudLogout" type="button">登出</button></div><span id="status" role="status">尚未連線</span></div><div class="layout"><div id="schedule"></div><aside><section><div class="eyebrow muted">TRANSPORT</div><h2>交通資訊</h2><div class="info"><h3>1/8 去程新幹線</h3><strong>Tanigawa 403</strong><p>東京 08:09 → 越後湯澤 09:33<br>車程 1 小時 24 分</p><p>兩位成人指定席 ¥13,380<br>自由席 ¥12,320</p><a class="booking" href="https://www.eki-net.com/en/jreast-train-reservation/Top/Index" target="_blank" rel="noopener">JR 東日本訂票網站 ↗</a></div><div class="info"><h3>Skyliner｜機場交通</h3><p>1/5 成田 → 日暮里／京成上野<br>1/10 日暮里／京成上野 → 成田</p><a class="booking" href="https://www.keisei.co.jp/keisei/tetudou/skyliner/e-ticket/en/" target="_blank" rel="noopener noreferrer">京成 Skyliner 官方電子票 ↗<small>單程、來回及地鐵套票｜英文</small></a><p>班次、購票及兌換方式以官網最新公告為準。</p></div><div class="info"><h3>1/10 回程</h3><p>13:00 左右搭新幹線 → 東京轉乘前往成田機場。班次待確認，目標 17:00 前抵達機場；IT203 20:25 起飛，23:25 抵達桃園（台灣時間）。</p></div></section><section><div class="eyebrow muted">STAY GUIDE</div><h2>狼谷民宿 Kamiya Inn</h2><div class="quick"><div>免費接站<strong>10:00</strong>另有 17:00</div><div>退房時間<strong>10:00</strong>1/10（日）</div></div><div class="guide"><details open><summary>抵達與接駁</summary><div class="info"><p>越後湯澤站免費接站：10:00、17:00<br>其他時間：¥3,000／次</p><p>抵達後可先至便利商店補給，再回民宿辦理入住、試裝備。上午抵達可安排當天滑雪，送雪場 ¥3,000／次，下午免費接回。</p></div></details><details open><summary>滑雪日</summary><div class="info"><p>08:00 起送雪場，16:30 起接回民宿。回程可停便利商店補給。</p><p>免費接送雪場：岩原、中里、神立、神樂。其他雪場需確認轉乘安排。</p></div></details><details><summary>退房與送站</summary><div class="info"><p>10:00 退房，可寄存行李。免費送達車站或雪場（二選一）。若繼續滑雪，16:30 免費回民宿取行李，送車站 ¥3,000／次。</p><p>其他時段雪場 → 民宿 → 車站：¥6,000／次。</p></div></details><details><summary>餐飲與出發前確認</summary><p>民宿火鍋需提前預約：麻辣鍋、壽喜燒、雞湯鍋、狼谷限定鍋。外出用餐送車站 ¥3,000／次，協助叫車約 ¥3,500–3,800。</p><p>出發前確認聯絡方式、入住人數與房型、抵達日期時間、雪具及教練預約。</p></details></div><div class="notice">1/8 預計搭 10:00 免費接駁；1/10 建議預約中午送站，確切時間與費用請向民宿確認。</div></section></aside></div><footer>行程手帳 V5.1 · 時間皆為當地時間 · 航班及車次未確認者為暫定</footer><dialog id="finder"><div class="top"><h2>搜尋六天行程</h2><button onclick="this.closest('dialog').close()">關閉</button></div><input id="lookup" type="search" placeholder="名稱、備註、日期或時間" aria-label="搜尋六天行程"><div id="matches"></div></dialog><dialog id="options"><h2 id="whichEvent"></h2><div id="choices"></div><button onclick="this.closest('dialog').close()">取消</button></dialog><dialog id="alarm"><div class="top"><h2>下一站提醒</h2><button data-close>關閉</button></div><p>依每筆行程的當地時間提醒，略過時間待定的項目。請保持網頁開啟並在前景使用，鎖屏或背景時無法保證提醒。</p><label>提前多久<select id="lead"><option value="0">關閉</option><option value="5">5 分鐘</option><option value="10">10 分鐘</option><option value="15">15 分鐘</option><option value="30">30 分鐘</option><option value="60">1 小時</option></select></label><button class="primary" id="setAlarm">套用至此裝置</button></dialog>
-<dialog id="book"><div class="top"><h2>共同記帳</h2><button data-close>關閉</button></div><div id="overview"><div id="budgetBox"></div><div id="balance"></div><div class="pair"><button id="newPay" class="primary">＋ 記一筆</button><button id="prefs">成員與預算</button></div><div id="stats"></div><div class="pair"><select id="billDay" aria-label="日期篩選"><option value="-1">全部日期</option></select><input type="search" id="billSearch" placeholder="搜尋支出或分類"></div><div id="bills"></div></div>
-<form hidden id="config"><strong>付款人名單</strong><div id="peopleList"></div><small>改名會同步更新舊帳。移除有紀錄的旅伴會保留原分攤，可隨時重新加入。</small><label>全程預算（台幣）<input id="limit" type="number" min="0" max="999999999" placeholder="留空不設限"></label><label>1 日圓換算台幣（手動匯率）<input id="fx" type="number" step="any" min="0.000001" max="100" placeholder="填入實際換匯匯率"></label><p>此匯率會套用至整趟支出，實際分帳仍依原幣計算。</p><div class="pair"><button type="button" id="backCfg">返回</button><button class="primary">儲存設定</button></div></form>
-<form id="bill" hidden><h3 id="billTitle"></h3><div class="pair"><label>金額<input id="amount" required type="text" inputmode="numeric" maxlength="22" placeholder="0" autocomplete="off"></label><label>幣別<select id="unit"><option>JPY</option><option>TWD</option></select></label></div>
-<label>支出項目（選填）<input maxlength="60" id="what" placeholder="例如：新幹線車票"></label>
-<div class="pair"><label>付款人<select id="paid"></select></label><label>日期<select id="when"></select></label></div>
-<details id="inlineRoster"><summary>＋ 新增、修改或移除付款人</summary><div id="inPeople"></div><small>名單變更會隨支出一起儲存。改名也會更新舊帳。</small></details>
-<div class="line5"><b>誰分攤</b><button type="button" id="allShare">全員平分</button><button type="button" id="selfShare">付款人自付</button></div><div id="shareList"></div><p id="approx" aria-live="polite"></p><div class="pair"><label>分類<select id="category"><option>餐飲</option><option>交通</option><option>住宿</option><option>滑雪</option><option>購物</option><option>其他</option></select></label><label>付款方式<select id="method"><option>現金</option><option>信用卡</option><option>交通卡</option><option>其他</option></select></label></div><div class="pair"><button type="button" id="resetBill">取消</button><button class="primary" id="saveBill">儲存支出</button></div></form></dialog>
-<dialog id="hub"><div class="top"><h2 id="hubTitle"></h2><button data-close>關閉</button></div><div id="hubBody"></div></dialog>
-<dialog id="download"<dialog id="download"><div class="top"><h2>離線行程</h2><button data-close>關閉</button></div><p>開啟後，本機可離線查看最近同步的行程、附件和帳本。此裝置的其他使用者也能查看，限私人裝置使用。登出會清除快取資料。</p><button id="enableCache">啟用離線瀏覽</button><p id="cacheInfo"></p><a href="./offline.html">開啟離線閱覽頁</a><hr><h3>另存單一檔案</h3><p>儲存六天行程、照片、交通與住宿資訊，無網路時從「檔案」開啟。此唯讀副本不含帳本，不會自動更新。改完行程請重新下載。</p><p>檔案未加密，登出後仍可閱讀。請只存放在私人裝置。地圖導航需要 Google 地圖支援。</p><button class="primary" id="getTrip">下載離線版 HTML</button></dialog><dialog id="organize"><div class="top"><h2 id="orgTitle"></h2><button data-close>關閉</button></div><div id="orgBody"></div></dialog><div id="dock"><button data-go="days">行程</button><button data-go="routeDay">路線</button><button id="dockAdd">＋ 新增</button><button data-go="money">記帳</button><button data-go="tickets">憑證</button></div></main><div id="toast" role="status" aria-live="polite" hidden></div><dialog id="editor"><form id="form"><h2 id="editorTitle">新增行程</h2><div class="clock"><label for="time">時間</label><div class="clockRow"><input id="time" type="text" inputmode="numeric" placeholder="09:30" maxlength="5" autocomplete="off"><select id="hh" aria-label="小時"><option value="">時</option></select><select id="mm" aria-label="分鐘"><option value="">分</option></select></div><small>輸入 930 或 09:30，也可選時、分。留空為待定。</small></div><label>結束時間（選填，同日）<input type="time" id="finish"></label><label>行程名稱<input id="name" maxlength="100" required placeholder="例如：搭乘 Skyliner"></label><label>導航目的地（建議填地址或店名）<input id="dest" maxlength="200" placeholder="留空時用行程名稱搜尋"></label><label>當地時區<select id="zone"><option value="JP">日本</option><option value="TW">台灣</option></select></label><label>備註<textarea id="note" maxlength="2000"></textarea></label><label>狀態<select id="state"><option>暫定</option><option>已確認</option><option>待安排</option></select></label><div class="photo-tools"><label for="photo">行程圖片（選填）</label><input id="photo" type="file" accept="image/jpeg,image/png,image/webp"><p class="photo-hint">支援 JPG、PNG、WebP，單張原檔最多 10 MB，自動縮小壓縮。每筆行程一張。</p><img id="photoPreview" class="photo-preview" alt="圖片預覽" hidden><button type="button" id="removePhoto" hidden>移除圖片</button><p id="photoMessage" class="photo-hint" role="status"></p></div><details id="attach"><summary>更多圖片、PDF 與憑證</summary><p>每筆最多 6 個附檔，單份 PDF 上限 1.5 MB。全行程含圖片約可存 2.5 MB 二進位資料。</p><input type="file" multiple id="assets" accept="image/png,image/jpeg,image/webp,application/pdf"><div id="draftList"></div></details><p id="formError" class="form-error" role="alert" hidden></p><div class="top"><button type="button" id="cancel">取消</button><button class="primary" type="submit">儲存行程</button></div></form></dialog><dialog id="photoViewer"><button type="button" id="closePhoto">關閉圖片</button><img id="fullPhoto" alt="行程圖片"></dialog><dialog id="sideManageDialog"><h2>管理側欄</h2><p class="muted">新增細項時可指定任意日期，新增後即可上下排序。全程排序會顯示所有細項。</p><div class="side-manage-actions"><button type="button" id="sideManageTransport" class="primary">＋ 新增交通資訊</button><button type="button" id="sideManageStay" class="primary">＋ 新增民宿資訊</button><button type="button" id="sideManageAll">查看全部側欄並排序</button><button type="button" id="sideManageClose">關閉</button></div></dialog><dialog id="sideEditor"><form id="sideForm"><h2 id="sideEditorTitle">編輯資訊</h2><label>標題<input id="sideTitle" maxlength="120" required></label><label id="sideBodyLabel">細項文字<textarea id="sideBody" maxlength="4000" placeholder="可換行輸入多項資訊"></textarea></label><div id="sideDatesField" hidden><span>顯示日期</span><div class="side-date-select" id="sideDates"></div><p class="side-days-hint">可選 1/5 至 1/10 任意日期；儲存後立即套用，全程總覽一律顯示。</p></div><div id="sideLinksLabel" hidden><strong>相關連結</strong><div id="sideLinks"></div><button type="button" id="addLink">＋ 新增連結</button> <small>最多 5 個</small></div><p id="sideError" class="form-error" role="alert"></p><div class="top"><button type="button" id="sideCancel">取消</button><button type="submit" class="primary">儲存修改</button></div></form></dialog><dialog id="coverEditor"><form id="coverForm"><h2>編輯旅遊封面</h2><label>英文小標<input id="editEyebrow" maxlength="100" required></label><label>旅遊名稱<input id="editTitle" maxlength="80" required></label><label>日期／天數／人數<input id="editSubtitle" maxlength="120" required></label><p class="form-error" id="coverError" role="alert"></p><div class="cover-buttons"><button type="button" id="coverCancel">取消</button><button type="submit" class="primary">儲存</button></div></form></dialog><script>
-'use strict';
-let actor='此裝置',pendingFiles=[],filesBusy=false,fileGeneration=0;
-const types5=['image/jpeg','image/png','image/webp','application/pdf'];
-function validFiles(e){return (!e.end||/^([01]\d|2[0-3]):[0-5]\d$/.test(e.end))&&(e.files===undefined||Array.isArray(e.files)&&e.files.length<=6&&e.files.every(f=>f&&typeof f.name==='string'&&typeof f.src==='string'&&/^data:(image\/(jpeg|png|webp)|application\/pdf);base64,[a-zA-Z0-9+/]+=*$/.test(f.src)))}
-function fileAnchor(f){const a=el('a',f.name,'booking');a.href=f.src;a.download=f.name;return a}
-function openAsset(f){
- if(f.src.startsWith('data:image/')){$('fullPhoto').src=f.src;$('photoViewer').showModal();return}
- const bin=atob(f.src.split(',')[1]),url=URL.createObjectURL(new Blob([Uint8Array.from(bin,c=>c.charCodeAt(0))],{type:'application/pdf'}));
- window.open(url,'_blank','noopener');setTimeout(()=>URL.revokeObjectURL(url),120000)
-}
-function paintFiles(){
- $('draftList').replaceChildren();pendingFiles.forEach((f,k)=>{
- const row=el('div',undefined,'line5');row.append(el('small',f.name),btn('移除',()=>{pendingFiles.splice(k,1);paintFiles()}));$('draftList').append(row)})
-}
-function setupFiles(e){fileGeneration++;filesBusy=false;$('assets').disabled=false;$('assets').value='';$('finish').value=e.end||'';pendingFiles=[...(e.files||[])];$('attach').open=false;paintFiles()}
-async function attachFiles(){
- const token=fileGeneration,files=[...$('assets').files];$('assets').value='';
- if(files.length+pendingFiles.length>6)return alert('每筆最多 6 個附檔');
- filesBusy=true;$('assets').disabled=true;
- try{
- const batch=[];
- for(const f of files){
- if(!types5.includes(f.type)||f.size>10000000)throw Error('限 JPG、PNG、WebP 或 PDF，原圖上限 10 MB');
- let src;
- if(f.type==='application/pdf'){
- if(f.size>1500000||await f.slice(0,5).text()!=='%PDF-')throw Error('請選擇 1.5 MB 內的有效 PDF');
- src=await new Promise((yes,no)=>{const r=new FileReader();r.onload=()=>yes(r.result);r.onerror=no;r.readAsDataURL(f)})
- }else{
- const im=await createImageBitmap(f),c=el('canvas'),scale=Math.min(1,1440/Math.max(im.width,im.height));c.width=im.width*scale;c.height=im.height*scale;
- const ctx=c.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(im,0,0,c.width,c.height);im.close();src=c.toDataURL('image/jpeg',.79)
- }
- batch.push({name:f.type==='application/pdf'?f.name:f.name.replace(/\.[^.]+$/,'')+'.jpg',src})
- }
- if(token===fileGeneration){pendingFiles.push(...batch);paintFiles()}
- }catch(e){alert(e.message||'讀取附件失敗')}finally{if(token===fileGeneration){filesBusy=false;$('assets').disabled=false}}
-}
-function hub(title){$('hubTitle').textContent=title;const body=$('hubBody');body.replaceChildren();if(!$('hub').open)$('hub').showModal();$('hub').scrollTop=0;return body}
-function ordered(i){const list=data[i].map((e,j)=>({e,j}));return sidebarReady&&sideData?.manual?.[i]?list:list.sort(cmpEv)}
-function saveDay(i,arr,manual){
- data[i]=arr;sideData.manual={...sideData.manual,[i]:manual};$('hub').close();render();cloudCommit()
-}
-function reorder(i){
- const box=hub(dates[i]+' 行程排序'),arr=ordered(i).map(x=>x.e),list=el('div');
- box.append(el('p','按住左側把手拖曳，或用箭頭調整。手動排序保留原時間，提醒仍按時間發送。'),list,btn('恢復時間排序',()=>saveDay(i,arr,false)),btn('儲存順序',()=>saveDay(i,arr,true),'primary'));
- function move(k,n){if(n<0||n>=arr.length||n===k)return;arr.splice(n,0,arr.splice(k,1)[0]);draw()}
- function draw(){list.replaceChildren();arr.forEach((e,k)=>{
- const row=el('div',undefined,'sort5'),grip=btn('⠿',()=>{});grip.style.touchAction='none';grip.setAttribute('aria-label','拖曳排序');
- row.dataset.idx=k;row.append(grip,el('span',(e.time||'待定')+' '+e.name),btn('↑',()=>move(k,k-1)),btn('↓',()=>move(k,k+1)));
- grip.onpointerdown=ev=>{grip.setPointerCapture(ev.pointerId);row.classList.add('moving');let dest=k;
- grip.onpointermove=p=>{const t=document.elementFromPoint(p.clientX,p.clientY)?.closest('.sort5');if(t){dest=+t.dataset.idx;for(const r of list.children)r.classList.toggle('target5',r===t)}
- const rect=$('hub').getBoundingClientRect();if(p.clientY<rect.top+55)$('hub').scrollBy(0,-14);if(p.clientY>rect.bottom-55)$('hub').scrollBy(0,14)};
- grip.onpointerup=()=>{move(k,dest);draw()};grip.onpointercancel=draw};
- list.append(row)
- })}draw()
-}
-function transfer(i,j){
- const box=hub('搬移或複製'),e=data[i][j],select=el('select');select.id='targetDay';
- dates.forEach((d,n)=>select.add(new Option(d+'　'+places[n],n)));select.value=(i+1)%6;
- function run(copy){
- const n=+select.value;if(!copy&&i===n)return alert('請選擇其他日期');
- const next=structuredClone(data),item=structuredClone(e);if(copy){item.name=(item.name.slice(0,94)+'（副本）');item.done=false}else next[i].splice(j,1);
- next[n].push(item);if(!valid(next)||JSON.stringify(next).length>3500000)return alert('目的日期已滿或附件容量不足');
- data=next;selected=n;filter='all';mobileSideTab=null;$('hub').close();render();cloudCommit()
- }
- box.append(el('p',dates[i]+'　'+e.name),select,btn('搬移到這天',()=>run(false),'primary'),btn('複製到這天',()=>run(true)))
-}
-function minute(t){return +t.slice(0,2)*60+ +t.slice(3)}
-function eventInfo(c,e,i){
- const notes=[];if(e.done)notes.push('已完成');
- if(e.time&&e.end)notes.push('至 '+e.end+' · '+(minute(e.end)-minute(e.time))+' 分鐘');
- const start=x=>minute(x.time)+(eventZone(x)==='TW'?60:0),end=x=>start(x)+(x.end?minute(x.end)-minute(x.time):1);
- if(e.time&&data[i].some(x=>x!==e&&x.time&&start(x)<end(e)&&start(e)<end(x)))notes.push('時間重疊');
- if(notes.length)c.append(el('small',notes.join('　'),'meta5'));
- if(e.files?.length)c.append(btn('附件 '+e.files.length,()=>tickets(e)))
-}
-function tickets(only){
- const box=hub('旅遊憑證');let count=0;
- data.forEach((day,i)=>day.forEach(e=>{
- if(only&&only!==e)return;
- const files=[...(e.files||[])];if(e.photo)files.unshift({src:e.photo,name:'行程圖片.jpg'});
- if(!files.length)return;count++;
- box.append(el('h3',dates[i]+'　'+e.name));
- for(const f of files){const row=el('div',undefined,'line5');row.append(fileAnchor(f),btn('開啟',()=>openAsset(f)));box.append(row)}
- }));
- if(!count)box.append(el('p','在新增或編輯行程時，展開「更多圖片、PDF 與憑證」上傳。'));
- box.append(el('small','行程與附件共用容量已用 '+Math.ceil(JSON.stringify(data).length/35000)+'% · 點檔名下載'))
-}
-function destination(e){if(e.dest)return e.dest;const u=new URL(mapLink(e).querySelector('a').href);return u.searchParams.get('query')}
-function routes(i){
- const box=hub('每日路線'),day=el('select'),mode=el('select'),stops=el('div');
- dates.forEach((d,k)=>day.add(new Option(d+' '+places[k],k)));day.value=i;day.onchange=()=>routes(+day.value);
- for(const [label,key] of [['大眾運輸','transit'],['步行','walking'],['開車','driving']])mode.add(new Option(label,key));
- box.append(day,mode,el('p','依當日順序分段規劃。可修改站名或地址，僅套用這次查詢。'),stops);
- const inputs=[];ordered(i).forEach(({e},k)=>{
- const label=el('label',(e.time||'待定')+' '+e.name),inp=el('input');inp.value=destination(e);inputs.push(inp);label.append(inp);stops.append(label);
- const go=btn(k?'上一站 → 這一站':'目前位置 → 首站',()=>{
- const u=new URL('https://www.google.com/maps/dir/');if(!inp.value.trim()||k&&!inputs[k-1].value.trim())return alert('請填寫地點');
- u.searchParams.set('api','1');u.searchParams.set('travelmode',mode.value);u.searchParams.set('destination',inp.value);if(k)u.searchParams.set('origin',inputs[k-1].value);window.open(u.href,'_blank','noopener')
- });stops.append(go)
- });if(!inputs.length)stops.append(el('p','當天還沒有行程。'))
-}
-async function weather(){
- const box=hub('天氣預報'),city=el('select'),out=el('div');
- city.add(new Option('東京','35.68,139.76'));city.add(new Option('越後湯澤','36.936,138.81'));city.selectedIndex=selected>=3?1:0;
- box.append(city,out);const credit=el('a','天氣資料 · Open-Meteo');credit.href='https://open-meteo.com/';credit.target='_blank';box.append(credit);
- let seq=0;
- city.onchange=async()=>{
- const id=++seq,[lat,lon]=city.value.split(',');out.textContent='讀取中…';
- try{const r=await fetch('https://api.open-meteo.com/v1/forecast?latitude='+lat+'&longitude='+lon+'&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,snowfall_sum&forecast_days=16&timezone=Asia%2FTokyo',{signal:AbortSignal.timeout(12000)});
- const d=(await r.json()).daily;if(id!==seq)return;
- const travel=d.time.filter(t=>t>='2027-01-05'&&t<='2027-01-10');
- out.replaceChildren(el('p',travel.length?'目前可查的旅行日期':'旅行日期尚未涵蓋，以下為近期 7 天預報。'));
- for(const t of travel.length?travel:d.time.slice(0,7)){const k=d.time.indexOf(t);out.append(el('p',t+'　'+(d.temperature_2m_min[k]??'—')+'～'+(d.temperature_2m_max[k]??'—')+'°C　降水 '+(d.precipitation_probability_max[k]??'—')+'%　降雪 '+(d.snowfall_sum[k]??'—')+' cm'))}
- }catch{if(id===seq)out.textContent='目前無法讀取預報，請稍後重試。'}
- };city.onchange()
-}
-function changes(old,x){
- if(!old)return '建立行程';
- const notes=[],diff=(a,b)=>JSON.stringify(a)!==JSON.stringify(b);
- x.days.forEach((d,i)=>{const before=old.days[i];if(diff(before,d)){
- const n=d.length-before.length;notes.push(dates[i]+(n>0?' 新增 '+n+' 筆':n<0?' 移除 '+(-n)+' 筆':' 修改行程或排序'))}});
- if(diff(old.sidebar.book,x.sidebar.book))notes.push('共同帳本');
- if(diff(old.cover,x.cover))notes.push('封面');
- if(diff(old.sidebar.panels,x.sidebar.panels)||diff(old.sidebar.quick,x.sidebar.quick)||diff(old.sidebar.notice,x.sidebar.notice))notes.push('側欄資訊');
- return notes.join('、')||'更新設定或復原版本'
-}
-const vault=new Promise((resolve,reject)=>{
- const req=indexedDB.open('snow-trip-v5-'+location.pathname.replace(/(?:index|offline)\.html$/,''),1);
- req.onupgradeneeded=()=>req.result.createObjectStore('snap');
- req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)
-});vault.catch(()=>{});
-async function store5(fn){
- const db5=await vault;return new Promise((yes,no)=>{const tr=db5.transaction('snap','readwrite'),store=tr.objectStore('snap'),r=fn(store);tr.oncomplete=()=>yes(r?.result);tr.onabort=()=>no(tr.error)})
-}
-async function archive(row){
- try{await store5(st=>{st.put({rev:+row.revision,at:Date.now(),data:row.data},+row.revision);const keys=st.getAllKeys();keys.onsuccess=()=>{for(const k of keys.result.filter(x=>typeof x==='number').slice(0,-10))st.delete(k)}})}
- catch{toast('本機自動備份失敗，請下載 JSON 備份',true)}
-}
-async function wipe(){try{await store5(st=>st.clear())}catch{}}
-async function versions(){
- const body=hub('紀錄與復原');
- body.append(el('p','本機自動保留最近 10 個已同步版本，包含圖片和帳本。登出會清除本機備份。'),btn('下載目前備份',()=>$('export').click()));
- const list=el('div');body.append(list);
- try{const rows=await store5(st=>st.getAll());
- for(const row of rows.filter(r=>r?.data&&validSnapshot(r.data)).reverse()){
- const line=el('div',undefined,'line5'),note=row.data.sidebar.audit?.[0]?.note||'同步快照';
- line.append(el('span','v'+row.rev+' · '+new Date(row.at).toLocaleString('zh-TW')+'　'+note));
- if(row.rev!==revision)line.append(btn('復原',()=>{if(!navigator.onLine)return alert('請先連線');if(confirm('將兩人的全部行程、附件與帳本還原至 v'+row.rev+'？目前版本仍保留在備份內。')){$('hub').close();applySnapshot(row.data);cloudCommit()}}));
- list.append(line)
- }}catch{list.textContent='無法使用本機備份'}
- body.append(el('h3','共同編輯紀錄'));
- for(const log of (Array.isArray(sideData.audit)?sideData.audit:[]))body.append(el('p','v'+log.rev+' · '+log.by+' · '+new Date(log.at).toLocaleString('zh-TW')+'　'+log.note))
-}
-
-function eventZone(e){return e.zone||(/台灣時間|臺灣時間/.test(e.note)?'TW':'JP')}
-function mapLink(e){
- const dest=e.dest||new Map([['台灣虎航 IT200 起飛','桃園國際機場'],['抵達成田機場','成田國際機場'],['預計完成入境、領取行李','成田國際機場'],['搭乘 Tanigawa 403','東京駅'],['抵達越後湯澤站','越後湯沢駅'],['搭新幹線返回東京','越後湯沢駅'],['目標抵達成田機場','成田國際機場'],['台灣虎航 IT203 起飛','成田國際機場'],['抵達桃園機場','桃園國際機場']]).get(e.name);
- const group=document.createElement('div');group.className='route';
- const q=encodeURIComponent(dest||e.name);
- for(const [label,path] of [['查看地點','search/?api=1&query='],['從目前位置導航','dir/?api=1&destination=']]){
- const a=document.createElement('a');a.target='_blank';a.rel='noopener noreferrer';a.href='https://www.google.com/maps/'+path+q;
- a.textContent=label;a.title=dest||e.name;group.append(a)
- }
- return group
-}
-let advance=0,seen=new Set(),billIndex=-1;
-try{advance=Number(localStorage.getItem('winter-lead'))||0}catch{}
-function updateNext(){
- const host=$('nextStop');if(!host)return;
- const now=Date.now(),future=[];
- data.forEach((day,i)=>day.forEach((e,j)=>{
- if(!e.time||e.done)return;
- const at=Date.parse('2027-01-'+String(i+5).padStart(2,'0')+'T'+e.time+':00+'+(eventZone(e)==='TW'?'08':'09')+':00');
- if(at+60000>now)future.push({at,e,i,j})
- }));
- future.sort((a,b)=>a.at-b.at);host.replaceChildren();host.className='';
- $('remind').textContent=advance?'提前 '+advance+' 分':'提醒設定';
- if(!future.length){host.textContent='目前沒有接下來的定時行程';return}
- const {i,j,e,at}=future[0],mins=Math.max(0,Math.ceil((at-now)/60000));
- const soon=advance>0&&mins<=advance;
- if(soon)host.className='soon';
- const label=el('small','下一站　'+dates[i]+' '+e.time+' '+(eventZone(e)==='TW'?'台灣':'日本')+'時間'+(mins<1440?' · '+(mins?'剩 '+mins+' 分鐘':'現在'):''));
- const go=btn(e.name+' ›',()=>{$('days').children[i].click();$('ev-'+i+'-'+j).scrollIntoView({block:'center'})});
- go.style.cssText='text-align:left;border:none;padding:3px 0;font-weight:700;overflow-wrap:anywhere;white-space:normal;background:transparent';
- host.append(label,go);
- if(advance&&!document.querySelector("main").hidden&&document.visibilityState==='visible'){
- const names=[];
- for(const f of future){if(f.at-now>advance*60000)break;const id=f.at+f.e.name;if(!seen.has(id)){seen.add(id);names.push(f.e.time+' '+f.e.name)}}
- if(names.length)toast('行程提醒｜'+names.join('、'))
- }
-}
-const money=n=>n.toLocaleString('en-US'),fmtCash=(u,n)=>(u==='JPY'?'¥':'NT$ ')+money(n);
-const memberIds=b=>b.people.map((_,i)=>i).filter(i=>!b.retired?.includes(i));
-const participants=r=>r.members??(r.split===2?[0,1]:[r.split]);
-function validBook(b){
- if(b===undefined)return true;
- if(!b||!Array.isArray(b.people)||!b.people.length||!b.people.every(n=>typeof n==='string'&&n.trim()&&n.length<=24))return false;
- const id=i=>Number.isInteger(i)&&i>=0&&i<b.people.length;
- return (b.retired===undefined||Array.isArray(b.retired)&&b.retired.every(id))&&memberIds(b).length>0&&Array.isArray(b.rows)&&b.rows.length<=1000&&b.rows.every(r=>r&&typeof r.what==='string'&&r.what.trim()&&r.what.length<=60&&Number.isInteger(r.amount)&&r.amount>0&&r.amount<=99999999&&['JPY','TWD'].includes(r.unit)&&id(r.paid)&&Array.isArray(participants(r))&&participants(r).length&&participants(r).every(id)&&new Set(participants(r)).size===participants(r).length&&Number.isInteger(r.day)&&r.day>=0&&r.day<6)
-}
-function bookData(){return structuredClone(sideData.book||{people:['旅伴 A','旅伴 B'],rows:[]})}
-function shares(r){
- const ids=[...participants(r)].sort((a,b)=>(b===r.paid)-(a===r.paid)||a-b),q=Math.floor(r.amount/ids.length);
- return ids.map((id,k)=>[id,q+Number(k<r.amount%ids.length)])
-}
-function settle(b,unit){
- const paid=b.people.map(()=>0),owed=paid.slice(),moves=[];let sum=0;
- for(const r of b.rows)if(r.unit===unit){sum+=r.amount;paid[r.paid]+=r.amount;for(const [i,n] of shares(r))owed[i]+=n}
- const net=paid.map((v,i)=>v-owed[i]),left=net.slice();
- for(let i=0;i<left.length;i++)if(left[i]<0)for(let j=0;j<left.length&&left[i]<0;j++)if(left[j]>0){
- const n=Math.min(-left[i],left[j]);left[i]+=n;left[j]-=n;moves.push([i,j,n])}
- return {sum,paid,owed,net,moves}
-}
-function summaryOf(b,box){
- box.replaceChildren();
- for(const u of ['JPY','TWD']){
- const {sum,paid,owed,net,moves}=settle(b,u);if(!sum)continue;
- const cash=n=>fmtCash(u,n),part=el('div',undefined,'sumPart');
- part.append(el('small',u+'　全程合計 '+cash(sum)));
- if(!moves.length)part.append(el('strong','已平衡，無須轉帳'));
- for(const [i,j,n] of moves)part.append(el('strong',b.people[i]+' 應付 '+b.people[j]+' '+cash(n)));
- const grid=el('div',undefined,'cashGrid');for(const title of ['旅伴','已付','應分攤','差額'])grid.append(el('small',title));
- b.people.forEach((name,i)=>{if(!paid[i]&&!owed[i])return;for(const t of [name,money(paid[i]),money(owed[i]),net[i]===0?'平衡':(net[i]>0?'收 ':'付 ')+money(Math.abs(net[i]))])grid.append(el('span',t))});
- part.append(grid);box.append(part)
- }
- if(!b.rows.length)box.append(el('span','新增第一筆支出後，這裡會顯示誰要付給誰。'))
-}
-let working,lastPay={},selectedIds=[];
-function roster(target){
- const box=$(target);box.replaceChildren();
- working.people.forEach((name,i)=>{
- const off=working.retired?.includes(i),line=el('div',undefined,'personRow'),input=el('input');input.value=name;input.maxLength=24;input.setAttribute('aria-label','旅伴 '+(i+1)+' 姓名');
- input.oninput=()=>{working.people[i]=input.value;if(target==='inPeople')pickers(+$('paid').value)};
- line.append(input,btn(off?'重新加入':'移除',()=>{
- const activeIds=memberIds(working);if(!off&&activeIds.length===1)return alert('請至少保留一位付款人。');
- const used=working.rows.some(r=>r.paid===i||participants(r).includes(i));
- if(!off&&used&&!confirm('將此人移出新支出名單？舊帳與應收付金額會保留。'))return;
- const payer=+$('paid').value;
- if(off){working.retired=working.retired.filter(x=>x!==i);if(billIndex<0)selectedIds.push(i)}
- else if(!used&&billIndex<0){working.people.splice(i,1);const shift=a=>a>i?a-1:a;
- working.rows.forEach(r=>{r.members=participants(r).map(shift);r.paid=shift(r.paid)});working.retired=(working.retired||[]).map(shift);selectedIds=selectedIds.filter(x=>x!==i).map(shift);
- if(target==='inPeople')$('paid').value=shift(payer)}
- else{working.retired=[...(working.retired||[]),i];if(billIndex<0)selectedIds=selectedIds.filter(x=>x!==i)}
- roster(target);if(target==='inPeople')pickers(+$('paid').value)
- }));box.append(line)
- });
- box.append(btn('＋ 新增付款人',()=>{
- working.people.push('');const i=working.people.length-1;
- if(billIndex<0)selectedIds.push(i);
- roster(target);if(target==='inPeople')pickers(i);
- box.querySelectorAll('input')[i].focus()
- }))
-}
-function pickers(payer){
- const orig=working.rows[billIndex],ids=memberIds(working),opts=orig?[...new Set([...ids,orig.paid,...participants(orig)])]:ids;
- $('paid').replaceChildren();$('shareList').replaceChildren();
- for(const i of opts){
- const name=working.people[i].trim()||'旅伴 '+(i+1);
- $('paid').add(new Option(name,i));const label=el('label'),c=el('input');c.type='checkbox';c.value=i;c.checked=selectedIds.includes(i);
- c.onchange=()=>{selectedIds=[...$('shareList').querySelectorAll(':checked')].map(x=>+x.value);estimate()};label.append(c,el('span',name));$('shareList').append(label)
- }
- $('paid').value=opts.includes(payer)?payer:ids[0];estimate()
-}
-function enterBill(k=-1){
- working=bookData();billIndex=k;const r=working.rows[k],ids=memberIds(working);
- $('what').value=r?.what||'';$('amount').value=r?.amount||'';$('when').value=r?.day??(selected>=0?selected:lastPay.day??0);
- $('unit').value=r?.unit||lastPay.unit||'JPY';$('category').value=r?.category||'其他';$('method').value=r?.method||lastPay.method||'其他';
- selectedIds=r?[...participants(r)]:ids;$('inlineRoster').open=false;roster('inPeople');pickers(r?.paid??lastPay.paid);
- $('billTitle').textContent=r?'修改支出':'新增支出';$('saveBill').textContent=r?'更新支出':'儲存支出';tabBook('bill');$('amount').focus();$('amount').select()
-}
-function amountValue(){
- const s=$('amount').value.normalize('NFKC').trim().replace(/^(?:NT\$|¥|JPY|TWD|\$)\s*/i,'');
- return /^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(s)?Number(s.replaceAll(',','')):NaN
-}
-function estimate(){
- if(!working)return;
- const amount=amountValue(),unit=$('unit').value,paid=+$('paid').value,box=$('approx');
- if(!selectedIds.length){box.textContent='至少選一位分攤者';return}
- if(!Number.isSafeInteger(amount)||amount<1||amount>99999999){box.textContent=$('amount').value?'請輸入 1 至 99,999,999 的整數':'輸入金額後，這裡會顯示每人分攤。';return}
- const r={amount,unit,paid,members:selectedIds},a=shares(r);
- box.textContent='這筆分攤　'+a.map(([i,v])=>working.people[i]+' '+fmtCash(unit,v)).join('、')+(unit==='JPY'&&working.fx?'\n換算合計約 '+nt(amount*working.fx):'');
- const b=structuredClone(working);if(billIndex<0)b.rows.push(r);else b.rows[billIndex]=r;
- const moves=settle(b,unit).moves;box.textContent+='\n存後全程　'+(moves.map(([i,j,v])=>b.people[i]+' → '+b.people[j]+' '+fmtCash(unit,v)).join('、')||'已平衡')
-}
-function tabBook(id){for(const k of ['overview','bill','config'])$(k).hidden=k!==id;$('book').scrollTop=0}
-function cost(r,b){return r.unit==='JPY'?r.amount*(b.fx||0):r.amount}
-const nt=n=>'NT$ '+Math.round(n).toLocaleString('en-US');
-async function submitBook(b){
- b.people=b.people.map(n=>n.trim());if(!validBook(b)||new Set(b.people).size!==b.people.length)return alert('請確認每個姓名有填寫且未重複、金額與項目有效，帳本最多 1000 筆。');
- if(!active||busy||!navigator.onLine)return alert('請連線後再儲存');
- $('book').close();sideData.book=b;const ok=await cloudCommit();
- if(ok&&active){$('billDay').value='-1';$('billSearch').value='';showBook();toast('帳本已儲存')}
-}
-function drawBills(){
- const b=bookData(),list=$('bills'),day=+$('billDay').value,q=$('billSearch').value.trim().toLowerCase();
- list.replaceChildren();
- const rows=b.rows.map((r,k)=>({r,k})).filter(({r})=>(day<0||r.day===day)&&[r.what,r.category,r.method,b.people[r.paid]].join(' ').toLowerCase().includes(q)).reverse().sort((a,b)=>b.r.day-a.r.day);
- if(day>=0||q)list.append(el('strong','篩選小計　'+['JPY','TWD'].map(u=>fmtCash(u,rows.reduce((a,{r})=>a+(r.unit===u?r.amount:0),0))).join('、')));
- if(!rows.length)list.append(el('p',b.rows.length?'沒有符合的消費':'還沒有支出，點「記一筆」開始。'));
- for(const {r,k} of rows){
- const row=el('article'),top=el('div',undefined,'line5');
- top.append(el('strong',r.what),el('b',r.unit+' '+r.amount.toLocaleString()));
- row.append(top,el('small',[dates[r.day],r.category,r.method,b.people[r.paid]+' 付',participants(r).length+' 人分攤'].filter(Boolean).join(' · ')),el('small',shares(r).map(([i,v])=>b.people[i]+' '+fmtCash(r.unit,v)).join('、')),btn('編輯',()=>enterBill(k)),btn('刪除',()=>{if(confirm('刪除「'+r.what+'」？')){b.rows.splice(k,1);submitBook(b)}}));list.append(row)
- }
-}
-function showBook(){
- const b=bookData();billIndex=-1;
- $('limit').value=b.limit||'';$('fx').value=b.fx||'';tabBook('overview');
- const box=$('budgetBox'),sum=b.rows.reduce((n,r)=>n+cost(r,b),0),missing=!b.fx&&b.rows.some(r=>r.unit==='JPY');
- box.replaceChildren(el('small','全程支出　/　'+b.rows.length+' 筆'),el('h2',missing?['JPY','TWD'].map(u=>{const n=settle(b,u).sum;return n?fmtCash(u,n):''}).filter(Boolean).join(' ＋ '):nt(sum)));
- if(missing)box.append(el('small','設定匯率後可看台幣預算，分帳已按原幣計算'));
- else if(b.limit){const bar=el('progress');bar.max=b.limit;bar.value=sum;box.append(bar,el('div',(sum>b.limit?'超支 ':'剩餘 ')+nt(Math.abs(b.limit-sum))+'　／　預算 '+nt(b.limit)))}
- else box.append(el('small','可設定兩人總預算'));
- summaryOf(b,$('balance'));$('stats').replaceChildren();
- if(!missing&&sum){const d=el('details');d.append(el('summary','分類與每日支出（台幣估算）'));
- for(const key of ['category','day']){const map=new Map();for(const r of b.rows){const name=key==='day'?dates[r.day]:r.category||'其他';map.set(name,(map.get(name)||0)+cost(r,b))}
- for(const [name,n] of map)d.append(el('div',name+'　'+nt(n)));d.append(el('hr'))}
- $('stats').append(d)}
- drawBills();if(!$('book').open)$('book').showModal()
-}
-
-function offlineTrip(){
- const doc=document.implementation.createHTMLDocument(coverData.title);
- doc.head.insertAdjacentHTML('afterbegin','<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>body{font:16px/1.6 system-ui;background:#eff4f6;color:#183646;max-width:740px;margin:auto;padding:14px;overflow-wrap:anywhere}section{background:white;border-radius:15px;padding:14px;margin:12px 0}article{padding:12px 0;border-top:1px solid #ddd}p{white-space:pre-wrap}img{max-width:100%;display:block}a{display:inline-block;padding:8px;color:#176362}</style>');
- const d=doc.body;d.append(el('h1',coverData.title),el('p','離線唯讀 · '+new Date().toLocaleString('zh-TW')+' 下載'));
- dates.forEach((date,i)=>{const a=el('a',date);a.href='#day'+i;d.append(a)});
- data.forEach((day,i)=>{
- const sec=el('section');sec.id='day'+i;sec.append(el('h2',dates[i]+' '+places[i]));
- ordered(i).forEach(({e})=>{
- const row=el('article');row.append(el('strong',(e.time||'待定')+' '+(eventZone(e)==='TW'?'台灣':'日本')+' · '+e.name),el('p',e.state+'　'+e.note),mapLink(e));if(e.photo){const img=el('img');img.src=e.photo;img.alt=e.name;row.append(img)}for(const f of e.files||[])row.append(fileAnchor(f));sec.append(row)
- });d.append(sec)
- });
- for(const i of panelOrder()){
- const p=sideData.panels[i],sec=el('section');sec.append(el('h2',p.title));
- for(const a of p.items){sec.append(el('strong',a.title),el('p',a.body));for(const l of a.links){const link=el('a',l.label);link.href=l.url;link.rel='noreferrer';sec.append(link)}}
- d.append(sec)
- }
- for(const a of [...sideData.quick,sideData.notice])if(!a.removed)d.append(el('strong',a.title),el('p',a.body));
- const a=el('a');a.href=URL.createObjectURL(new Blob(['<!doctype html>',doc.documentElement.outerHTML],{type:'text/html;charset=utf-8'}));a.download='Japan-2027-offline.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000);$('download').close()
-}
-window.addEventListener('DOMContentLoaded',()=>{
- document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
- $('offline').onclick=()=>$('download').showModal();$('getTrip').onclick=offlineTrip;
- $('remind').onclick=()=>{$('lead').value=advance;$('alarm').showModal()};
- $('setAlarm').onclick=()=>{advance=Number($('lead').value);try{localStorage.setItem('winter-lead',advance)}catch{}$('alarm').close();updateNext()};
- dates.forEach((d,i)=>$('when').add(new Option(d,i)));
- $('money').onclick=showBook;$('resetBill').onclick=()=>showBook();
- $('bill').onsubmit=ev=>{
- ev.preventDefault();const b=structuredClone(working);
- const r={category:$('category').value,method:$('method').value,what:$('what').value.trim()||$('category').value,amount:amountValue(),unit:$('unit').value,paid:Number($('paid').value),members:[...selectedIds],split:selectedIds.length===1?selectedIds[0]:2,day:Number($('when').value)};
- if(!selectedIds.length)return alert('至少選擇一位分攤者');if(!Number.isSafeInteger(r.amount)||r.amount<1||r.amount>99999999)return alert('金額請輸入 1 到 99,999,999 的整數');
- if(billIndex<0)b.rows.push(r);else b.rows[billIndex]=r;
- lastPay={paid:r.paid,unit:r.unit,method:r.method,day:r.day};submitBook(b)
- };
- setInterval(()=>{if(active)updateNext()},15000);document.addEventListener('visibilitychange',()=>{if(active)updateNext()})
-})
-
-function localWrite(){/* Cloud version: do not cache private edits in localStorage. */}const dates=['1/5','1/6','1/7','1/8','1/9','1/10'],weeks=['二','三','四','五','六','日'],places=['台灣 → 東京','東京','東京','東京 → 越後湯澤','越後湯澤','越後湯澤 → 成田'];const initial=[[
+@media print{#dock,#infoHead{display:none!important}}
+</style></head><body><div id="cloudGate" style="max-width:460px;margin:8vh auto;padding:20px"><section><h2>東京・雪國之旅｜私人登入</h2><p>請使用已建立的旅遊帳號。</p><form id="cloudLogin"><label>Email<input id="cloudEmail" type="email" autocomplete="username" required></label><label>密碼<input id="cloudPassword" type="password" autocomplete="current-password" required></label><label class="showpw"><input type="checkbox" id="showPw"> 顯示密碼</label><button class="primary" type="submit">登入</button></form><p id="cloudMessage" role="status">正在連線…</p><button id="cloudRetry" type="button" hidden>重新連線</button><button id="cloudSeed" type="button" hidden>將此裝置的行程建立為雲端資料</button><button id="cloudGateLogout" type="button" hidden>登出</button></section></div><main hidden inert data-view="0"><header><button type="button" class="cover-edit" id="editCover">✎ 編輯封面</button><div class="cover-content"><div class="eyebrow" id="coverEyebrow">JAPAN · WINTER JOURNAL / 2027</div><h1 id="coverTitle">東京・雪國之旅</h1><p id="coverSubtitle">01.05 — 01.10　｜　6 天 5 夜　｜　2 人</p><p class="countdown" id="coverCountdown" hidden></p></div><svg viewBox="0 0 400 180" aria-hidden="true"><path fill="#6b9997" d="M0 180L120 36 190 110 280 9 400 180Z"/><path fill="#d9e8e3" d="M75 90L120 36 161 80 133 72 120 85 105 68ZM223 75L280 9 333 84 292 63 280 80 263 54Z"/><path fill="#a9c6bf" d="M0 180L65 119 130 180 210 108 300 180 370 125 400 180Z"/></svg></header><h2 id="infoHead"></h2><div id="dock" role="group" aria-label="旅遊導覽"><button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v16H4z M8 3v4 M16 3v4 M4 10h16 M8 15h3"/></svg>行程</button><button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16V6Q5 3 12 3T19 6V16Q19 18 17 18H7Q5 18 5 16 M5 12H19 M8 18L5 22 M16 18L19 22 M8 15h1 M15 15h1"/></svg>交通</button><button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v15 M21 20v-8Q21 10 19 10H10V16 M3 16h18 M5 10h3v3H5z"/></svg>住宿</button><button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h1 M11.5 12h1 M19 12h1"/></svg>更多</button></div><div class="days-head"><nav id="days" aria-label="選擇日期"></nav><div id="sideTopShortcuts" class="side-top-shortcuts" hidden></div></div><div id="mobileSidePanels" class="mobile-side-panels" hidden></div><div class="toolbar"><button id="all">全程總覽</button><button id="moreToolsToggle" type="button" aria-expanded="false" aria-controls="moreTools">更多功能 ＋</button><div id="moreTools" class="more-tools"><button id="manageSide" type="button">管理側欄</button><button id="print">列印／PDF</button><button id="export">備份行程</button><button id="import">匯入備份</button><input id="file" type="file" accept=".json,application/json" hidden style="display:none"><button id="cloudRefresh" type="button">重新同步</button><button id="cloudLogout" type="button">登出</button></div><span id="status" role="status">尚未連線</span></div><div class="layout"><div id="schedule"></div><aside><section><div class="eyebrow muted">TRANSPORT</div><h2>交通資訊</h2><div class="info"><h3>1/8 去程新幹線</h3><strong>Tanigawa 403</strong><p>東京 08:09 → 越後湯澤 09:33<br>車程 1 小時 24 分</p><p>兩位成人指定席 ¥13,380<br>自由席 ¥12,320</p><a class="booking" href="https://www.eki-net.com/en/jreast-train-reservation/Top/Index" target="_blank" rel="noopener">JR 東日本訂票網站 ↗</a></div><div class="info"><h3>Skyliner｜機場交通</h3><p>1/5 成田 → 日暮里／京成上野<br>1/10 日暮里／京成上野 → 成田</p><a class="booking" href="https://www.keisei.co.jp/keisei/tetudou/skyliner/e-ticket/en/" target="_blank" rel="noopener noreferrer">京成 Skyliner 官方電子票 ↗<small>單程、來回及地鐵套票｜英文</small></a><p>班次、購票及兌換方式以官網最新公告為準。</p></div><div class="info"><h3>1/10 回程</h3><p>13:00 左右搭新幹線 → 東京轉乘前往成田機場。班次待確認，目標 17:00 前抵達機場；IT203 20:25 起飛，23:25 抵達桃園（台灣時間）。</p></div></section><section><div class="eyebrow muted">STAY GUIDE</div><h2>狼谷民宿 Kamiya Inn</h2><div class="quick"><div>免費接站<strong>10:00</strong>另有 17:00</div><div>退房時間<strong>10:00</strong>1/10（日）</div></div><div class="guide"><details open><summary>抵達與接駁</summary><div class="info"><p>越後湯澤站免費接站：10:00、17:00<br>其他時間：¥3,000／次</p><p>抵達後可先至便利商店補給，再回民宿辦理入住、試裝備。上午抵達可安排當天滑雪，送雪場 ¥3,000／次，下午免費接回。</p></div></details><details open><summary>滑雪日</summary><div class="info"><p>08:00 起送雪場，16:30 起接回民宿。回程可停便利商店補給。</p><p>免費接送雪場：岩原、中里、神立、神樂。其他雪場需確認轉乘安排。</p></div></details><details><summary>退房與送站</summary><div class="info"><p>10:00 退房，可寄存行李。免費送達車站或雪場（二選一）。若繼續滑雪，16:30 免費回民宿取行李，送車站 ¥3,000／次。</p><p>其他時段雪場 → 民宿 → 車站：¥6,000／次。</p></div></details><details><summary>餐飲與出發前確認</summary><p>民宿火鍋需提前預約：麻辣鍋、壽喜燒、雞湯鍋、狼谷限定鍋。外出用餐送車站 ¥3,000／次，協助叫車約 ¥3,500–3,800。</p><p>出發前確認聯絡方式、入住人數與房型、抵達日期時間、雪具及教練預約。</p></details></div><div class="notice">1/8 預計搭 10:00 免費接駁；1/10 建議預約中午送站，確切時間與費用請向民宿確認。</div></section></aside></div><footer>行程手帳 V3.0 · 時間皆為當地時間 · 航班及車次未確認者為暫定</footer></main><div id="toast" role="status" aria-live="polite" hidden></div><dialog id="editor"><form id="form"><h2 id="editorTitle">新增行程</h2><label>時間<input id="time" type="time"></label><label>行程名稱<input id="name" maxlength="100" required placeholder="例如：搭乘 Skyliner"></label><label>備註<textarea id="note" maxlength="2000"></textarea></label><label>狀態<select id="state"><option>暫定</option><option>已確認</option><option>待安排</option></select></label><div class="photo-tools"><label for="photo">行程圖片（選填）</label><input id="photo" type="file" accept="image/jpeg,image/png,image/webp"><p class="photo-hint">支援 JPG、PNG、WebP，單張原檔最多 10 MB，自動縮小壓縮。每筆行程一張。</p><img id="photoPreview" class="photo-preview" alt="圖片預覽" hidden><button type="button" id="removePhoto" hidden>移除圖片</button><p id="photoMessage" class="photo-hint" role="status"></p></div><p id="formError" class="form-error" role="alert" hidden></p><div class="top"><button type="button" id="cancel">取消</button><button class="primary" type="submit">儲存行程</button></div></form></dialog><dialog id="photoViewer"><button type="button" id="closePhoto">關閉圖片</button><img id="fullPhoto" alt="行程圖片"></dialog><dialog id="sideManageDialog"><h2>管理側欄</h2><p class="muted">新增細項時可指定任意日期，新增後即可上下排序。全程排序會顯示所有細項。</p><div class="side-manage-actions"><button type="button" id="sideManageTransport" class="primary">＋ 新增交通資訊</button><button type="button" id="sideManageStay" class="primary">＋ 新增民宿資訊</button><button type="button" id="sideManageAll">查看全部側欄並排序</button><button type="button" id="sideManageClose">關閉</button></div></dialog><dialog id="sideEditor"><form id="sideForm"><h2 id="sideEditorTitle">編輯資訊</h2><label>標題<input id="sideTitle" maxlength="120" required></label><label id="sideBodyLabel">細項文字<textarea id="sideBody" maxlength="4000" placeholder="可換行輸入多項資訊"></textarea></label><div id="sideDatesField" hidden><span>顯示日期</span><div class="side-date-select" id="sideDates"></div><p class="side-days-hint">可選 1/5 至 1/10 任意日期；儲存後立即套用，全程總覽一律顯示。</p></div><label id="sideLinksLabel" hidden>相關連結（每行一個 HTTPS 網址）<textarea id="sideLinks" placeholder="https://..." maxlength="5000"></textarea></label><p id="sideError" class="form-error" role="alert"></p><div class="top"><button type="button" id="sideCancel">取消</button><button type="submit" class="primary">儲存修改</button></div></form></dialog><dialog id="coverEditor"><form id="coverForm"><h2>編輯旅遊封面</h2><label>英文小標<input id="editEyebrow" maxlength="100" required></label><label>旅遊名稱<input id="editTitle" maxlength="80" required></label><label>日期／天數／人數<input id="editSubtitle" maxlength="120" required></label><p class="form-error" id="coverError" role="alert"></p><div class="cover-buttons"><button type="button" id="coverCancel">取消</button><button type="submit" class="primary">儲存</button></div></form></dialog><script>
+'use strict';function localWrite(){/* Cloud version: do not cache private edits in localStorage. */}const dates=['1/5','1/6','1/7','1/8','1/9','1/10'],weeks=['二','三','四','五','六','日'],places=['台灣 → 東京','東京','東京','東京 → 越後湯澤','越後湯澤','越後湯澤 → 成田'];const initial=[[
 ['06:35','台灣虎航 IT200 起飛','桃園 TPE 出發（台灣時間）；託運行李 20 公斤，座位 22E（截圖所示）','已確認'],['10:35','抵達成田機場','NRT，日本當地時間；航廈待確認','已確認'],['11:35','預計完成入境、領取行李','預留約 1 小時；購買 Skyliner 來回＋72 小時東京地鐵套票（建議兩人 ¥10,960），搭車班次待安排','暫定']],[],[],[['08:09','搭乘 Tanigawa 403','東京出發，兩位成人指定席 ¥13,380（截圖顯示金額）','暫定'],['09:33','抵達越後湯澤站','可先至便利商店補給','暫定'],['10:00','民宿免費接駁','需提前聯繫狼谷民宿確認','暫定'],['','民宿放行李、試雪具','提早抵達是否可入住須確認；當天滑雪尚未決定','待安排']],[],[['10:00','民宿退房','安排領取行李及送站','暫定'],['13:00','搭新幹線返回東京','確切車次待確認，預留轉車時間','暫定'],['17:00','目標抵達成田機場','預留約 3 小時 25 分辦理報到及安檢（20:25 起飛）','暫定'],['20:25','台灣虎航 IT203 起飛','成田 NRT 出發（日本時間）；託運行李 20 公斤，座位 22A（截圖所示）','已確認'],['23:25','抵達桃園機場','TPE，台灣當地時間','已確認']]];const key='japan-trip-2027-v1';let data=initial.map(day=>day.map(([time,name,note,state])=>({time,name,note,state}))),selected=0,editing=null,draftPhoto="",photoBusy=false,photoToken=0;const $=id=>document.getElementById(id);
+const phone=matchMedia('(max-width:760px)');
+let view=0,scrolls=[0,0,0,0];
+function switchView(n){
+ scrolls[view]=scrollY;view=n;document.querySelector('main').dataset.view=n;
+ $('infoHead').textContent=['','交通資訊','住宿資訊','更多功能'][n];
+ [...$('dock').children].forEach((b,i)=>{b.classList.toggle('active',i===n);b.setAttribute('aria-pressed',String(i===n))});
+ manageMode=false;$('manageSide').textContent='管理側欄';render();
+ window.scrollTo(0,scrolls[n])
+}
 let filter='all',todayIdx=-1,pickedToday=false,sidebarReady=false;const sideOpen=new Map(),stateCls={'已確認':'s-ok','暫定':'s-tent','待安排':'s-todo'},cmpEv=(a,b)=>(a.e.time||'99:99').localeCompare(b.e.time||'99:99');
 function ymdIn(tz){try{return new Intl.DateTimeFormat('en-CA',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())}catch(e){return ''}}
 function dayDiff(a,b){const p=t=>{const [y,m,d]=t.split('-').map(Number);return Date.UTC(y,m-1,d)};return Math.round((p(b)-p(a))/864e5)}
 function tripDayIndex(){const t=ymdIn('Asia/Tokyo');if(!t)return -1;const k=dayDiff('2027-01-05',t);return k>=0&&k<6?k:-1}
 function updateCountdown(){const n=$('coverCountdown');if(!n)return;const tw=ymdIn('Asia/Taipei');if(!tw){n.hidden=true;return}const left=dayDiff(tw,'2027-01-05'),idx=tripDayIndex();n.textContent=left>0?'距離出發還有 '+left+' 天':idx>=0?'旅程進行中｜第 '+(idx+1)+' 天':'旅程已結束，期待下次出發';n.hidden=false}
 let toastTimer=null;function toast(t,err){const n=$('toast');n.textContent=t;n.className=err?'error':'';n.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>{n.hidden=true},err?5000:2200)}
-function dayText(i){const lines=ordered(i).map(({e})=>(e.time||'待定')+' '+e.name+(e.state!=='已確認'?'（'+e.state+'）':'')+(e.note?'\n　'+e.note.replace(/\n/g,'\n　'):''));return dates[i]+'（週'+weeks[i]+'）'+places[i]+'\n'+(lines.length?lines.join('\n'):'尚未安排')}
+function dayText(i){const lines=data[i].map((e,j)=>({e,j})).sort(cmpEv).map(({e})=>(e.time||'待定')+' '+e.name+(e.state!=='已確認'?'（'+e.state+'）':'')+(e.note?'\n　'+e.note.replace(/\n/g,'\n　'):''));return dates[i]+'（週'+weeks[i]+'）'+places[i]+'\n'+(lines.length?lines.join('\n'):'尚未安排')}
 async function copyText(t){try{await navigator.clipboard.writeText(t);toast('已複製，可貼到 LINE 分享')}catch(e){const ta=document.createElement('textarea');ta.value=t;ta.style.cssText='position:fixed;opacity:0';document.body.append(ta);ta.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}ta.remove();toast(ok?'已複製，可貼到 LINE 分享':'複製失敗，請手動選取文字',!ok)}}
 let lastStatus='';new MutationObserver(()=>{const st=$('status'),t=st.textContent;st.classList.toggle('ok',t.startsWith('已同步'));st.classList.toggle('err',/失敗|未確認|無法/.test(t));if(lastStatus.startsWith('正在儲存')&&t.startsWith('已同步'))toast('✓ 已儲存至雲端');else if(t.startsWith('儲存未確認'))toast('儲存未成功，本次修改未寫入雲端',true);lastStatus=t}).observe($('status'),{childList:true,characterData:true,subtree:true});
-function validPhoto(p){return p===undefined||p===''||(typeof p==='string'&&p.length<=450000&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(p))}function valid(x){return Array.isArray(x)&&x.length===6&&x.every(d=>Array.isArray(d)&&d.length<=200&&d.every(e=>e&&['time','name','note','state'].every(k=>typeof e[k]==='string')&&(!e.time||/^([01]\d|2[0-3]):[0-5]\d$/.test(e.time))&&(e.dest===undefined||typeof e.dest==='string'&&e.dest.length<=200)&&(e.zone===undefined||['TW','JP'].includes(e.zone))&&validFiles(e)&&validPhoto(e.photo)&&e.name.trim()&&e.name.length<=100&&e.note.length<=2000&&['暫定','已確認','待安排'].includes(e.state)))}function migrateFlights(days){const fields=["time","name","note","state"];const pairs=[[["08:00", "台灣出發", "預計航班，機場與航班號待確認", "暫定"], 0, 0], [["12:00", "抵達成田機場", "日本當地時間", "暫定"], 0, 1], [["13:00", "完成入境、領取行李", "後續搭 Skyliner 前往東京市區，班次待安排", "暫定"], 0, 2], [["17:00", "目標抵達成田機場", "預留約 3 小時辦理登機及安檢", "暫定"], 5, 2], [["20:00", "搭機返回台灣", "航班號及航廈待確認", "暫定"], 5, 3]];for(const [old,d,n] of pairs){const idx=days[d].findIndex(e=>fields.every((k,i)=>e[k]===old[i]));if(idx<0)continue;const entry=Object.fromEntries(fields.map((k,i)=>[k,initial[d][n][i]]));days[d][idx]={...days[d][idx],...entry};if(d===5&&n===3&&!days[d].some(e=>e.time==="23:25"&&e.name==="抵達桃園機場")){days[d].push(Object.fromEntries(fields.map((k,i)=>[k,initial[5][4][i]])));}}return days;}try{const saved=JSON.parse(localStorage.getItem(key));if(valid(saved))data=migrateFlights(saved)}catch(e){$('status').textContent='無法讀取本機資料'}function save(){try{localWrite(key,JSON.stringify(data));$('status').textContent='等待雲端儲存'}catch(e){$('status').textContent='無法本機儲存，請備份行程'}}function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}function btn(text,fn,cls){const n=el('button',text,cls);n.type='button';n.onclick=fn;return n}function render(){const nav=$('days');nav.replaceChildren();dates.forEach((d,i)=>{const b=btn('',()=>{selected=i;filter="all";mobileSideTab=null;sideOpen.clear();render()},(selected===i?'active':'')+(i===todayIdx?' today':''));b.setAttribute('aria-pressed',selected===i?'true':'false');b.append(el('strong',d),el('span','週'+weeks[i]+(i===todayIdx?'・今天':'')),el('span',data[i].length?data[i].length+' 項':'尚無行程','meta'));nav.append(b)});$('all').classList.toggle('active',selected===-1);const out=$('schedule');out.replaceChildren();const cnt={'已確認':0,'暫定':0,'待安排':0};(selected===-1?data:[data[selected]]).forEach(d=>d.forEach(e=>{cnt[e.state]++}));const sm=el('div',undefined,'summary');[['all','全部 '+(cnt['已確認']+cnt['暫定']+cnt['待安排'])],['已確認','已確認 '+cnt['已確認']],['暫定','暫定 '+cnt['暫定']],['待安排','待安排 '+cnt['待安排']]].forEach(([k,t])=>{const c=btn(t,()=>{filter=k;render()},'chip'+(filter===k?' active':''));c.setAttribute('aria-pressed',filter===k?'true':'false');sm.append(c)});out.append(sm);(selected===-1?[0,1,2,3,4,5]:[selected]).forEach(i=>{const sec=el('section'),top=el('div',undefined,'top');const dayBtns=el('div',undefined,'btns');dayBtns.append(btn('排序',()=>reorder(i)),btn('複製本日',()=>copyText(dayText(i)),'copy-day'),btn('＋ 新增',()=>openEditor(i,-1),'primary'));top.append(el('h2',dates[i]+'（'+weeks[i]+'）'),dayBtns);sec.append(top,el('p',places[i],'day-place'));if(!data[i].length){const empty=el('div',undefined,'empty');empty.append(el('span','這天的行程尚未安排。','empty-title'),el('span','可以先新增景點、餐廳或自由活動。','empty-sub'),btn('＋ 新增第一筆行程',()=>openEditor(i,-1),'primary'));sec.append(empty);}const list=ordered(i).filter(({e})=>filter==='all'||e.state===filter);if(data[i].length&&!list.length)sec.append(el('div','沒有符合篩選的行程。','empty'));list.forEach(({e,j})=>{const row=el('div',undefined,'event'),content=el('div'),actions=el('div',undefined,'actions');content.append(el('strong',e.name),el('span',e.state,'tag '+(stateCls[e.state]||'')));eventInfo(content,e,i);if(e.note)content.append(el('p',e.note));if(e.photo){const image=el('img',undefined,'event-photo');image.src=e.photo;image.alt=e.name+' 圖片';image.loading='lazy';const trigger=btn('',()=>{$('fullPhoto').src=e.photo;$('photoViewer').showModal()});trigger.style.cssText='display:block;border:0;background:none;padding:0;max-width:100%';trigger.setAttribute('aria-label','放大行程圖片');trigger.append(image);content.append(trigger)}content.append(mapLink(e));row.id='ev-'+i+'-'+j;
-const menu=btn('•••',()=>{
-$('whichEvent').textContent=e.name;
-const choice=(label,fn)=>btn(label,()=>{$('options').close();fn()});
-$('choices').replaceChildren(choice('編輯行程',()=>openEditor(i,j)),choice('搬移或複製到其他日期',()=>transfer(i,j)),choice(e.done?'取消完成':'標記完成',()=>{e.done=!e.done;render();cloudCommit()}),choice('複製文字',()=>copyText([dates[i],e.time,e.name,e.note].filter(Boolean).join(' '))),remove);
-$('options').showModal()
-});menu.setAttribute('aria-label','更多操作 '+e.name);actions.append(menu);
-const remove=btn('刪除行程',()=>{$('options').close();del.click()});remove.style.color='#a83939';
-const del=btn('刪除',()=>{if(busy){toast('正在同步，請稍候再試',true);return}if(confirm('確定刪除「'+e.name+'」？此動作會同步到雲端。')){data[i].splice(j,1);save();render();cloudCommit()}});row.append(el('div',e.time||'待定',e.time?'time':'time tbd'),content,actions);sec.append(row)});out.append(sec)});if(sidebarReady){renderSide();updateNext()}}function openEditor(i,j){editing={i,j};$('formError').hidden=true;const e=data[i][j]||{time:'',name:'',note:'',state:'暫定'};$('editorTitle').textContent=j<0?'新增行程':'編輯行程';for(const k of ['time','name','note','state'])$(k).value=e[k];$('dest').value=e.dest||'';$('zone').value=eventZone(e);syncClock();setupFiles(e);draftPhoto=e.photo||'';photoToken++;photoBusy=false;$('photo').value='';$('photoMessage').textContent='';updatePhoto();$('editor').showModal();$('editor').scrollTop=0;$('time').focus()}$('form').onsubmit=e=>{e.preventDefault();if(!editing||photoBusy)return;if(busy){$('formError').textContent='正在與雲端同步，請數秒後再按一次儲存。';$('formError').hidden=false;return}if(!syncClock(true)){ $('time').reportValidity();return }if(filesBusy)return alert('請稍候，正在處理附件');const end=$('finish').value;if(end&&(!$('time').value||end<=$('time').value))return alert('請先填開始時間，結束時間需晚於開始時間。');const entry={end,files:pendingFiles,done:!!data[editing.i][editing.j]?.done,photo:draftPhoto,dest:$('dest').value.trim(),zone:$('zone').value};for(const k of ['time','name','note','state'])entry[k]=$(k).value.trim();if(!entry.name){$('formError').textContent='請輸入行程名稱，不可只有空白。';$('formError').hidden=false;$('name').focus();return}const {i,j}=editing;if(j<0&&data[i].length>=200){$('formError').textContent='每日最多 200 筆行程。';$('formError').hidden=false;return}if(data[i].some((x,k)=>k!==j&&x.time===entry.time&&x.name.trim()===entry.name)){ $('formError').textContent='已有相同時間與名稱的行程，請勿重複新增。';$('formError').hidden=false;return}const next=data.map(d=>d.slice());if(j<0)next[i].push(entry);else next[i][j]=entry;if(JSON.stringify(next).length>3500000){$('formError').textContent='圖片總容量已接近瀏覽器儲存上限，請移除部分圖片再儲存。';$('formError').hidden=false;return}try{localWrite(key,JSON.stringify(next))}catch(err){$('formError').textContent='本機儲存失敗，請確認瀏覽器儲存空間；本次修改尚未儲存。';$('formError').hidden=false;return}data=next;$('status').textContent='等待雲端儲存';$('editor').close();render();cloudCommit()};function cancelEdit(){if(editing){const old=data[editing.i][editing.j]||{time:'',name:'',note:'',state:'暫定'};if((photoBusy||$('dest').value!==(old.dest||'')||$('zone').value!==eventZone(old)||draftPhoto!==(old.photo||'')||['time','name','note','state'].some(k=>$(k).value!==old[k]))&&!confirm('尚未儲存修改，確定離開？'))return;}$('editor').close()}$('cancel').onclick=cancelEdit;$('editor').addEventListener('cancel',e=>{e.preventDefault();cancelEdit()});$('editor').addEventListener('close',()=>{editing=null;photoToken++;photoBusy=false});$('all').onclick=()=>{selected=-1;mobileSideTab=null;sideOpen.clear();render()};$('print').onclick=()=>{const prevSel=selected,prevFilter=filter;selected=-1;filter='all';render();window.addEventListener('afterprint',()=>{selected=prevSel;filter=prevFilter;render()},{once:true});window.print()};$('export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify({version:4,days:data,sidebar:sideData,cover:coverData},null,2)],{type:'application/json'})),a=el('a');a.href=url;a.download='japan-trip-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};$('import').onclick=()=>$('file').click();$('file').onchange=async()=>{try{const f=$('file').files[0];if(!f)return;if(f.size>6000000)throw Error('檔案過大');const payload=JSON.parse(await f.text());const x=Array.isArray(payload)?payload:payload.days;const incoming=Array.isArray(payload)?sideData:payload.sidebar;const incomingCover=Array.isArray(payload)||payload.cover===undefined?coverData:payload.cover;if(!validCover(incomingCover)||!validSide(incoming)||!valid(x)||JSON.stringify(x).length>3500000)throw Error('格式不正確或圖片容量過大');if(confirm('匯入會取代目前行程。若備份包含帳本，也會取代共同帳本，確定繼續？')){migrateFlights(x);migrateSide(incoming);const previous=[sideKey,key,coverKey].map(k=>[k,localStorage.getItem(k)]);try{localWrite(sideKey,JSON.stringify(incoming));localWrite(key,JSON.stringify(x));localWrite(coverKey,JSON.stringify(incomingCover))}catch(err){for(const [k,v] of previous){try{if(v===null)localStorage.removeItem(k);else localWrite(k,v)}catch(restoreError){}}throw err}coverData=incomingCover;renderCover();if(!incoming.book&&sideData.book)incoming.book=sideData.book;sideData=incoming;renderSide();data=x;$('status').textContent='等待雲端儲存';render();cloudCommit()}}catch(e){alert('無法匯入：請選擇此網站匯出的 JSON 備份。')}finally{$('file').value=''}};render();
+function validPhoto(p){return p===undefined||p===''||(typeof p==='string'&&p.length<=450000&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(p))}function valid(x){return Array.isArray(x)&&x.length===6&&x.every(d=>Array.isArray(d)&&d.length<=200&&d.every(e=>e&&['time','name','note','state'].every(k=>typeof e[k]==='string')&&(!e.time||/^([01]\d|2[0-3]):[0-5]\d$/.test(e.time))&&validPhoto(e.photo)&&e.name.trim()&&e.name.length<=100&&e.note.length<=2000&&['暫定','已確認','待安排'].includes(e.state)))}function migrateFlights(days){const fields=["time","name","note","state"];const pairs=[[["08:00", "台灣出發", "預計航班，機場與航班號待確認", "暫定"], 0, 0], [["12:00", "抵達成田機場", "日本當地時間", "暫定"], 0, 1], [["13:00", "完成入境、領取行李", "後續搭 Skyliner 前往東京市區，班次待安排", "暫定"], 0, 2], [["17:00", "目標抵達成田機場", "預留約 3 小時辦理登機及安檢", "暫定"], 5, 2], [["20:00", "搭機返回台灣", "航班號及航廈待確認", "暫定"], 5, 3]];for(const [old,d,n] of pairs){const idx=days[d].findIndex(e=>fields.every((k,i)=>e[k]===old[i]));if(idx<0)continue;const entry=Object.fromEntries(fields.map((k,i)=>[k,initial[d][n][i]]));days[d][idx]={...days[d][idx],...entry};if(d===5&&n===3&&!days[d].some(e=>e.time==="23:25"&&e.name==="抵達桃園機場")){days[d].push(Object.fromEntries(fields.map((k,i)=>[k,initial[5][4][i]])));}}return days;}try{const saved=JSON.parse(localStorage.getItem(key));if(valid(saved))data=migrateFlights(saved)}catch(e){$('status').textContent='無法讀取本機資料'}function save(){try{localWrite(key,JSON.stringify(data));$('status').textContent='等待雲端儲存'}catch(e){$('status').textContent='無法本機儲存，請備份行程'}}function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}function btn(text,fn,cls){const n=el('button',text,cls);n.type='button';n.onclick=fn;return n}function render(){const nav=$('days');nav.replaceChildren();dates.forEach((d,i)=>{const b=btn('',()=>{selected=i;mobileSideTab=null;sideOpen.clear();render()},(selected===i?'active':'')+(i===todayIdx?' today':''));b.setAttribute('aria-pressed',selected===i?'true':'false');b.append(el('strong',d),el('span','週'+weeks[i]+(i===todayIdx?'・今天':'')),el('span',data[i].length?data[i].length+' 項':'尚無行程','meta'));nav.append(b)});$('all').classList.toggle('active',selected===-1);const out=$('schedule');out.replaceChildren();const cnt={'已確認':0,'暫定':0,'待安排':0};data.forEach(d=>d.forEach(e=>{cnt[e.state]++}));const sm=el('div',undefined,'summary');[['all','全部 '+(cnt['已確認']+cnt['暫定']+cnt['待安排'])],['已確認','已確認 '+cnt['已確認']],['暫定','暫定 '+cnt['暫定']],['待安排','待安排 '+cnt['待安排']]].forEach(([k,t])=>{const c=btn(t,()=>{filter=k;render()},'chip'+(filter===k?' active':''));c.setAttribute('aria-pressed',filter===k?'true':'false');sm.append(c)});out.append(sm);(selected===-1?[0,1,2,3,4,5]:[selected]).forEach(i=>{const sec=el('section'),top=el('div',undefined,'top');const dayBtns=el('div',undefined,'btns');dayBtns.append(btn('複製本日',()=>copyText(dayText(i)),'copy-day'),btn('＋ 新增',()=>openEditor(i,-1),'primary'));top.append(el('h2',dates[i]+'（'+weeks[i]+'）'),dayBtns);sec.append(top,el('p',places[i],'day-place'));if(!data[i].length){const empty=el('div',undefined,'empty');empty.append(el('span','這天的行程尚未安排。','empty-title'),el('span','可以先新增景點、餐廳或自由活動。','empty-sub'),btn('＋ 新增第一筆行程',()=>openEditor(i,-1),'primary'));sec.append(empty);}const list=data[i].map((e,j)=>({e,j})).filter(({e})=>filter==='all'||e.state===filter).sort(cmpEv);if(data[i].length&&!list.length)sec.append(el('div','沒有符合篩選的行程。','empty'));list.forEach(({e,j})=>{const row=el('div',undefined,'event'),content=el('div'),actions=el('div',undefined,'actions');content.append(el('strong',e.name),el('span',e.state,'tag '+(stateCls[e.state]||'')));if(e.note)content.append(el('p',e.note));if(e.photo){const image=el('img',undefined,'event-photo');image.src=e.photo;image.alt=e.name+' 圖片';image.loading='lazy';const trigger=btn('',()=>{$('fullPhoto').src=e.photo;$('photoViewer').showModal()});trigger.style.cssText='display:block;border:0;background:none;padding:0;max-width:100%';trigger.setAttribute('aria-label','放大行程圖片');trigger.append(image);content.append(trigger)}actions.append(btn('編輯',()=>openEditor(i,j)),btn('刪除',()=>{if(busy){toast('正在同步，請稍候再試',true);return}if(confirm('確定刪除「'+e.name+'」？此動作會同步到雲端。')){data[i].splice(j,1);save();render();cloudCommit()}}));row.append(el('div',e.time||'待定',e.time?'time':'time tbd'),content,actions);sec.append(row)});out.append(sec)});if(sidebarReady)renderSide()}function openEditor(i,j){editing={i,j};$('formError').hidden=true;const e=data[i][j]||{time:'',name:'',note:'',state:'暫定'};$('editorTitle').textContent=j<0?'新增行程':'編輯行程';for(const k of ['time','name','note','state'])$(k).value=e[k];draftPhoto=e.photo||'';photoToken++;photoBusy=false;$('photo').value='';$('photoMessage').textContent='';updatePhoto();$('editor').showModal();if(j<0)$('name').focus()}$('form').onsubmit=e=>{e.preventDefault();if(!editing||photoBusy)return;if(busy){$('formError').textContent='正在與雲端同步，請數秒後再按一次儲存。';$('formError').hidden=false;return}const entry={photo:draftPhoto};for(const k of ['time','name','note','state'])entry[k]=$(k).value.trim();if(!entry.name){$('formError').textContent='請輸入行程名稱，不可只有空白。';$('formError').hidden=false;$('name').focus();return}const {i,j}=editing;if(j<0&&data[i].length>=200){$('formError').textContent='每日最多 200 筆行程。';$('formError').hidden=false;return}if(data[i].some((x,k)=>k!==j&&x.time===entry.time&&x.name.trim()===entry.name)){ $('formError').textContent='已有相同時間與名稱的行程，請勿重複新增。';$('formError').hidden=false;return}const next=data.map(d=>d.slice());if(j<0)next[i].push(entry);else next[i][j]=entry;if(JSON.stringify(next).length>3500000){$('formError').textContent='圖片總容量已接近瀏覽器儲存上限，請移除部分圖片再儲存。';$('formError').hidden=false;return}try{localWrite(key,JSON.stringify(next))}catch(err){$('formError').textContent='本機儲存失敗，請確認瀏覽器儲存空間；本次修改尚未儲存。';$('formError').hidden=false;return}data=next;$('status').textContent='等待雲端儲存';$('editor').close();render();cloudCommit()};function cancelEdit(){if(editing){const old=data[editing.i][editing.j]||{time:'',name:'',note:'',state:'暫定'};if((photoBusy||draftPhoto!==(old.photo||'')||['time','name','note','state'].some(k=>$(k).value!==old[k]))&&!confirm('尚未儲存修改，確定離開？'))return;}$('editor').close()}$('cancel').onclick=cancelEdit;$('editor').addEventListener('cancel',e=>{e.preventDefault();cancelEdit()});$('editor').addEventListener('close',()=>{editing=null;photoToken++;photoBusy=false});$('all').onclick=()=>{selected=-1;mobileSideTab=null;sideOpen.clear();render()};$('print').onclick=()=>{const prevSel=selected,prevFilter=filter;selected=-1;filter='all';render();window.addEventListener('afterprint',()=>{selected=prevSel;filter=prevFilter;render()},{once:true});drawSide();window.print()};$('export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify({version:4,days:data,sidebar:sideData,cover:coverData},null,2)],{type:'application/json'})),a=el('a');a.href=url;a.download='japan-trip-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};$('import').onclick=()=>$('file').click();$('file').onchange=async()=>{try{const f=$('file').files[0];if(!f)return;if(f.size>6000000)throw Error('檔案過大');const payload=JSON.parse(await f.text());const x=Array.isArray(payload)?payload:payload.days;const incoming=Array.isArray(payload)?sideData:payload.sidebar;const incomingCover=Array.isArray(payload)||payload.cover===undefined?coverData:payload.cover;if(!validCover(incomingCover)||!validSide(incoming)||!valid(x)||JSON.stringify(x).length>3500000)throw Error('格式不正確或圖片容量過大');if(confirm('匯入會取代目前行程，確定繼續？')){migrateFlights(x);migrateSide(incoming);const previous=[sideKey,key,coverKey].map(k=>[k,localStorage.getItem(k)]);try{localWrite(sideKey,JSON.stringify(incoming));localWrite(key,JSON.stringify(x));localWrite(coverKey,JSON.stringify(incomingCover))}catch(err){for(const [k,v] of previous){try{if(v===null)localStorage.removeItem(k);else localWrite(k,v)}catch(restoreError){}}throw err}coverData=incomingCover;renderCover();sideData=incoming;renderSide();data=x;$('status').textContent='等待雲端儲存';render();cloudCommit()}}catch(e){alert('無法匯入：請選擇此網站匯出的 JSON 備份。')}finally{$('file').value=''}};render();
 
 function updatePhoto(){const p=$('photoPreview');p.hidden=!draftPhoto;if(draftPhoto)p.src=draftPhoto;else p.removeAttribute('src');$('removePhoto').hidden=!draftPhoto;$('form').querySelector('[type=submit]').disabled=photoBusy;}
 $('removePhoto').onclick=()=>{photoToken++;photoBusy=false;draftPhoto='';$('photo').value='';$('photoMessage').textContent='圖片已移除，儲存後生效。';updatePhoto()};
@@ -613,7 +137,7 @@ $('photo').onchange=async()=>{const f=$('photo').files[0];if(!f)return;const tok
 
 const sideKey=key+'-sidebar';const sideDefault={"panels": [{"title": "交通資訊", "items": [{"title": "1/8 去程新幹線", "body": "Tanigawa 403\n\n東京 08:09 → 越後湯澤 09:33\n車程 1 小時 24 分\n\n兩位成人指定席 ¥13,380\n自由席 ¥12,320", "links": [{"label": "JR 東日本訂票網站 ↗", "url": "https://www.eki-net.com/en/jreast-train-reservation/Top/Index"}]}, {"title": "Skyliner｜機場交通", "body": "1/5 10:35 抵達成田，預計 11:35 完成入境後購票 → 日暮里／京成上野\n1/10 日暮里／京成上野 → 成田\n\n成人票價（每人／兩人）\n單程原價：¥2,580／¥5,160\n單程優惠：¥2,310／¥4,620\n單程＋72 小時地鐵：¥3,540／¥7,080\n來回＋72 小時地鐵：¥5,480／¥10,960（建議）\n\n成田機場京成售票櫃台可購買套票。地鐵券首次使用起算 72 小時，限東京 Metro 與都營地鐵，不含 JR。來回 Skyliner 可分日使用。票價查核：2026/12/09，出發前再確認。", "links": [{"label": "京成 Skyliner 官方電子票 ↗ 單程、來回及地鐵套票｜英文", "url": "https://www.keisei.co.jp/keisei/tetudou/skyliner/e-ticket/en/"}, {"label": "京成官方 72 小時套票 ↗", "url": "https://www.keisei.co.jp/keisei/tetudou/skyliner/e-ticket/en/subway/"}, {"label": "官方套票票價 ↗", "url": "https://www.keisei.co.jp/keisei/short_trip/tc/tickets/"}]}, {"title": "1/10 回程", "body": "13:00 左右搭新幹線 → 東京轉乘前往成田機場。班次待確認，目標 17:00 前抵達機場；IT203 20:25 起飛，23:25 抵達桃園（台灣時間）。", "links": []}]}, {"title": "狼谷民宿 Kamiya Inn", "items": [{"title": "抵達與接駁", "body": "越後湯澤站免費接站：10:00、17:00\n其他時間：¥3,000／次\n\n抵達後可先至便利商店補給，再回民宿辦理入住、試裝備。上午抵達可安排當天滑雪，送雪場 ¥3,000／次，下午免費接回。", "links": []}, {"title": "滑雪日", "body": "08:00 起送雪場，16:30 起接回民宿。回程可停便利商店補給。\n\n免費接送雪場：岩原、中里、神立、神樂。其他雪場需確認轉乘安排。", "links": []}, {"title": "退房與送站", "body": "10:00 退房，可寄存行李。免費送達車站或雪場（二選一）。若繼續滑雪，16:30 免費回民宿取行李，送車站 ¥3,000／次。\n\n其他時段雪場 → 民宿 → 車站：¥6,000／次。", "links": []}, {"title": "餐飲與出發前確認", "body": "民宿火鍋需提前預約：麻辣鍋、壽喜燒、雞湯鍋、狼谷限定鍋。外出用餐送車站 ¥3,000／次，協助叫車約 ¥3,500–3,800。\n\n出發前確認聯絡方式、入住人數與房型、抵達日期時間、雪具及教練預約。", "links": []}]}], "quick": [{"title": "免費接站", "body": "10:00\n另有 17:00"}, {"title": "退房時間", "body": "10:00\n1/10（日）"}], "notice": {"title": "接駁提醒", "body": "1/8 預計搭 10:00 免費接駁；1/10 建議預約中午送站，確切時間與費用請向民宿確認。"}};let sideData=structuredClone(sideDefault),sideEditing=null;function migrateSide(x){const old=[['Skyliner｜機場交通','1/5 成田 → 日暮里／京成上野\n1/10 日暮里／京成上野 → 成田\n\n班次、購票及兌換方式以官網最新公告為準。',1],['1/10 回程','13:00 左右搭新幹線 → 東京轉乘前往成田機場。班次待確認，目標 17:00 前抵達機場。',2]];for(const [title,body,n] of old){const item=x.panels[0].items.find(a=>a.title===title&&a.body===body);if(item){item.body=sideDefault.panels[0].items[n].body;if(n===1)item.links=sideDefault.panels[0].items[n].links;}}const current=x.panels[0].items.find(a=>a.title==='Skyliner｜機場交通'&&a.body==="1/5 10:35 抵達成田，預計 11:35 完成入境後搭車 → 日暮里／京成上野\n1/10 日暮里／京成上野 → 成田\n\n班次、購票及兌換方式以官網最新公告為準。");if(current){current.body=sideDefault.panels[0].items[1].body;current.links=sideDefault.panels[0].items[1].links;}return x;}
 function validText(x){return x&&typeof x.title==='string'&&x.title.trim()&&x.title.length<=120&&typeof x.body==='string'&&x.body.length<=4000}
-function validSide(x){return !!(x&&validBook(x.book)&&Array.isArray(x.panels)&&x.panels.length>=2&&x.panels.length<=20&&x.panels.every(p=>p&&typeof p.title==='string'&&p.title.trim()&&p.title.length<=120&&Array.isArray(p.items)&&p.items.length<=50&&p.items.every(a=>validText(a)&&Array.isArray(a.links)&&a.links.length<=5&&a.links.every(l=>l&&typeof l.label==='string'&&l.label.length<=300&&typeof l.url==='string'&&/^https:\/\//.test(l.url))))&&Array.isArray(x.quick)&&x.quick.length===2&&x.quick.every(validText)&&validText(x.notice));}
+function validSide(x){return !!(x&&Array.isArray(x.panels)&&x.panels.length>=2&&x.panels.length<=20&&x.panels.every(p=>p&&typeof p.title==='string'&&p.title.trim()&&p.title.length<=120&&Array.isArray(p.items)&&p.items.length<=50&&p.items.every(a=>validText(a)&&Array.isArray(a.links)&&a.links.length<=5&&a.links.every(l=>l&&typeof l.label==='string'&&l.label.length<=300&&typeof l.url==='string'&&/^https:\/\//.test(l.url))))&&Array.isArray(x.quick)&&x.quick.length===2&&x.quick.every(validText)&&validText(x.notice));}
 try{const x=JSON.parse(localStorage.getItem(sideKey));if(validSide(x))sideData=migrateSide(x)}catch(e){}
 function commitSide(next){if(busy||!active)return false;try{localWrite(sideKey,JSON.stringify(next));sideData=next;renderSide();$('status').textContent='等待雲端儲存';cloudCommit();return true}catch(e){return false}}
 function getSide(x,t,i,j){if(t==='panel')return x.panels[i];if(t==='item')return x.panels[i].items[j];if(t==='quick')return x.quick[j];return x.notice}
@@ -630,51 +154,38 @@ function itemDays(a,i=0){
  if(/新幹線|tanigawa|谷川|去程/i.test(title)||/eki-net\.com/i.test(links))return [3];
  return [0,3,5];
 }
-function visibleSide(a,i){if(a.removed)return false;return selected===-1||itemDays(a,i).includes(selected)}
+function visibleSide(a,i){return (phone.matches&&view>0)||selected===-1||itemDays(a,i).includes(selected)}
 function panelOrder(x=sideData){const all=x.panels.map((_,i)=>i),order=Array.isArray(x.panelOrder)?[...new Set(x.panelOrder.filter(i=>Number.isInteger(i)&&all.includes(i)))]:[];return [...order,...all.filter(i=>!order.includes(i))]}
 let manageMode=false;
 function setManage(v){manageMode=v;$('manageSide').textContent=v?'完成管理':'管理側欄';renderSide()}
 function addPanel(){if(busy||!active)return;const name=prompt('新增分類名稱（例如：滑雪場資訊）');if(!name||!name.trim())return;const next=structuredClone(sideData);if(next.panels.length>=20){toast('最多 20 個分類',true);return}if(name.trim().length>120){toast('分類名稱過長',true);return}next.panels.push({title:name.trim(),items:[]});next.panelOrder=panelOrder(next);setManage(true);if(!commitSide(next))toast('新增失敗',true)}
 function removePanel(i){if(i<2||busy||!active)return;if(!confirm('確定刪除整個分類「'+sideData.panels[i].title+'」及其細項？'))return;const next=structuredClone(sideData);next.panelOrder=panelOrder(next).filter(n=>n!==i).map(n=>n>i?n-1:n);next.panels.splice(i,1);if(!commitSide(next))toast('刪除失敗',true)}
 function moveSide(i,j,step){if(busy)return;const next=structuredClone(sideData),items=next.panels[i].items,indices=items.map((a,k)=>(manageMode||visibleSide(a,i))?k:-1).filter(k=>k>=0),target=indices[indices.indexOf(j)+step];if(target===undefined)return;[items[j],items[target]]=[items[target],items[j]];if(!commitSide(next))toast('排序未儲存，請重新同步後再試',true)}
-function panelVisible(i){if(manageMode||selected===-1)return true;const p=sideData.panels[i];if(p.items.some(a=>visibleSide(a,i)))return true;if(i===1)return sideData.quick.some(a=>visibleSide(a,1))||visibleSide(sideData.notice,1);if(i===0)return selected===5&&!p.items.some(a=>/回程新幹線|返程新幹線|新幹線回程|新幹線返程|新幹線返回東京|返回東京.*新幹線/.test(a.title))&&!sideData.returnRemoved;return false}
+function panelVisible(i){if(phone.matches&&view)return true;if(manageMode||selected===-1)return true;const p=sideData.panels[i];if(p.items.some(a=>visibleSide(a,i)))return true;if(i===1)return sideData.quick.some(a=>visibleSide(a,1))||visibleSide(sideData.notice,1);if(i===0)return selected===5&&!p.items.some(a=>/回程新幹線|返程新幹線|新幹線回程|新幹線返程|新幹線返回東京|返回東京.*新幹線/.test(a.title))&&!sideData.returnRemoved;return false}
 function visiblePanelOrder(){return panelOrder().filter(panelVisible)}
 function movePanel(i,step){if(busy)return;const next=structuredClone(sideData),order=panelOrder(next),visible=visiblePanelOrder(),target=visible[visible.indexOf(i)+step];if(target===undefined)return;const a=order.indexOf(i),b=order.indexOf(target);[order[a],order[b]]=[order[b],order[a]];next.panelOrder=order;if(!commitSide(next))toast('排序未儲存，請重新同步後再試',true)}
 function moveBtn(text,fn,disabled,label){const b=btn(text,fn,'move-side');b.disabled=disabled;b.title=label;b.setAttribute('aria-label',label);return b}
-function readLinks(){
- return Array.from($('sideLinks').children,row=>({label:row.querySelector('.linkName').value.trim(),url:row.querySelector('.linkURL').value.trim()})).filter(l=>l.label||l.url)
-}
-function addLinkPair(link={}){
- const box=$('sideLinks');if(box.children.length>=5)return;
- const row=el('div',undefined,'linkPair');
- for(const [key,cls,title,hint] of [['label','linkName','顯示名稱（選填）','例如：Booking 住宿訂單'],['url','linkURL','網址','https://…']]){
- const label=el('label',title),input=el('input',undefined,cls);
- input.value=link[key]||'';input.placeholder=hint;
- if(key==='label')input.maxLength=300;else{input.inputMode='url';input.autocapitalize='none';input.spellcheck=false}
- label.append(input);row.append(label)
- }
- row.append(btn('移除連結',()=>{row.remove();$('addLink').disabled=false;$('sideError').textContent=''}));
- box.append(row);$('addLink').disabled=box.children.length>=5;return row
-}
-function loadLinks(links){
- $('sideLinks').replaceChildren();(links.length?links:[{}]).forEach(addLinkPair);
- sideEditing.originalLinks=JSON.stringify(readLinks())
-}
-$('addLink').onclick=()=>addLinkPair()?.querySelector('input').focus();
-function editSide(t,i,j){const a=getSide(sideData,t,i,j)||{title:'',body:''};sideEditing={t,i,j,originalTitle:a.title,originalBody:a.body||''};$('sideEditorTitle').textContent=t==='panel'?'編輯標題':j===-1&&t==='item'?'新增細項':'編輯資訊';$('sideTitle').value=a.title;$('sideBody').value=a.body||'';$('sideBodyLabel').hidden=t==='panel';$('sideBody').disabled=t==='panel';$('sideError').textContent='';$('sideLinksLabel').hidden=t!=='item';loadLinks(a.links||[]);const isTransport=t==='item'||t==='quick'||t==='notice';$('sideDatesField').hidden=!isTransport;$('sideDates').replaceChildren();if(isTransport){const chosen=j<0&&t==='item'?(selected>=0?[selected]:(i===1?stayDays:i>1?transportDays:[0,3,5])):itemDays(a,i);sideEditing.originalDays=chosen.slice().sort().join(',');transportDays.forEach(d=>{const label=el('label'),input=el('input');input.type='checkbox';input.value=String(d);input.checked=chosen.includes(d);label.append(input,el('span',dates[d]));$('sideDates').append(label)})}$('sideEditor').showModal()}
-function cancelSide(){if(sideEditing&&($('sideTitle').value!==sideEditing.originalTitle||$('sideBody').value!==sideEditing.originalBody||JSON.stringify(readLinks())!==sideEditing.originalLinks||(!$('sideDatesField').hidden&&[...$('sideDates').querySelectorAll('input:checked')].map(n=>Number(n.value)).sort().join(',')!==sideEditing.originalDays))&&!confirm('尚未儲存修改，確定離開？'))return;$('sideEditor').close()}
+function editSide(t,i,j){const a=getSide(sideData,t,i,j)||{title:'',body:''};sideEditing={t,i,j,originalTitle:a.title,originalBody:a.body||''};$('sideEditorTitle').textContent=t==='panel'?'編輯標題':j===-1&&t==='item'?'新增細項':'編輯資訊';$('sideTitle').value=a.title;$('sideBody').value=a.body||'';$('sideBodyLabel').hidden=t==='panel';$('sideBody').disabled=t==='panel';$('sideError').textContent='';$('sideLinksLabel').hidden=t!=='item';$('sideLinks').value=(a.links||[]).map(l=>l.url).join('\n');sideEditing.originalLinks=$('sideLinks').value;const isTransport=t==='item'||t==='quick'||t==='notice';$('sideDatesField').hidden=!isTransport;$('sideDates').replaceChildren();if(isTransport){const chosen=j<0&&t==='item'?(selected>=0&&!(phone.matches&&view)?[selected]:(i===1?stayDays:i>1?transportDays:[0,3,5])):itemDays(a,i);sideEditing.originalDays=chosen.slice().sort().join(',');transportDays.forEach(d=>{const label=el('label'),input=el('input');input.type='checkbox';input.value=String(d);input.checked=chosen.includes(d);label.append(input,el('span',dates[d]));$('sideDates').append(label)})}$('sideEditor').showModal()}
+function cancelSide(){if(sideEditing&&($('sideTitle').value!==sideEditing.originalTitle||$('sideBody').value!==sideEditing.originalBody||$('sideLinks').value!==sideEditing.originalLinks||(!$('sideDatesField').hidden&&[...$('sideDates').querySelectorAll('input:checked')].map(n=>Number(n.value)).sort().join(',')!==sideEditing.originalDays))&&!confirm('尚未儲存修改，確定離開？'))return;$('sideEditor').close()}
 $('sideCancel').onclick=cancelSide;$('sideEditor').addEventListener('cancel',e=>{e.preventDefault();cancelSide()});$('sideEditor').addEventListener('close',()=>sideEditing=null);
-$('sideForm').onsubmit=e=>{e.preventDefault();if(!sideEditing)return;if(busy){$('sideError').textContent='正在與雲端同步，請數秒後再按一次儲存。';return}const {t,i,j}=sideEditing,title=$('sideTitle').value.trim(),body=$('sideBody').value.trim();if(!title){$('sideError').textContent='標題不可空白。';return}const next=structuredClone(sideData);if(sideEditing.isReturn||i===0&&t==='item'&&j>=0&&/回程新幹線|返程新幹線|新幹線回程|新幹線返程|新幹線返回東京|返回東京.*新幹線/.test(sideEditing.originalTitle))next.returnRemoved=true;const links=t==='item'?readLinks():[];
-for(const [n,l] of links.entries()){
- try{if(!/^https:\/\//i.test(l.url)||new URL(l.url).protocol!=='https:'||/\s/.test(l.url))throw Error()}
- catch{$('sideError').textContent='請為第 '+(n+1)+' 筆連結填入有效的 HTTPS 網址。';$('sideLinks').children[n].querySelector('.linkURL').focus();return}
- l.label=l.label||new URL(l.url).hostname;
-}
-const showDays=t!=='panel'?[...$('sideDates').querySelectorAll('input:checked')].map(n=>Number(n.value)):null;if(showDays&&!showDays.length){$('sideError').textContent='請至少選擇一個顯示日期。';return}if(t==='item'&&j===-1){if(next.panels[i].items.length>=50){$('sideError').textContent='每區最多 50 個細項。';return}next.panels[i].items.push({title,body,links:links.length?links:(sideEditing.isReturn?oldLinks:[]),...(showDays?{showDays}:{})})}else{const a=getSide(next,t,i,j);a.title=title;if(t!=='panel')a.body=body;if(showDays)a.showDays=showDays;if(t==='item')a.links=links}if(!commitSide(next)){$('sideError').textContent='儲存失敗，請確認瀏覽器容量。';return}$('sideEditor').close()};
+$('sideForm').onsubmit=e=>{e.preventDefault();if(!sideEditing)return;if(busy){$('sideError').textContent='正在與雲端同步，請數秒後再按一次儲存。';return}const {t,i,j}=sideEditing,title=$('sideTitle').value.trim(),body=$('sideBody').value.trim();if(!title){$('sideError').textContent='標題不可空白。';return}const next=structuredClone(sideData);if(sideEditing.isReturn||i===0&&t==='item'&&j>=0&&/回程新幹線|返程新幹線|新幹線回程|新幹線返程|新幹線返回東京|返回東京.*新幹線/.test(sideEditing.originalTitle))next.returnRemoved=true;const urls=t==='item'?$('sideLinks').value.split(/\n/).map(x=>x.trim()).filter(Boolean):[];if(urls.length>5||urls.some(u=>{try{return new URL(u).protocol!=='https:'}catch(_){return true}})){$('sideError').textContent='最多五個有效 HTTPS 網址。';return}const oldLinks=t==='item'&&j>=0?getSide(next,t,i,j).links:(sideEditing.defaultLinks||[]);const links=urls.map(url=>oldLinks.find(l=>l.url===url)||{url,label:'開啟相關連結 ↗'});const showDays=t!=='panel'?[...$('sideDates').querySelectorAll('input:checked')].map(n=>Number(n.value)):null;if(showDays&&!showDays.length){$('sideError').textContent='請至少選擇一個顯示日期。';return}if(t==='item'&&j===-1){if(next.panels[i].items.length>=50){$('sideError').textContent='每區最多 50 個細項。';return}next.panels[i].items.push({title,body,links:links.length?links:(sideEditing.isReturn?oldLinks:[]),...(showDays?{showDays}:{})})}else{const a=getSide(next,t,i,j);a.title=title;if(t!=='panel')a.body=body;if(showDays)a.showDays=showDays;if(t==='item')a.links=links}if(!commitSide(next)){$('sideError').textContent='儲存失敗，請確認瀏覽器容量。';return}$('sideEditor').close()};
 let mobileSideTab=null;
 function renderSideShortcuts(showTransport,showStay){const box=$('sideTopShortcuts');if(!box)return;box.replaceChildren();const options=[['transport','交通資訊',showTransport,selected===-1?'查看全程交通':'查看'+dates[selected]+'交通'],['stay','民宿資訊',showStay,selected===-1?'查看住宿指南':'查看'+dates[selected]+'住宿']];const any=options.some(x=>x[2]);options.forEach(([kind,title,enabled,desc])=>{const b=btn('',()=>{if(!enabled)return;mobileSideTab=mobileSideTab===kind?null:kind;renderSideShortcuts(showTransport,showStay);syncMobileSideSections(showTransport,showStay);const target=window.innerWidth<=760?$('mobileSidePanels'):document.querySelector('aside section[data-slot="'+kind+'"]');if(target&&!target.hidden)target.scrollIntoView({block:'nearest',behavior:'smooth'})},'side-shortcut'+(enabled&&mobileSideTab===kind?' active':''));b.disabled=!enabled;b.append(el('strong',title),el('span',enabled?desc:'此日期暫無資料'));box.append(b)});box.hidden=manageMode||!any}
-function syncMobileSideSections(showTransport,showStay){const host=$('mobileSidePanels'),aside=document.querySelector('aside');if(!host||!aside)return;const transportSec=aside.querySelector('section[data-slot="transport"]')||host.querySelector('section[data-slot="transport"]');const staySec=aside.querySelector('section[data-slot="stay"]')||host.querySelector('section[data-slot="stay"]');const enabled=!manageMode&&(showTransport||showStay);const mobile=window.innerWidth<=760;aside.dataset.mobileTabs=enabled&&mobile?'on':'off';if(!enabled||!mobile){host.replaceChildren();host.hidden=true;if(transportSec&&!aside.contains(transportSec))aside.append(transportSec);if(staySec&&!aside.contains(staySec))aside.append(staySec);return}if(mobileSideTab==='transport'&&!showTransport||mobileSideTab==='stay'&&!showStay)mobileSideTab=null;host.replaceChildren();if(transportSec){if(mobileSideTab==='transport'&&showTransport)host.append(transportSec);else aside.append(transportSec)}if(staySec){if(mobileSideTab==='stay'&&showStay)host.append(staySec);else aside.append(staySec)}host.hidden=!host.children.length}
-function renderSide(){const aside=document.querySelector('aside'),layout=document.querySelector('.layout');const showTransport=selected===-1||sideData.panels[0].items.some(a=>visibleSide(a,0))||(selected===5&&!sideData.panels[0].items.some(a=>/回程新幹線|返程新幹線|新幹線回程|新幹線返程|新幹線返回東京|返回東京.*新幹線/.test(a.title))&&!sideData.returnRemoved),showStay=selected===-1||sideData.panels[1].items.some(a=>visibleSide(a,1))||sideData.quick.some(a=>visibleSide(a,1))||visibleSide(sideData.notice,1);aside.hidden=!(manageMode||showTransport||showStay||sideData.panels.slice(2).some((p,k)=>p.items.some(a=>visibleSide(a,k+2))));aside.classList.toggle('managing',manageMode);layout.classList.toggle('wide-day',aside.hidden);$('mobileSidePanels').replaceChildren();aside.replaceChildren();if(aside.hidden){renderSideShortcuts(false,false);syncMobileSideSections(false,false);return;}panelOrder().forEach(i=>{const p=sideData.panels[i];if(!manageMode&&((i===0&&!showTransport)||(i===1&&!showStay)||(i>1&&!p.items.some(a=>visibleSide(a,i)))))return;const sec=el('section'),head=el('div',undefined,'side-head');sec.dataset.slot=i===0?'transport':i===1?'stay':'panel-'+i;sec.append(el('div',i===1?'STAY GUIDE':i===0?'TRANSPORT':'TRAVEL NOTES','eyebrow muted'));const controls=el('div',undefined,'panel-controls'),pos=visiblePanelOrder().indexOf(i);controls.append(moveBtn('↑',()=>movePanel(i,-1),pos===0,'區塊上移'),moveBtn('↓',()=>movePanel(i,1),pos===visiblePanelOrder().length-1,'區塊下移'),btn('編輯',()=>editSide('panel',i,0)));if(i>1)controls.append(btn('刪除分類',()=>removePanel(i),'panel-remove'));head.append(el('h2',p.title),controls);sec.append(head,el('p',selected===-1?(i===1?'住宿指南':i===0?'全程交通資訊':'全部細項'):(dates[selected]+(i===1?' ・住宿指南':i===0?' ・當日交通':' ・當日資訊')),'context-date'));if(i===1){const q=el('div',undefined,'quick');sideData.quick.forEach((a,j)=>{if(a.removed||!manageMode&&!visibleSide(a,1))return;const c=el('div');const lines=a.body.split('\n');c.append(el('span',a.title),el('strong',lines.shift()),el('span',lines.join('\n'),'side-text'),btn('編輯',()=>editSide('quick',i,j)));q.append(c)});if(q.children.length)sec.append(q)}const holder=el('div',undefined,i?'guide':'side-card');p.items.forEach((a,j)=>{if(!manageMode&&!visibleSide(a,i))return;const card=el('details');const ok=selected+'|'+i+'|'+a.title;card.open=sideOpen.get(ok)===true;card.addEventListener('toggle',()=>sideOpen.set(ok,card.open));const summary=el('summary',a.title);card.append(summary);const visibleIndices=p.items.map((v,k)=>(manageMode||visibleSide(v,i))?k:-1).filter(k=>k>=0),pos=visibleIndices.indexOf(j);const moves=el('div',undefined,'item-moves');moves.append(el('span','順序 '+(pos+1)+' / '+visibleIndices.length,'sort-number'),moveBtn('↑',()=>moveSide(i,j,-1),pos===0,'細項上移'),moveBtn('↓',()=>moveSide(i,j,1),pos===visibleIndices.length-1,'細項下移'));const wrap=el('div',undefined,'side-item-wrap');const tools=el('div',undefined,'item-toolbar');tools.append(btn('編輯',()=>editSide('item',i,j),'item-edit'),moves);wrap.append(card);if(a.body)card.append(el('p',a.body,'side-text'));a.links.forEach(l=>{const link=el('a',l.label,'booking');link.href=l.url;link.target='_blank';link.rel='noopener noreferrer';card.append(link)});const row=el('div',undefined,'side-row');row.append(btn('刪除',()=>{if(busy){toast('正在同步，請稍候再試',true);return}if(confirm('確定刪除「'+a.title+'」（含連結）？')){const next=structuredClone(sideData);if(i===0&&/回程新幹線|返程新幹線|新幹線回程|新幹線返程|新幹線返回東京|返回東京.*新幹線/.test(a.title))next.returnRemoved=true;next.panels[i].items.splice(j,1);if(!commitSide(next))alert('儲存失敗，未刪除。')}}));card.append(tools,row);holder.append(wrap)});if(i===0&&(selected===5||selected===-1)&&!p.items.some(a=>/回程新幹線|返程新幹線|新幹線回程|新幹線返程|新幹線返回東京|返回東京.*新幹線/.test(a.title))&&!sideData.returnRemoved){const card=el('details');card.open=false;const title='1/10 回程新幹線',body='越後湯澤 → 東京（上越新幹線）\n預計 13:00 左右出發，車次、抵達時間及票價待確認。\n抵達東京後轉乘 Skyliner 前往成田機場，目標 17:00 前抵達。\n請預留歸還雪具、領取行李及前往車站的時間。';card.append(el('summary',title),el('p',body,'side-text'));const link=el('a','JR 東日本官方訂票網站 ↗','booking');link.href='https://www.eki-net.com/en/jreast-train-reservation/Top/Index';link.target='_blank';link.rel='noopener noreferrer';card.append(link);const row=el('div',undefined,'side-row');row.append(btn('編輯並儲存',()=>{editSide('item',0,-1);$('sideTitle').value=title;$('sideBody').value=body;$('sideDates').querySelectorAll('input').forEach(n=>n.checked=Number(n.value)===5);sideEditing.defaultLinks=[{label:link.textContent,url:link.href}];loadLinks(sideEditing.defaultLinks);sideEditing.isReturn=true}));const wrap=el('div',undefined,'side-item-wrap'),tools=el('div',undefined,'item-toolbar');const edit=row.firstElementChild;edit.classList.add('item-edit');tools.append(edit);card.append(tools);wrap.append(card);holder.append(wrap)}if(!holder.children.length)holder.append(el('p','目前沒有細項。','muted'));sec.append(holder,btn('＋ 新增細項',()=>editSide('item',i,-1),'side-add'));if(i===1&&!sideData.notice.removed&&(manageMode||visibleSide(sideData.notice,1))){const n=el('div',undefined,'notice');n.append(el('strong',sideData.notice.title),el('p',sideData.notice.body,'side-text'),btn('編輯提醒',()=>editSide('notice',i,0)));sec.append(n)}aside.append(sec)});if(manageMode)aside.append(btn('＋ 新增自訂分類',addPanel,'side-add'));renderSideShortcuts(showTransport,showStay);syncMobileSideSections(showTransport,showStay)}sidebarReady=true;renderSide();window.addEventListener('resize',()=>{clearTimeout(window.__sideResizeTimer);window.__sideResizeTimer=setTimeout(()=>{if(sidebarReady)renderSide()},120)});
+function syncMobileSideSections(showTransport,showStay){const host=$('mobileSidePanels'),aside=document.querySelector('aside');if(!host||!aside)return;const transportSec=aside.querySelector('section[data-slot="transport"]')||host.querySelector('section[data-slot="transport"]');const staySec=aside.querySelector('section[data-slot="stay"]')||host.querySelector('section[data-slot="stay"]');const enabled=!manageMode&&(showTransport||showStay);const mobile=false;aside.dataset.mobileTabs=enabled&&mobile?'on':'off';if(!enabled||!mobile){host.replaceChildren();host.hidden=true;if(transportSec&&!aside.contains(transportSec))aside.append(transportSec);if(staySec&&!aside.contains(staySec))aside.append(staySec);return}if(mobileSideTab==='transport'&&!showTransport||mobileSideTab==='stay'&&!showStay)mobileSideTab=null;host.replaceChildren();if(transportSec){if(mobileSideTab==='transport'&&showTransport)host.append(transportSec);else aside.append(transportSec)}if(staySec){if(mobileSideTab==='stay'&&showStay)host.append(staySec);else aside.append(staySec)}host.hidden=!host.children.length}
+function renderSide(){
+const mobile=phone.matches&&!matchMedia('print').matches;
+if(!mobile)return drawSide();
+const day=selected;
+try{if(view)selected=-1;drawSide()}finally{selected=day}
+const aside=document.querySelector('aside');
+aside.querySelectorAll('section[data-slot]').forEach(sec=>{
+ const slot=sec.dataset.slot;
+ sec.hidden=!(view===1&&slot==='transport'||view===2&&slot==='stay'||view===3&&(manageMode||slot.startsWith('panel-')));
+ if(!manageMode)sec.querySelectorAll('.panel-controls .move-side').forEach(b=>b.hidden=true);
+});
+aside.hidden=!aside.querySelector('section:not([hidden])')&&!manageMode;
+}
+function drawSide(){const aside=document.querySelector('aside'),layout=document.querySelector('.layout');const showTransport=selected===-1||sideData.panels[0].items.some(a=>visibleSide(a,0))||(selected===5&&!sideData.panels[0].items.some(a=>/回程新幹線|返程新幹線|新幹線回程|新幹線返程|新幹線返回東京|返回東京.*新幹線/.test(a.title))&&!sideData.returnRemoved),showStay=selected===-1||sideData.panels[1].items.some(a=>visibleSide(a,1))||sideData.quick.some(a=>visibleSide(a,1))||visibleSide(sideData.notice,1);aside.hidden=!(manageMode||showTransport||showStay||sideData.panels.slice(2).some((p,k)=>p.items.some(a=>visibleSide(a,k+2))));aside.classList.toggle('managing',manageMode);layout.classList.toggle('wide-day',aside.hidden);$('mobileSidePanels').replaceChildren();aside.replaceChildren();if(aside.hidden){renderSideShortcuts(false,false);syncMobileSideSections(false,false);return;}panelOrder().forEach(i=>{const p=sideData.panels[i];if(!manageMode&&((i===0&&!showTransport)||(i===1&&!showStay)||(i>1&&!p.items.some(a=>visibleSide(a,i)))))return;const sec=el('section'),head=el('div',undefined,'side-head');sec.dataset.slot=i===0?'transport':i===1?'stay':'panel-'+i;sec.append(el('div',i===1?'STAY GUIDE':i===0?'TRANSPORT':'TRAVEL NOTES','eyebrow muted'));const controls=el('div',undefined,'panel-controls'),pos=visiblePanelOrder().indexOf(i);controls.append(moveBtn('↑',()=>movePanel(i,-1),pos===0,'區塊上移'),moveBtn('↓',()=>movePanel(i,1),pos===visiblePanelOrder().length-1,'區塊下移'),btn('編輯',()=>editSide('panel',i,0)));if(i>1)controls.append(btn('刪除分類',()=>removePanel(i),'panel-remove'));head.append(el('h2',p.title),controls);sec.append(head,el('p',selected===-1?(i===1?'住宿指南':i===0?'全程交通資訊':'全部細項'):(dates[selected]+(i===1?' ・住宿指南':i===0?' ・當日交通':' ・當日資訊')),'context-date'));if(i===1){const q=el('div',undefined,'quick');sideData.quick.forEach((a,j)=>{if(!manageMode&&!visibleSide(a,1))return;const c=el('div');const lines=a.body.split('\n');c.append(el('span',a.title),el('strong',lines.shift()),el('span',lines.join('\n'),'side-text'),btn('編輯',()=>editSide('quick',i,j)));q.append(c)});if(q.children.length)sec.append(q)}const holder=el('div',undefined,i?'guide':'side-card');p.items.forEach((a,j)=>{if(!manageMode&&!visibleSide(a,i))return;const card=el('details');const ok=selected+'|'+i+'|'+a.title;card.open=sideOpen.get(ok)===true;card.addEventListener('toggle',()=>sideOpen.set(ok,card.open));const summary=el('summary',a.title);card.append(summary);if(phone.matches&&view){const label=el('span',itemDays(a,i).map(k=>dates[k]).join(' · '));label.style.cssText='display:block;font-size:11px;color:#54766c;margin-left:auto;text-align:right';summary.append(label)}const visibleIndices=p.items.map((v,k)=>(manageMode||visibleSide(v,i))?k:-1).filter(k=>k>=0),pos=visibleIndices.indexOf(j);const moves=el('div',undefined,'item-moves');moves.append(el('span','順序 '+(pos+1)+' / '+visibleIndices.length,'sort-number'),moveBtn('↑',()=>moveSide(i,j,-1),pos===0,'細項上移'),moveBtn('↓',()=>moveSide(i,j,1),pos===visibleIndices.length-1,'細項下移'));const wrap=el('div',undefined,'side-item-wrap');const tools=el('div',undefined,'item-toolbar');tools.append(btn('編輯',()=>editSide('item',i,j),'item-edit'),moves);wrap.append(card);if(a.body)card.append(el('p',a.body,'side-text'));a.links.forEach(l=>{const link=el('a',l.label,'booking');link.href=l.url;link.target='_blank';link.rel='noopener noreferrer';card.append(link)});const row=el('div',undefined,'side-row');row.append(btn('刪除',()=>{if(busy){toast('正在同步，請稍候再試',true);return}if(confirm('確定刪除「'+a.title+'」（含連結）？')){const next=structuredClone(sideData);if(i===0&&/回程新幹線|返程新幹線|新幹線回程|新幹線返程|新幹線返回東京|返回東京.*新幹線/.test(a.title))next.returnRemoved=true;next.panels[i].items.splice(j,1);if(!commitSide(next))alert('儲存失敗，未刪除。')}}));card.append(tools,row);holder.append(wrap)});if(i===0&&(selected===5||selected===-1)&&!p.items.some(a=>/回程新幹線|返程新幹線|新幹線回程|新幹線返程|新幹線返回東京|返回東京.*新幹線/.test(a.title))&&!sideData.returnRemoved){const card=el('details');card.open=false;const title='1/10 回程新幹線',body='越後湯澤 → 東京（上越新幹線）\n預計 13:00 左右出發，車次、抵達時間及票價待確認。\n抵達東京後轉乘 Skyliner 前往成田機場，目標 17:00 前抵達。\n請預留歸還雪具、領取行李及前往車站的時間。';card.append(el('summary',title),el('p',body,'side-text'));const link=el('a','JR 東日本官方訂票網站 ↗','booking');link.href='https://www.eki-net.com/en/jreast-train-reservation/Top/Index';link.target='_blank';link.rel='noopener noreferrer';card.append(link);const row=el('div',undefined,'side-row');row.append(btn('編輯並儲存',()=>{editSide('item',0,-1);$('sideTitle').value=title;$('sideBody').value=body;$('sideDates').querySelectorAll('input').forEach(n=>n.checked=Number(n.value)===5);sideEditing.defaultLinks=[{label:link.textContent,url:link.href}];sideEditing.isReturn=true}));const wrap=el('div',undefined,'side-item-wrap'),tools=el('div',undefined,'item-toolbar');const edit=row.firstElementChild;edit.classList.add('item-edit');tools.append(edit);card.append(tools);wrap.append(card);holder.append(wrap)}if(!holder.children.length)holder.append(el('p','目前沒有細項。','muted'));sec.append(holder,btn('＋ 新增細項',()=>editSide('item',i,-1),'side-add'));if(i===1&&(manageMode||visibleSide(sideData.notice,1))){const n=el('div',undefined,'notice');n.append(el('strong',sideData.notice.title),el('p',sideData.notice.body,'side-text'),btn('編輯提醒',()=>editSide('notice',i,0)));sec.append(n)}aside.append(sec)});if(manageMode)aside.append(btn('＋ 新增自訂分類',addPanel,'side-add'));renderSideShortcuts(showTransport,showStay);syncMobileSideSections(showTransport,showStay)}sidebarReady=true;renderSide();window.addEventListener('resize',()=>{clearTimeout(window.__sideResizeTimer);window.__sideResizeTimer=setTimeout(()=>{if(sidebarReady)renderSide()},120)});
 $('manageSide').onclick=()=>{if(busy)return;setManage(!manageMode)};
 $('sideManageClose').onclick=()=>$('sideManageDialog').close();
 $('sideManageTransport').onclick=()=>{$('sideManageDialog').close();editSide('item',0,-1)};
@@ -709,18 +220,15 @@ function friendlyAuth(e){const m=String(e&&e.message||'');if(/invalid login cred
 $('showPw').onchange=()=>{$('cloudPassword').type=$('showPw').checked?'text':'password'};
 function lock(v){busy=v;mainEl.inert=v||!active; $('cloudSeed').disabled=v;$('cloudRetry').disabled=v;$('cloudGateLogout').disabled=v; $('cloudLogin').querySelector('button').disabled=v;}
 function backupDraft(x){const a=document.createElement('a');const u=URL.createObjectURL(new Blob([JSON.stringify(x,null,2)],{type:'application/json'}));a.href=u;a.download='japan-trip-unsynced-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);}
-function showGate(t){if(active){document.querySelectorAll('dialog[open]').forEach(d=>d.close());wipe()}active=false;mainEl.hidden=true;mainEl.inert=true;$('cloudGate').hidden=false;msg(t);}
+function showGate(t){active=false;mainEl.hidden=true;mainEl.inert=true;$('cloudGate').hidden=false;msg(t);}
 function showMain(){active=true;mainEl.hidden=false;$('cloudGate').hidden=true;status('已同步至雲端｜版本 '+revision);todayIdx=tripDayIndex();if(todayIdx>=0&&!pickedToday){selected=todayIdx;pickedToday=true}updateCountdown();render();}
 async function readRow(){const {data:row,error}=await db.from('trip_data').select('data,revision').eq('id',tripId).maybeSingle();if(error)throw error;return row;}
-function acceptRow(row){if(!row||!validSnapshot(row.data)||!Number.isSafeInteger(Number(row.revision)))throw Error('雲端資料格式或版本不正確');applySnapshot(row.data);revision=Number(row.revision);lastGood=snapshot();archive(row);status('已同步至雲端｜版本 '+revision);}
+function acceptRow(row){if(!row||!validSnapshot(row.data)||!Number.isSafeInteger(Number(row.revision)))throw Error('雲端資料格式或版本不正確');applySnapshot(row.data);revision=Number(row.revision);lastGood=snapshot();status('已同步至雲端｜版本 '+revision);}
 function stopSync(){clearInterval(timer);timer=null;if(channel){db.removeChannel(channel);channel=null;}}
 function startSync(){stopSync();channel=db.channel('trip-sync').on('postgres_changes',{event:'*',schema:'public',table:'trip_data',filter:'id=eq.'+tripId},()=>refreshCloud()).subscribe();timer=setInterval(refreshCloud,15000);}
-async function enter(session){actor="旅伴 "+(Array.from(allowedUsers).indexOf(session?.user?.id)+1);if(!session||!allowedUsers.has(session.user.id)){showGate('請使用已授權帳號登入。');$('cloudLogin').hidden=false;$('cloudGateLogout').hidden=!session;return;} lock(true);$('cloudLogin').hidden=true;$('cloudGateLogout').hidden=false;$('cloudRetry').hidden=true;$('cloudSeed').hidden=true;try{const row=await readRow();if(!row){showGate('尚無雲端行程。請由保有最新行程的裝置先建立資料；另一位使用者請稍後重新連線。');$('cloudSeed').hidden=false;$('cloudRetry').hidden=false;return;}acceptRow(row);showMain();startSync();}catch(e){showGate('連線失敗：'+(e.message||'請確認資料庫設定'));$('cloudRetry').hidden=false;}finally{lock(false);}}
+async function enter(session){if(!session||!allowedUsers.has(session.user.id)){showGate('請使用已授權帳號登入。');$('cloudLogin').hidden=false;$('cloudGateLogout').hidden=!session;return;} lock(true);$('cloudLogin').hidden=true;$('cloudGateLogout').hidden=false;$('cloudRetry').hidden=true;$('cloudSeed').hidden=true;try{const row=await readRow();if(!row){showGate('尚無雲端行程。請由保有最新行程的裝置先建立資料；另一位使用者請稍後重新連線。');$('cloudSeed').hidden=false;$('cloudRetry').hidden=false;return;}acceptRow(row);showMain();startSync();}catch(e){showGate('連線失敗：'+(e.message||'請確認資料庫設定'));$('cloudRetry').hidden=false;}finally{lock(false);}}
 async function refreshCloud(){if(!active||busy||importing||document.querySelector('dialog[open]'))return;lock(true);try{const row=await readRow();if(!row)throw Error('找不到雲端資料');if(Number(row.revision)!==revision)acceptRow(row);else status('已同步至雲端｜版本 '+revision);}catch(e){status('同步失敗，請重新同步：'+(e.message||''));}finally{lock(false);}}
-async function cloudCommit(){if(!active||busy)return;const draft=snapshot();const expected=revision;
-const log=Array.isArray(lastGood?.sidebar?.audit)?lastGood.sidebar.audit:[];
-draft.sidebar.audit=[{at:Date.now(),by:actor,rev:expected+1,note:changes(lastGood,draft)},...log].slice(0,40);
-lock(true);status('正在儲存至雲端…');try{const {data:row,error}=await db.from('trip_data').update({data:draft,revision:expected+1,updated_at:new Date().toISOString()}).eq('id',tripId).eq('revision',expected).select('data,revision').maybeSingle();if(error)throw error;if(!row)throw Error('另一台裝置已更新，為避免覆蓋，本次修改未寫入');acceptRow(row);return true}catch(e){if(lastGood)applySnapshot(lastGood);status('儲存未確認：'+(e.message||''));if(confirm('本次雲端儲存未確認：'+(e.message||'')+'。是否下載本次修改的備份？'))backupDraft(draft);try{const row=await readRow();if(row)acceptRow(row);}catch(_){status('尚未同步，請重新連線或使用備份。');}}finally{lock(false);}}
+async function cloudCommit(){if(!active||busy)return;const draft=snapshot();const expected=revision;lock(true);status('正在儲存至雲端…');try{const {data:row,error}=await db.from('trip_data').update({data:draft,revision:expected+1,updated_at:new Date().toISOString()}).eq('id',tripId).eq('revision',expected).select('data,revision').maybeSingle();if(error)throw error;if(!row)throw Error('另一台裝置已更新，為避免覆蓋，本次修改未寫入');acceptRow(row);}catch(e){if(lastGood)applySnapshot(lastGood);status('儲存未確認：'+(e.message||''));if(confirm('本次雲端儲存未確認：'+(e.message||'')+'。是否下載本次修改的備份？'))backupDraft(draft);try{const row=await readRow();if(row)acceptRow(row);}catch(_){status('尚未同步，請重新連線或使用備份。');}}finally{lock(false);}}
 $('cloudLogin').onsubmit=async e=>{e.preventDefault();if(!db||busy)return;lock(true);msg('登入中…');try{const {data:result,error}=await db.auth.signInWithPassword({email:$('cloudEmail').value.trim(),password:$('cloudPassword').value});$('cloudPassword').value='';$('showPw').checked=false;$('cloudPassword').type='password';if(error)throw error;await enter(result.session);}catch(e){msg('登入失敗：'+friendlyAuth(e));}finally{lock(false);}};
 $('cloudSeed').onclick=async()=>{if(busy||!confirm('只需初始化一次。確定此裝置保有最新行程？'))return;lock(true);try{const {data:row,error}=await db.from('trip_data').insert({id:tripId,data:originalLocal,revision:0}).select('data,revision').single();if(error)throw error;acceptRow(row);showMain();startSync();}catch(e){msg('建立失敗：'+(e.message||'')+'，請重新連線確認是否已由另一人建立。');}finally{lock(false);}};
 $('cloudRetry').onclick=async()=>{if(!db)return;const {data:{session}}=await db.auth.getSession();await enter(session);};
@@ -730,101 +238,12 @@ const originalImport=$('file').onchange;$('file').onchange=async e=>{if(busy||!a
 window.addEventListener('focus',updateCountdown);window.addEventListener('focus',refreshCloud);window.addEventListener('online',refreshCloud);
 (async()=>{try{if(!window.supabase)throw Error('無法載入 Supabase，請檢查網路後重新整理');db=window.supabase.createClient(cloudURL,cloudKey);const {data:{session},error}=await db.auth.getSession();if(error)throw error;await enter(session);db.auth.onAuthStateChange((event)=>{if(event==='SIGNED_OUT'){stopSync();revision=null;lastGood=null;showGate('登入已結束，請重新登入。');$('cloudLogin').hidden=false;$('cloudSeed').hidden=true;$('cloudRetry').hidden=true;$('cloudGateLogout').hidden=true;}});}catch(e){msg(e.message||'連線初始化失敗');}})();
 
-$('density').onclick=()=>{const on=$('schedule').classList.toggle('compact');$('density').textContent=on?'顯示詳情':'精簡顯示';$('density').setAttribute('aria-pressed',String(on))};
-function findTrips(){
-const box=$('matches'),q=$('lookup').value.trim().normalize('NFKC').toLowerCase();box.replaceChildren();
-data.forEach((day,i)=>day.map((e,j)=>({e,j})).sort(cmpEv).forEach(({e,j})=>{
-if(![dates[i],e.time,e.name,e.note].join(' ').normalize('NFKC').toLowerCase().includes(q))return;
-const hit=btn('',()=>{$('finder').close();$('days').children[i].click();if($('schedule').classList.contains('compact'))$('density').click();const r=$('ev-'+i+'-'+j);r.classList.add('found');r.tabIndex=-1;r.focus({preventScroll:true});r.scrollIntoView({block:'center'});setTimeout(()=>r.classList.remove('found'),3000)});
-hit.append(el('small',dates[i]+'　'+(e.time||'待定')+'　'+e.state),el('strong',e.name));box.append(hit)
-}));
-if(!box.childElementCount)box.textContent='找不到行程，試試其他關鍵字。'
-}
-$('searchTrip').onclick=()=>{$('lookup').value='';findTrips();$('finder').showModal();$('lookup').focus()};
-$('lookup').oninput=findTrips;
-const fmt=n=>String(n).padStart(2,'0');
-for(const [key,count,unit] of [['hh',24,' 時'],['mm',60,' 分']]){
- const field=$(key);
- for(let i=0;i<count;i++)field.add(new Option(fmt(i)+unit,fmt(i)));
- field.onchange=()=>{
- if(!field.value)$('time').value='';
- else $('time').value=($('hh').value||'00')+':'+($('mm').value||'00');
- syncClock()
- }
-}
-function syncClock(format=false){
- const field=$('time'),v=field.value.trim().normalize('NFKC'),m=v.match(/^(\d{1,2}):?(\d{2})$/);
- const ok=m&&+m[1]<24&&+m[2]<60;
- field.setCustomValidity(v&&!ok?'請輸入 00:00 至 23:59，例如 930 或 09:30。':'');
- $('hh').value=ok?fmt(m[1]):'';$('mm').value=ok?m[2]:'';
- if(format&&ok)field.value=$('hh').value+':'+m[2];
- return !v||!!ok
-}
-$('time').oninput=()=>syncClock();$('time').onblur=()=>syncClock(true);
-function organize(i=-1){
- const modal=$('organize'),body=$('orgBody'),panel=sideData.panels[i];
- body.replaceChildren();$('orgTitle').textContent=panel?panel.title:'管理右上角資訊';
- function leave(fn){return ()=>{modal.close();fn()}}
- function row(title,desc,...buttons){
- const r=el('div',undefined,'orgRow'),text=el('div');text.append(el('strong',title),el('small',desc));r.append(text,...buttons);body.append(r)
- }
- if(!panel){
- body.append(el('small','隱藏只會移除右上角捷徑，仍保留原本的資料。'));
- sideData.panels.forEach((p,k)=>{
- const buttons=[btn('管理',()=>organize(k)),btn(p.hideShortcut?'顯示':'隱藏',leave(()=>{const n=structuredClone(sideData);n.panels[k].hideShortcut=!p.hideShortcut;commitSide(n)}))];
- if(k>=2)buttons.push(btn('刪除',leave(()=>removePanel(k)),'danger'));
- row(p.title,p.hideShortcut?'已隱藏':'顯示中',...buttons)
- });
- body.append(btn('＋ 新增分類',leave(addPanel),'primary'))
- }else{
- body.append(btn('‹ 所有分類',()=>organize()),btn('更名',leave(()=>editSide('panel',i,0))),btn('＋ 新增細項',leave(()=>editSide('item',i,-1)),'primary'));
- function item(a,j,t='item'){
- const remove=btn(a.removed?'還原':'刪除',()=>{
- if(!a.removed&&!confirm('確定刪除「'+a.title+'」？所有顯示日期都會同步移除。'))return;
- const next=structuredClone(sideData);
- if(t==='item'){
- if(i===0&&/回程新幹線|返程新幹線|新幹線回程|新幹線返程|新幹線返回東京|返回東京.*新幹線/.test(a.title))next.returnRemoved=true;
- next.panels[i].items.splice(j,1)
- }else getSide(next,t,i,j).removed=!a.removed;
- modal.close();commitSide(next)
- },'danger');
- row(a.title,a.removed?'已移除':itemDays(a,i).map(d=>dates[d]).join('、'),...a.removed?[]:[btn('編輯',leave(()=>editSide(t,i,j)))],remove)
- }
- panel.items.forEach((a,j)=>item(a,j));
- if(i===1){sideData.quick.forEach((a,j)=>item(a,j,'quick'));item(sideData.notice,0,'notice')}
- }
- if(!modal.open)modal.showModal();modal.scrollTop=0
-}
-
-$('assets').onchange=attachFiles;
-$('newPay').onclick=()=>enterBill();$('prefs').onclick=()=>{working=bookData();billIndex=-1;roster('peopleList');tabBook('config')};$('backCfg').onclick=showBook;
-$('config').onsubmit=ev=>{ev.preventDefault();const b=structuredClone(working);b.limit=+$('limit').value;b.fx=+$('fx').value;submitBook(b)};
-$('allShare').onclick=()=>{selectedIds=memberIds(working);pickers(+$('paid').value)};
-$('selfShare').onclick=()=>{selectedIds=[+$('paid').value];pickers(+$('paid').value)};
-$('paid').onchange=estimate;
-$('amount').oninput=()=>{const text=$('amount').value.normalize('NFKC').trim();if(/^(¥|JPY)/i.test(text))$('unit').value='JPY';if(/^(NT\$|TWD)/i.test(text))$('unit').value='TWD';estimate()};
-$('unit').onchange=()=>{const amount=amountValue();if(Number.isSafeInteger(amount))$('amount').value=amount;estimate()};
-dates.forEach((d,i)=>$('billDay').add(new Option(d,i)));$('billDay').onchange=$('billSearch').oninput=drawBills;
-$('versions').onclick=versions;$('routeDay').onclick=()=>routes(Math.max(0,selected));$('tickets').onclick=()=>tickets();$('forecast').onclick=weather;
-$('dockAdd').onclick=()=>openEditor(selected<0?Math.max(todayIdx,0):selected,-1);
-for(const b of document.querySelectorAll('#dock button[data-go]'))b.onclick=()=>b.dataset.go==='days'?$('days').scrollIntoView():$(b.dataset.go).click();
-let swReady;
-if('serviceWorker' in navigator&&location.protocol!=='file:'){
- swReady=navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).catch(()=>null)
-}
-$('offline').onclick=async()=>{$('download').showModal();try{$('enableCache').textContent=await store5(st=>st.get('enabled'))?'停用離線瀏覽':'啟用離線瀏覽'}catch{$('cacheInfo').textContent='無法使用本機資料庫'}}
-$('enableCache').onclick=async()=>{
- try{
- const enabled=await store5(st=>st.get('enabled'));
- if(!enabled&&!(await Promise.race([swReady,new Promise(resolve=>setTimeout(()=>resolve(null),6500))])))throw Error();
- await store5(st=>st.put(!enabled,'enabled'));$('enableCache').textContent=enabled?'啟用離線瀏覽':'停用離線瀏覽';$('cacheInfo').textContent=enabled?'已停用':'已啟用，請在此瀏覽器開啟離線閱覽頁確認。'
- }catch{$('cacheInfo').textContent='請將完整網站部署到 HTTPS 並允許網站儲存資料。'}
-}
-window.addEventListener('offline',()=>{if(active)status('已離線 · 請暫停編輯，開啟「離線行程」查看已備份內容')});
-$('cloudGate').insertAdjacentHTML('beforeend','<p style="text-align:center"><a href="./offline.html">查看本機離線行程</a></p>');
-
+[...$('dock').children].forEach((b,i)=>b.onclick=()=>switchView(i));
+$('dock').firstElementChild.classList.add('active');
+phone.addEventListener('change',()=>switchView(0));
+window.addEventListener('afterprint',()=>setTimeout(renderSide,0));
 const moreToolsToggle=$('moreToolsToggle'),moreTools=$('moreTools');
-function setMoreTools(open){moreTools.classList.toggle('is-open',open);moreToolsToggle.setAttribute('aria-expanded',String(open));moreToolsToggle.textContent=open?'收合 −':'更多 ＋';}
+function setMoreTools(open){moreTools.classList.toggle('is-open',open);moreToolsToggle.setAttribute('aria-expanded',String(open));moreToolsToggle.textContent=open?'收合功能 −':'更多功能 ＋';}
 moreToolsToggle.addEventListener('click',()=>setMoreTools(!moreTools.classList.contains('is-open')));
 moreTools.addEventListener('click',e=>{if(e.target.closest('button'))setMoreTools(false)});
 $('days').addEventListener('click',()=>setMoreTools(false));
