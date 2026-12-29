@@ -1,9 +1,19 @@
-const prefix='snow:'+self.registration.scope,version=prefix+'-5.0.1';
-const files=['offline.html','manifest.webmanifest','icon.png','small.png'].map(f=>new URL(f,self.registration.scope).href);
-self.addEventListener('install',e=>e.waitUntil(caches.open(version).then(c=>c.addAll(files)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(prefix+'-5.')&&k!==version).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{
- const u=new URL(e.request.url);if(e.request.method!=='GET')return;
- if(files.includes(u.href))e.respondWith(caches.match(e.request).then(v=>v||fetch(e.request)));
- else if(e.request.mode==='navigate'&&[self.registration.scope,new URL('index.html',self.registration.scope).href].includes(u.origin+u.pathname))e.respondWith(fetch(e.request).catch(()=>caches.match(files[0])))
-})
+// Cache the public app shell only. Never cache auth, API or map responses.
+const root=new URL('./',self.location.href),key='travel-shell-34-'+root.pathname;
+const entry=new URL('index.html',root).href;
+self.addEventListener('install',event=>event.waitUntil((async()=>{
+ const res=await fetch(entry,{cache:'reload'});
+ if(!res.ok||!(await res.clone().text()).includes('id="offlineOpen"'))throw Error('Invalid shell');
+ await (await caches.open(key)).put(entry,res);await self.skipWaiting()
+})()));
+self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
+self.addEventListener('fetch',event=>{
+ const r=event.request,u=new URL(r.url);
+ if(r.method!=='GET'||r.mode!=='navigate'||u.origin!==root.origin||![root.pathname,root.pathname+'index.html'].includes(u.pathname))return;
+ event.respondWith((async()=>{
+ const cache=await caches.open(key);
+ try{const res=await fetch(r);if(!res.ok)return (await cache.match(entry))||res;
+ if((await res.clone().text()).includes('id="offlineOpen"'))await cache.put(entry,res.clone());return res}
+ catch(e){return (await cache.match(entry))||Response.error()}
+ })())
+});
